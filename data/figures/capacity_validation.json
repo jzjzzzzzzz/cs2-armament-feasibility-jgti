@@ -1,0 +1,7169 @@
+{
+  "status": "PASS",
+  "reused_query_rows": 1122841,
+  "schedule_cells": 86,
+  "rational_series_rates": true,
+  "source_bootstrap_reduced": true,
+  "new_model_fits": 0,
+  "new_raw_parses": 0,
+  "independent_engine_check": false,
+  "metrics": [
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 5436,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3422,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3644,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1234260233662973,
+          "interval": null,
+          "accepted": 4837,
+          "failures": 704
+        },
+        "M": {
+          "estimate": 0.016432608385235515,
+          "interval": null,
+          "accepted": 4182,
+          "failures": 49
+        },
+        "T": {
+          "estimate": 0.002820275622750554,
+          "interval": null,
+          "accepted": 4141,
+          "failures": 8
+        },
+        "W": {
+          "estimate": 0.0027159312178815617,
+          "interval": null,
+          "accepted": 4140,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0027159312178815617,
+          "interval": null,
+          "accepted": 4140,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 5436,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3422,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3644,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1234260233662973,
+          "interval": null,
+          "accepted": 4837,
+          "failures": 704
+        },
+        "M": {
+          "estimate": 0.016432608385235515,
+          "interval": null,
+          "accepted": 4182,
+          "failures": 49
+        },
+        "T": {
+          "estimate": 0.002820275622750554,
+          "interval": null,
+          "accepted": 4141,
+          "failures": 8
+        },
+        "W": {
+          "estimate": 0.0027159312178815617,
+          "interval": null,
+          "accepted": 4140,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0027159312178815617,
+          "interval": null,
+          "accepted": 4140,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 14935,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8330,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8871,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15393083040275934,
+          "interval": null,
+          "accepted": 11515,
+          "failures": 1640
+        },
+        "M": {
+          "estimate": 0.011278395710511807,
+          "interval": null,
+          "accepted": 9984,
+          "failures": 109
+        },
+        "T": {
+          "estimate": 0.0012287683183400768,
+          "interval": null,
+          "accepted": 9894,
+          "failures": 19
+        },
+        "W": {
+          "estimate": 0.0010906427803598526,
+          "interval": null,
+          "accepted": 9892,
+          "failures": 17
+        },
+        "C": {
+          "estimate": 0.0010906427803598526,
+          "interval": null,
+          "accepted": 9892,
+          "failures": 17
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 14935,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8323,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8840,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15110972730651076,
+          "interval": null,
+          "accepted": 11488,
+          "failures": 1641
+        },
+        "M": {
+          "estimate": 0.011385475273618663,
+          "interval": null,
+          "accepted": 9957,
+          "failures": 110
+        },
+        "T": {
+          "estimate": 0.0013552708046802402,
+          "interval": null,
+          "accepted": 9868,
+          "failures": 21
+        },
+        "W": {
+          "estimate": 0.0012170450315944783,
+          "interval": null,
+          "accepted": 9866,
+          "failures": 19
+        },
+        "C": {
+          "estimate": 0.0012170450315944783,
+          "interval": null,
+          "accepted": 9866,
+          "failures": 19
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 7032,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4532,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4787,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13254232667783614,
+          "interval": null,
+          "accepted": 6201,
+          "failures": 973
+        },
+        "M": {
+          "estimate": 0.015052834140056091,
+          "interval": null,
+          "accepted": 5327,
+          "failures": 99
+        },
+        "T": {
+          "estimate": 0.001675514093998207,
+          "interval": null,
+          "accepted": 5244,
+          "failures": 16
+        },
+        "W": {
+          "estimate": 0.0013817117315505843,
+          "interval": null,
+          "accepted": 5242,
+          "failures": 14
+        },
+        "C": {
+          "estimate": 0.0013817117315505843,
+          "interval": null,
+          "accepted": 5242,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 7032,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4526,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4765,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1321398043685933,
+          "interval": null,
+          "accepted": 6187,
+          "failures": 980
+        },
+        "M": {
+          "estimate": 0.015279086125855476,
+          "interval": null,
+          "accepted": 5307,
+          "failures": 100
+        },
+        "T": {
+          "estimate": 0.0018544866604089055,
+          "interval": null,
+          "accepted": 5224,
+          "failures": 17
+        },
+        "W": {
+          "estimate": 0.0015602502786579244,
+          "interval": null,
+          "accepted": 5222,
+          "failures": 15
+        },
+        "C": {
+          "estimate": 0.0015602502786579244,
+          "interval": null,
+          "accepted": 5222,
+          "failures": 15
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 19430,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8244,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8788,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13441080391528715,
+          "interval": null,
+          "accepted": 11759,
+          "failures": 1593
+        },
+        "M": {
+          "estimate": 0.016584339582788578,
+          "interval": null,
+          "accepted": 10422,
+          "failures": 256
+        },
+        "T": {
+          "estimate": 0.0011623170932404604,
+          "interval": null,
+          "accepted": 10185,
+          "failures": 19
+        },
+        "W": {
+          "estimate": 0.00100812914870033,
+          "interval": null,
+          "accepted": 10183,
+          "failures": 17
+        },
+        "C": {
+          "estimate": 0.0008687980924811892,
+          "interval": null,
+          "accepted": 10180,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 19430,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8239,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8756,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.132078536087018,
+          "interval": null,
+          "accepted": 11736,
+          "failures": 1611
+        },
+        "M": {
+          "estimate": 0.01740993304002023,
+          "interval": null,
+          "accepted": 10392,
+          "failures": 267
+        },
+        "T": {
+          "estimate": 0.0013039064737324242,
+          "interval": null,
+          "accepted": 10146,
+          "failures": 21
+        },
+        "W": {
+          "estimate": 0.0011493431837460053,
+          "interval": null,
+          "accepted": 10144,
+          "failures": 19
+        },
+        "C": {
+          "estimate": 0.0010095253599820846,
+          "interval": null,
+          "accepted": 10141,
+          "failures": 16
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 9195,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4564,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4823,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11257892945054446,
+          "interval": null,
+          "accepted": 6515,
+          "failures": 891
+        },
+        "M": {
+          "estimate": 0.021276648868580543,
+          "interval": null,
+          "accepted": 5822,
+          "failures": 198
+        },
+        "T": {
+          "estimate": 0.0017222108133311258,
+          "interval": null,
+          "accepted": 5640,
+          "failures": 16
+        },
+        "W": {
+          "estimate": 0.0013965044396087635,
+          "interval": null,
+          "accepted": 5638,
+          "failures": 14
+        },
+        "C": {
+          "estimate": 0.0011752924886887794,
+          "interval": null,
+          "accepted": 5635,
+          "failures": 11
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 9195,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4567,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4807,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11228794222369452,
+          "interval": null,
+          "accepted": 6506,
+          "failures": 900
+        },
+        "M": {
+          "estimate": 0.022194712128914752,
+          "interval": null,
+          "accepted": 5812,
+          "failures": 206
+        },
+        "T": {
+          "estimate": 0.001917310962794804,
+          "interval": null,
+          "accepted": 5623,
+          "failures": 17
+        },
+        "W": {
+          "estimate": 0.0015913380713666703,
+          "interval": null,
+          "accepted": 5621,
+          "failures": 15
+        },
+        "C": {
+          "estimate": 0.0013694848581137485,
+          "interval": null,
+          "accepted": 5618,
+          "failures": 12
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 12905,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7539,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8141,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14274699180286116,
+          "interval": null,
+          "accepted": 10643,
+          "failures": 1408
+        },
+        "M": {
+          "estimate": 0.0008007326605688995,
+          "interval": null,
+          "accepted": 9248,
+          "failures": 13
+        },
+        "T": {
+          "estimate": 0.000687060927099705,
+          "interval": null,
+          "accepted": 9245,
+          "failures": 10
+        },
+        "W": {
+          "estimate": 0.0002554018887957182,
+          "interval": null,
+          "accepted": 9242,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0002554018887957182,
+          "interval": null,
+          "accepted": 9242,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 12905,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7558,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8123,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14360971199590541,
+          "interval": null,
+          "accepted": 10639,
+          "failures": 1412
+        },
+        "M": {
+          "estimate": 0.0008042158444800976,
+          "interval": null,
+          "accepted": 9240,
+          "failures": 13
+        },
+        "T": {
+          "estimate": 0.000690495659700248,
+          "interval": null,
+          "accepted": 9237,
+          "failures": 10
+        },
+        "W": {
+          "estimate": 0.0002554018887957182,
+          "interval": null,
+          "accepted": 9234,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0002554018887957182,
+          "interval": null,
+          "accepted": 9234,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 6182,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4445,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4693,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10474782179148455,
+          "interval": null,
+          "accepted": 5789,
+          "failures": 658
+        },
+        "M": {
+          "estimate": 0.0010568576235091946,
+          "interval": null,
+          "accepted": 5139,
+          "failures": 8
+        },
+        "T": {
+          "estimate": 0.000955582747708679,
+          "interval": null,
+          "accepted": 5138,
+          "failures": 7
+        },
+        "W": {
+          "estimate": 0.0004638006529279387,
+          "interval": null,
+          "accepted": 5135,
+          "failures": 4
+        },
+        "C": {
+          "estimate": 0.0004638006529279387,
+          "interval": null,
+          "accepted": 5135,
+          "failures": 4
+        }
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 6182,
+      "series": 7,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4456,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 4682,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10597374055943724,
+          "interval": null,
+          "accepted": 5786,
+          "failures": 661
+        },
+        "M": {
+          "estimate": 0.001061615888630633,
+          "interval": null,
+          "accepted": 5133,
+          "failures": 8
+        },
+        "T": {
+          "estimate": 0.0009603410128301175,
+          "interval": null,
+          "accepted": 5132,
+          "failures": 7
+        },
+        "W": {
+          "estimate": 0.0004638006529279387,
+          "interval": null,
+          "accepted": 5129,
+          "failures": 4
+        },
+        "C": {
+          "estimate": 0.0004638006529279387,
+          "interval": null,
+          "accepted": 5129,
+          "failures": 4
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 23256,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 12018,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13626,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14836803132429505,
+          "interval": null,
+          "accepted": 19297,
+          "failures": 2355
+        },
+        "M": {
+          "estimate": 0.006370639337355026,
+          "interval": null,
+          "accepted": 17025,
+          "failures": 83
+        },
+        "T": {
+          "estimate": 0.0013272173770653931,
+          "interval": null,
+          "accepted": 16967,
+          "failures": 25
+        },
+        "W": {
+          "estimate": 0.0012398048658243074,
+          "interval": null,
+          "accepted": 16966,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.0012398048658243074,
+          "interval": null,
+          "accepted": 16966,
+          "failures": 24
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 23256,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 12018,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13626,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14836803132429505,
+          "interval": null,
+          "accepted": 19297,
+          "failures": 2355
+        },
+        "M": {
+          "estimate": 0.006370639337355026,
+          "interval": null,
+          "accepted": 17025,
+          "failures": 83
+        },
+        "T": {
+          "estimate": 0.0013272173770653931,
+          "interval": null,
+          "accepted": 16967,
+          "failures": 25
+        },
+        "W": {
+          "estimate": 0.0012398048658243074,
+          "interval": null,
+          "accepted": 16966,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.0012398048658243074,
+          "interval": null,
+          "accepted": 16966,
+          "failures": 24
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 11613,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6848,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7617,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13528353175937147,
+          "interval": null,
+          "accepted": 10510,
+          "failures": 1577
+        },
+        "M": {
+          "estimate": 0.00790334913576822,
+          "interval": null,
+          "accepted": 9005,
+          "failures": 72
+        },
+        "T": {
+          "estimate": 0.0016745532551874964,
+          "interval": null,
+          "accepted": 8954,
+          "failures": 21
+        },
+        "W": {
+          "estimate": 0.0015624426323630675,
+          "interval": null,
+          "accepted": 8953,
+          "failures": 20
+        },
+        "C": {
+          "estimate": 0.0015624426323630675,
+          "interval": null,
+          "accepted": 8953,
+          "failures": 20
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 11613,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6848,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7617,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13528353175937147,
+          "interval": null,
+          "accepted": 10510,
+          "failures": 1577
+        },
+        "M": {
+          "estimate": 0.00790334913576822,
+          "interval": null,
+          "accepted": 9005,
+          "failures": 72
+        },
+        "T": {
+          "estimate": 0.0016745532551874964,
+          "interval": null,
+          "accepted": 8954,
+          "failures": 21
+        },
+        "W": {
+          "estimate": 0.0015624426323630675,
+          "interval": null,
+          "accepted": 8953,
+          "failures": 20
+        },
+        "C": {
+          "estimate": 0.0015624426323630675,
+          "interval": null,
+          "accepted": 8953,
+          "failures": 20
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/none/ALL",
+      "schedule": "L",
+      "queries": 14994,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8977,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9627,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1406903539379991,
+          "interval": null,
+          "accepted": 13178,
+          "failures": 1635
+        },
+        "M": {
+          "estimate": 0.007401575343007619,
+          "interval": null,
+          "accepted": 11569,
+          "failures": 26
+        },
+        "T": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        },
+        "W": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        },
+        "C": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/none/ALL",
+      "schedule": "D",
+      "queries": 14994,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 8977,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9627,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1406903539379991,
+          "interval": null,
+          "accepted": 13178,
+          "failures": 1635
+        },
+        "M": {
+          "estimate": 0.007401575343007619,
+          "interval": null,
+          "accepted": 11569,
+          "failures": 26
+        },
+        "T": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        },
+        "W": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        },
+        "C": {
+          "estimate": 0.001731432858911563,
+          "interval": null,
+          "accepted": 11552,
+          "failures": 9
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/none/matched_context",
+      "schedule": "L",
+      "queries": 7663,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5138,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5504,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10439820919977433,
+          "interval": null,
+          "accepted": 7294,
+          "failures": 1103
+        },
+        "M": {
+          "estimate": 0.005884630014486155,
+          "interval": null,
+          "accepted": 6213,
+          "failures": 22
+        },
+        "T": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        },
+        "W": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        },
+        "C": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/none/matched_context",
+      "schedule": "D",
+      "queries": 7663,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5138,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5504,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10439820919977433,
+          "interval": null,
+          "accepted": 7294,
+          "failures": 1103
+        },
+        "M": {
+          "estimate": 0.005884630014486155,
+          "interval": null,
+          "accepted": 6213,
+          "failures": 22
+        },
+        "T": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        },
+        "W": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        },
+        "C": {
+          "estimate": 0.0018876742667150767,
+          "interval": null,
+          "accepted": 6196,
+          "failures": 5
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 31518,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17264,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.402286336418073e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18999,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15896147600124755,
+          "interval": null,
+          "accepted": 24973,
+          "failures": 3573
+        },
+        "M": {
+          "estimate": 0.008887038231890384,
+          "interval": null,
+          "accepted": 21557,
+          "failures": 157
+        },
+        "T": {
+          "estimate": 0.0015269278691067015,
+          "interval": null,
+          "accepted": 21440,
+          "failures": 40
+        },
+        "W": {
+          "estimate": 0.0014126127716604083,
+          "interval": null,
+          "accepted": 21436,
+          "failures": 36
+        },
+        "C": {
+          "estimate": 0.0014126127716604083,
+          "interval": null,
+          "accepted": 21436,
+          "failures": 36
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 31518,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17280,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.409710856519367e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18913,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15792815147364933,
+          "interval": null,
+          "accepted": 24908,
+          "failures": 3598
+        },
+        "M": {
+          "estimate": 0.008143572697176193,
+          "interval": null,
+          "accepted": 21464,
+          "failures": 154
+        },
+        "T": {
+          "estimate": 0.0015213755172856346,
+          "interval": null,
+          "accepted": 21349,
+          "failures": 39
+        },
+        "W": {
+          "estimate": 0.0014067366882642056,
+          "interval": null,
+          "accepted": 21345,
+          "failures": 35
+        },
+        "C": {
+          "estimate": 0.0014067366882642056,
+          "interval": null,
+          "accepted": 21345,
+          "failures": 35
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 15392,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9653,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 6.549366062428878e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10352,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14689317655259554,
+          "interval": null,
+          "accepted": 13745,
+          "failures": 2122
+        },
+        "M": {
+          "estimate": 0.011369416295489135,
+          "interval": null,
+          "accepted": 11761,
+          "failures": 138
+        },
+        "T": {
+          "estimate": 0.0018529783247758858,
+          "interval": null,
+          "accepted": 11656,
+          "failures": 33
+        },
+        "W": {
+          "estimate": 0.0017382759229616531,
+          "interval": null,
+          "accepted": 11653,
+          "failures": 30
+        },
+        "C": {
+          "estimate": 0.0017382759229616531,
+          "interval": null,
+          "accepted": 11653,
+          "failures": 30
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 15392,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9655,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 6.573475235977606e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10309,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14460756146711445,
+          "interval": null,
+          "accepted": 13697,
+          "failures": 2120
+        },
+        "M": {
+          "estimate": 0.010401624104512047,
+          "interval": null,
+          "accepted": 11714,
+          "failures": 137
+        },
+        "T": {
+          "estimate": 0.0018371918071506536,
+          "interval": null,
+          "accepted": 11609,
+          "failures": 32
+        },
+        "W": {
+          "estimate": 0.0017223284710177799,
+          "interval": null,
+          "accepted": 11606,
+          "failures": 29
+        },
+        "C": {
+          "estimate": 0.0017223284710177799,
+          "interval": null,
+          "accepted": 11606,
+          "failures": 29
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 35190,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 12512,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 14195,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12967255798831717,
+          "interval": null,
+          "accepted": 21798,
+          "failures": 2665
+        },
+        "M": {
+          "estimate": 0.008927457767898224,
+          "interval": null,
+          "accepted": 19390,
+          "failures": 257
+        },
+        "T": {
+          "estimate": 0.0010464677770411139,
+          "interval": null,
+          "accepted": 19163,
+          "failures": 30
+        },
+        "W": {
+          "estimate": 0.0009532281756423901,
+          "interval": null,
+          "accepted": 19161,
+          "failures": 28
+        },
+        "C": {
+          "estimate": 0.0008760710123900179,
+          "interval": null,
+          "accepted": 19158,
+          "failures": 25
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 35190,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 12512,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 14195,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12967255798831717,
+          "interval": null,
+          "accepted": 21798,
+          "failures": 2665
+        },
+        "M": {
+          "estimate": 0.008927457767898224,
+          "interval": null,
+          "accepted": 19390,
+          "failures": 257
+        },
+        "T": {
+          "estimate": 0.0010464677770411139,
+          "interval": null,
+          "accepted": 19163,
+          "failures": 30
+        },
+        "W": {
+          "estimate": 0.0009532281756423901,
+          "interval": null,
+          "accepted": 19161,
+          "failures": 28
+        },
+        "C": {
+          "estimate": 0.0008760710123900179,
+          "interval": null,
+          "accepted": 19158,
+          "failures": 25
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 17976,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7028,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7874,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12103796663785504,
+          "interval": null,
+          "accepted": 12654,
+          "failures": 1643
+        },
+        "M": {
+          "estimate": 0.010397231360214202,
+          "interval": null,
+          "accepted": 11189,
+          "failures": 178
+        },
+        "T": {
+          "estimate": 0.0013716514162761262,
+          "interval": null,
+          "accepted": 11037,
+          "failures": 26
+        },
+        "W": {
+          "estimate": 0.0012081070710456417,
+          "interval": null,
+          "accepted": 11035,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.0011377572976630683,
+          "interval": null,
+          "accepted": 11033,
+          "failures": 22
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 17976,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7028,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7874,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12103796663785504,
+          "interval": null,
+          "accepted": 12654,
+          "failures": 1643
+        },
+        "M": {
+          "estimate": 0.010397231360214202,
+          "interval": null,
+          "accepted": 11189,
+          "failures": 178
+        },
+        "T": {
+          "estimate": 0.0013716514162761262,
+          "interval": null,
+          "accepted": 11037,
+          "failures": 26
+        },
+        "W": {
+          "estimate": 0.0012081070710456417,
+          "interval": null,
+          "accepted": 11035,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.0011377572976630683,
+          "interval": null,
+          "accepted": 11033,
+          "failures": 22
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "L",
+      "queries": 23562,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10097,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10923,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12324079426643944,
+          "interval": null,
+          "accepted": 15809,
+          "failures": 1891
+        },
+        "M": {
+          "estimate": 0.007868096270561313,
+          "interval": null,
+          "accepted": 14025,
+          "failures": 107
+        },
+        "T": {
+          "estimate": 0.00099688468093065,
+          "interval": null,
+          "accepted": 13931,
+          "failures": 13
+        },
+        "W": {
+          "estimate": 0.00099688468093065,
+          "interval": null,
+          "accepted": 13931,
+          "failures": 13
+        },
+        "C": {
+          "estimate": 0.000321530883780045,
+          "interval": null,
+          "accepted": 13925,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "D",
+      "queries": 23562,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10097,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10923,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12324079426643944,
+          "interval": null,
+          "accepted": 15809,
+          "failures": 1891
+        },
+        "M": {
+          "estimate": 0.007868096270561313,
+          "interval": null,
+          "accepted": 14025,
+          "failures": 107
+        },
+        "T": {
+          "estimate": 0.00099688468093065,
+          "interval": null,
+          "accepted": 13931,
+          "failures": 13
+        },
+        "W": {
+          "estimate": 0.00099688468093065,
+          "interval": null,
+          "accepted": 13931,
+          "failures": 13
+        },
+        "C": {
+          "estimate": 0.000321530883780045,
+          "interval": null,
+          "accepted": 13925,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "L",
+      "queries": 12104,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5540,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6007,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.09118573862637064,
+          "interval": null,
+          "accepted": 8859,
+          "failures": 1027
+        },
+        "M": {
+          "estimate": 0.007343587789804755,
+          "interval": null,
+          "accepted": 7902,
+          "failures": 70
+        },
+        "T": {
+          "estimate": 0.0010063850744740535,
+          "interval": null,
+          "accepted": 7839,
+          "failures": 7
+        },
+        "W": {
+          "estimate": 0.0010063850744740535,
+          "interval": null,
+          "accepted": 7839,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.00017294320322053716,
+          "interval": null,
+          "accepted": 7834,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "D",
+      "queries": 12104,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5540,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6007,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.09118573862637064,
+          "interval": null,
+          "accepted": 8859,
+          "failures": 1027
+        },
+        "M": {
+          "estimate": 0.007343587789804755,
+          "interval": null,
+          "accepted": 7902,
+          "failures": 70
+        },
+        "T": {
+          "estimate": 0.0010063850744740535,
+          "interval": null,
+          "accepted": 7839,
+          "failures": 7
+        },
+        "W": {
+          "estimate": 0.0010063850744740535,
+          "interval": null,
+          "accepted": 7839,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.00017294320322053716,
+          "interval": null,
+          "accepted": 7834,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 41004,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17031,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.804017041996348e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18808,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14205428292896716,
+          "interval": null,
+          "accepted": 25422,
+          "failures": 3450
+        },
+        "M": {
+          "estimate": 0.013148928328133708,
+          "interval": null,
+          "accepted": 22375,
+          "failures": 403
+        },
+        "T": {
+          "estimate": 0.0010917435978924639,
+          "interval": null,
+          "accepted": 22008,
+          "failures": 36
+        },
+        "W": {
+          "estimate": 0.0009681257585209592,
+          "interval": null,
+          "accepted": 22004,
+          "failures": 32
+        },
+        "C": {
+          "estimate": 0.0006231513669576745,
+          "interval": null,
+          "accepted": 21993,
+          "failures": 21
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 41004,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17028,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.8179596823457546e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18700,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14205829850420842,
+          "interval": null,
+          "accepted": 25355,
+          "failures": 3509
+        },
+        "M": {
+          "estimate": 0.014020011173613768,
+          "interval": null,
+          "accepted": 22278,
+          "failures": 432
+        },
+        "T": {
+          "estimate": 0.001078130418668314,
+          "interval": null,
+          "accepted": 21881,
+          "failures": 35
+        },
+        "W": {
+          "estimate": 0.0009535168347329943,
+          "interval": null,
+          "accepted": 21877,
+          "failures": 31
+        },
+        "C": {
+          "estimate": 0.0006276723035359119,
+          "interval": null,
+          "accepted": 21867,
+          "failures": 21
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 20531,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9687,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 7.3878609310759e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10437,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13214938439960464,
+          "interval": null,
+          "accepted": 14600,
+          "failures": 2048
+        },
+        "M": {
+          "estimate": 0.01594137423103759,
+          "interval": null,
+          "accepted": 12846,
+          "failures": 294
+        },
+        "T": {
+          "estimate": 0.0013862490277613058,
+          "interval": null,
+          "accepted": 12583,
+          "failures": 31
+        },
+        "W": {
+          "estimate": 0.001219158964272063,
+          "interval": null,
+          "accepted": 12580,
+          "failures": 28
+        },
+        "C": {
+          "estimate": 0.0007965470323838608,
+          "interval": null,
+          "accepted": 12570,
+          "failures": 18
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 20531,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9692,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 7.418552984219953e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10378,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13248225107423892,
+          "interval": null,
+          "accepted": 14557,
+          "failures": 2075
+        },
+        "M": {
+          "estimate": 0.016881751758246223,
+          "interval": null,
+          "accepted": 12799,
+          "failures": 317
+        },
+        "T": {
+          "estimate": 0.0013639266387682068,
+          "interval": null,
+          "accepted": 12512,
+          "failures": 30
+        },
+        "W": {
+          "estimate": 0.001196394831671003,
+          "interval": null,
+          "accepted": 12509,
+          "failures": 27
+        },
+        "C": {
+          "estimate": 0.0008006650100208068,
+          "interval": null,
+          "accepted": 12500,
+          "failures": 18
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 18360,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9178,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10781,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1435687335903399,
+          "interval": null,
+          "accepted": 16028,
+          "failures": 1680
+        },
+        "M": {
+          "estimate": 0.0034292828432760337,
+          "interval": null,
+          "accepted": 14380,
+          "failures": 32
+        },
+        "T": {
+          "estimate": 0.0031620337032878154,
+          "interval": null,
+          "accepted": 14368,
+          "failures": 20
+        },
+        "W": {
+          "estimate": 0.0010553320353008913,
+          "interval": null,
+          "accepted": 14358,
+          "failures": 10
+        },
+        "C": {
+          "estimate": 0.0010553320353008913,
+          "interval": null,
+          "accepted": 14358,
+          "failures": 10
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 18360,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9178,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10781,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1435687335903399,
+          "interval": null,
+          "accepted": 16028,
+          "failures": 1680
+        },
+        "M": {
+          "estimate": 0.0034292828432760337,
+          "interval": null,
+          "accepted": 14380,
+          "failures": 32
+        },
+        "T": {
+          "estimate": 0.0031620337032878154,
+          "interval": null,
+          "accepted": 14368,
+          "failures": 20
+        },
+        "W": {
+          "estimate": 0.0010553320353008913,
+          "interval": null,
+          "accepted": 14358,
+          "failures": 10
+        },
+        "C": {
+          "estimate": 0.0010553320353008913,
+          "interval": null,
+          "accepted": 14358,
+          "failures": 10
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 9300,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5741,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6510,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11695014689025943,
+          "interval": null,
+          "accepted": 8886,
+          "failures": 1033
+        },
+        "M": {
+          "estimate": 0.0027827326663673515,
+          "interval": null,
+          "accepted": 7873,
+          "failures": 20
+        },
+        "T": {
+          "estimate": 0.0023696997540106307,
+          "interval": null,
+          "accepted": 7866,
+          "failures": 13
+        },
+        "W": {
+          "estimate": 0.00024823599547605085,
+          "interval": null,
+          "accepted": 7857,
+          "failures": 4
+        },
+        "C": {
+          "estimate": 0.00024823599547605085,
+          "interval": null,
+          "accepted": 7857,
+          "failures": 4
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 9300,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5741,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6510,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11695014689025943,
+          "interval": null,
+          "accepted": 8886,
+          "failures": 1033
+        },
+        "M": {
+          "estimate": 0.0027827326663673515,
+          "interval": null,
+          "accepted": 7873,
+          "failures": 20
+        },
+        "T": {
+          "estimate": 0.0023696997540106307,
+          "interval": null,
+          "accepted": 7866,
+          "failures": 13
+        },
+        "W": {
+          "estimate": 0.00024823599547605085,
+          "interval": null,
+          "accepted": 7857,
+          "failures": 4
+        },
+        "C": {
+          "estimate": 0.00024823599547605085,
+          "interval": null,
+          "accepted": 7857,
+          "failures": 4
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "L",
+      "queries": 8568,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5036,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5503,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13198624933687608,
+          "interval": null,
+          "accepted": 7867,
+          "failures": 915
+        },
+        "M": {
+          "estimate": 0.0014539928699937707,
+          "interval": null,
+          "accepted": 6954,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.0014539928699937707,
+          "interval": null,
+          "accepted": 6954,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 6952,
+          "failures": 0
+        },
+        "C": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 6952,
+          "failures": 0
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "D",
+      "queries": 8568,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5036,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 5503,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13198624933687608,
+          "interval": null,
+          "accepted": 7867,
+          "failures": 915
+        },
+        "M": {
+          "estimate": 0.0014539928699937707,
+          "interval": null,
+          "accepted": 6954,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.0014539928699937707,
+          "interval": null,
+          "accepted": 6954,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 6952,
+          "failures": 0
+        },
+        "C": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 6952,
+          "failures": 0
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "L",
+      "queries": 4864,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3400,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3705,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.07809667535645748,
+          "interval": null,
+          "accepted": 4786,
+          "failures": 569
+        },
+        "M": {
+          "estimate": 0.0003832839106194983,
+          "interval": null,
+          "accepted": 4219,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.0003832839106194983,
+          "interval": null,
+          "accepted": 4219,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 4217,
+          "failures": 0
+        },
+        "C": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 4217,
+          "failures": 0
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "D",
+      "queries": 4864,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3400,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 3705,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.07809667535645748,
+          "interval": null,
+          "accepted": 4786,
+          "failures": 569
+        },
+        "M": {
+          "estimate": 0.0003832839106194983,
+          "interval": null,
+          "accepted": 4219,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.0003832839106194983,
+          "interval": null,
+          "accepted": 4219,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 4217,
+          "failures": 0
+        },
+        "C": {
+          "estimate": 0.0,
+          "interval": null,
+          "accepted": 4217,
+          "failures": 0
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 27234,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 15453,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17429,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15452887913492058,
+          "interval": null,
+          "accepted": 22993,
+          "failures": 2914
+        },
+        "M": {
+          "estimate": 0.0033474424225113228,
+          "interval": null,
+          "accepted": 20137,
+          "failures": 58
+        },
+        "T": {
+          "estimate": 0.002898284843613093,
+          "interval": null,
+          "accepted": 20121,
+          "failures": 42
+        },
+        "W": {
+          "estimate": 0.0004662500908651014,
+          "interval": null,
+          "accepted": 20093,
+          "failures": 14
+        },
+        "C": {
+          "estimate": 0.0004662500908651014,
+          "interval": null,
+          "accepted": 20093,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 27234,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 15535,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17388,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15579575695438286,
+          "interval": null,
+          "accepted": 22977,
+          "failures": 2933
+        },
+        "M": {
+          "estimate": 0.0032692540373642446,
+          "interval": null,
+          "accepted": 20098,
+          "failures": 54
+        },
+        "T": {
+          "estimate": 0.002898342966332939,
+          "interval": null,
+          "accepted": 20086,
+          "failures": 42
+        },
+        "W": {
+          "estimate": 0.0004662646513159582,
+          "interval": null,
+          "accepted": 20058,
+          "failures": 14
+        },
+        "C": {
+          "estimate": 0.0004662646513159582,
+          "interval": null,
+          "accepted": 20058,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 13503,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9206,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10008,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13227929166757627,
+          "interval": null,
+          "accepted": 12816,
+          "failures": 1519
+        },
+        "M": {
+          "estimate": 0.00251872384654307,
+          "interval": null,
+          "accepted": 11328,
+          "failures": 31
+        },
+        "T": {
+          "estimate": 0.002015813483233868,
+          "interval": null,
+          "accepted": 11319,
+          "failures": 22
+        },
+        "W": {
+          "estimate": 9.600969901690723e-05,
+          "interval": null,
+          "accepted": 11299,
+          "failures": 2
+        },
+        "C": {
+          "estimate": 9.600969901690723e-05,
+          "interval": null,
+          "accepted": 11299,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "multievent",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 13503,
+      "series": 16,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9232,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 9977,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13449984933792053,
+          "interval": null,
+          "accepted": 12806,
+          "failures": 1534
+        },
+        "M": {
+          "estimate": 0.0025199223896112902,
+          "interval": null,
+          "accepted": 11303,
+          "failures": 31
+        },
+        "T": {
+          "estimate": 0.002015923122953646,
+          "interval": null,
+          "accepted": 11294,
+          "failures": 22
+        },
+        "W": {
+          "estimate": 9.607640447932907e-05,
+          "interval": null,
+          "accepted": 11274,
+          "failures": 2
+        },
+        "C": {
+          "estimate": 9.607640447932907e-05,
+          "interval": null,
+          "accepted": 11274,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 49141,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23825,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.0575296108291032e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 28917,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1478471242678854,
+          "interval": [
+            0.13098595586528894,
+            0.16464693120111776
+          ],
+          "accepted": 40531,
+          "failures": 4900
+        },
+        "M": {
+          "estimate": 0.008088413046308491,
+          "interval": [
+            0.006287977445736158,
+            0.009986354231477637
+          ],
+          "accepted": 35851,
+          "failures": 220
+        },
+        "T": {
+          "estimate": 0.002229225790326343,
+          "interval": [
+            0.0014405473525418043,
+            0.0030897727236577715
+          ],
+          "accepted": 35692,
+          "failures": 61
+        },
+        "W": {
+          "estimate": 0.0020760823876886775,
+          "interval": [
+            0.001305569227488065,
+            0.0029514320021082345
+          ],
+          "accepted": 35688,
+          "failures": 57
+        },
+        "C": {
+          "estimate": 0.0020760823876886775,
+          "interval": [
+            0.001305569227488065,
+            0.0029514320021082345
+          ],
+          "accepted": 35688,
+          "failures": 57
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 49141,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23825,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.0575296108291032e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 28917,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1478471242678854,
+          "interval": [
+            0.13098595586528894,
+            0.16464693120111776
+          ],
+          "accepted": 40531,
+          "failures": 4900
+        },
+        "M": {
+          "estimate": 0.008088413046308491,
+          "interval": [
+            0.006287977445736158,
+            0.009986354231477637
+          ],
+          "accepted": 35851,
+          "failures": 220
+        },
+        "T": {
+          "estimate": 0.002229225790326343,
+          "interval": [
+            0.0014405473525418043,
+            0.0030897727236577715
+          ],
+          "accepted": 35692,
+          "failures": 61
+        },
+        "W": {
+          "estimate": 0.0020760823876886775,
+          "interval": [
+            0.001305569227488065,
+            0.0029514320021082345
+          ],
+          "accepted": 35688,
+          "failures": 57
+        },
+        "C": {
+          "estimate": 0.0020760823876886775,
+          "interval": [
+            0.001305569227488065,
+            0.0029514320021082345
+          ],
+          "accepted": 35688,
+          "failures": 57
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 24613,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13648,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.8312810255905922e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 16173,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14057767116766087,
+          "interval": [
+            0.1260857963816324,
+            0.15496267271027148
+          ],
+          "accepted": 22072,
+          "failures": 3313
+        },
+        "M": {
+          "estimate": 0.010479480300425215,
+          "interval": [
+            0.008102680077764261,
+            0.012921523997738311
+          ],
+          "accepted": 18952,
+          "failures": 193
+        },
+        "T": {
+          "estimate": 0.0030807372412248743,
+          "interval": [
+            0.001886132458427718,
+            0.004468177470195465
+          ],
+          "accepted": 18816,
+          "failures": 57
+        },
+        "W": {
+          "estimate": 0.002933143994798579,
+          "interval": [
+            0.0017531625352380164,
+            0.004333879531547025
+          ],
+          "accepted": 18813,
+          "failures": 54
+        },
+        "C": {
+          "estimate": 0.002933143994798579,
+          "interval": [
+            0.0017531625352380164,
+            0.004333879531547025
+          ],
+          "accepted": 18813,
+          "failures": 54
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 24613,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13648,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.8312810255905922e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 16173,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14057767116766087,
+          "interval": [
+            0.1260857963816324,
+            0.15496267271027148
+          ],
+          "accepted": 22072,
+          "failures": 3313
+        },
+        "M": {
+          "estimate": 0.010479480300425215,
+          "interval": [
+            0.008102680077764261,
+            0.012921523997738311
+          ],
+          "accepted": 18952,
+          "failures": 193
+        },
+        "T": {
+          "estimate": 0.0030807372412248743,
+          "interval": [
+            0.001886132458427718,
+            0.004468177470195465
+          ],
+          "accepted": 18816,
+          "failures": 57
+        },
+        "W": {
+          "estimate": 0.002933143994798579,
+          "interval": [
+            0.0017531625352380164,
+            0.004333879531547025
+          ],
+          "accepted": 18813,
+          "failures": 54
+        },
+        "C": {
+          "estimate": 0.002933143994798579,
+          "interval": [
+            0.0017531625352380164,
+            0.004333879531547025
+          ],
+          "accepted": 18813,
+          "failures": 54
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/none/ALL",
+      "schedule": "L",
+      "queries": 31677,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18470,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.685630004214075e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 20569,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13427393923437975,
+          "interval": [
+            0.11907996510831198,
+            0.14966534913797425
+          ],
+          "accepted": 27865,
+          "failures": 3426
+        },
+        "M": {
+          "estimate": 0.008451775444383008,
+          "interval": [
+            0.005122896491232497,
+            0.012168177211816832
+          ],
+          "accepted": 24528,
+          "failures": 89
+        },
+        "T": {
+          "estimate": 0.0009954931228304625,
+          "interval": [
+            0.0005372572229759708,
+            0.0015193847170037556
+          ],
+          "accepted": 24464,
+          "failures": 25
+        },
+        "W": {
+          "estimate": 0.000961823186122648,
+          "interval": [
+            0.0005138492499941722,
+            0.0014837997443308939
+          ],
+          "accepted": 24463,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.000961823186122648,
+          "interval": [
+            0.0005138492499941722,
+            0.0014837997443308939
+          ],
+          "accepted": 24463,
+          "failures": 24
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/none/ALL",
+      "schedule": "D",
+      "queries": 31677,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18470,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.685630004214075e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 20569,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13427393923437975,
+          "interval": [
+            0.11907996510831198,
+            0.14966534913797425
+          ],
+          "accepted": 27865,
+          "failures": 3426
+        },
+        "M": {
+          "estimate": 0.008451775444383008,
+          "interval": [
+            0.005122896491232497,
+            0.012168177211816832
+          ],
+          "accepted": 24528,
+          "failures": 89
+        },
+        "T": {
+          "estimate": 0.0009954931228304625,
+          "interval": [
+            0.0005372572229759708,
+            0.0015193847170037556
+          ],
+          "accepted": 24464,
+          "failures": 25
+        },
+        "W": {
+          "estimate": 0.000961823186122648,
+          "interval": [
+            0.0005138492499941722,
+            0.0014837997443308939
+          ],
+          "accepted": 24463,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.000961823186122648,
+          "interval": [
+            0.0005138492499941722,
+            0.0014837997443308939
+          ],
+          "accepted": 24463,
+          "failures": 24
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/none/matched_context",
+      "schedule": "L",
+      "queries": 16394,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10510,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.0444539379029605e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11806,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10335158882593376,
+          "interval": [
+            0.09060860994882892,
+            0.1166849097573231
+          ],
+          "accepted": 15511,
+          "failures": 2316
+        },
+        "M": {
+          "estimate": 0.00708606843288718,
+          "interval": [
+            0.003948456366039442,
+            0.010510664039340563
+          ],
+          "accepted": 13268,
+          "failures": 73
+        },
+        "T": {
+          "estimate": 0.0007204813336849949,
+          "interval": [
+            0.00036019954499551813,
+            0.0011256084123198085
+          ],
+          "accepted": 13211,
+          "failures": 16
+        },
+        "W": {
+          "estimate": 0.0006748145246164506,
+          "interval": [
+            0.00031593887341185194,
+            0.0010831481330392083
+          ],
+          "accepted": 13210,
+          "failures": 15
+        },
+        "C": {
+          "estimate": 0.0006748145246164506,
+          "interval": [
+            0.00031593887341185194,
+            0.0010831481330392083
+          ],
+          "accepted": 13210,
+          "failures": 15
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/none/matched_context",
+      "schedule": "D",
+      "queries": 16394,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10510,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.0444539379029605e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11806,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.10335158882593376,
+          "interval": [
+            0.09060860994882892,
+            0.1166849097573231
+          ],
+          "accepted": 15511,
+          "failures": 2316
+        },
+        "M": {
+          "estimate": 0.00708606843288718,
+          "interval": [
+            0.003948456366039442,
+            0.010510664039340563
+          ],
+          "accepted": 13268,
+          "failures": 73
+        },
+        "T": {
+          "estimate": 0.0007204813336849949,
+          "interval": [
+            0.00036019954499551813,
+            0.0011256084123198085
+          ],
+          "accepted": 13211,
+          "failures": 16
+        },
+        "W": {
+          "estimate": 0.0006748145246164506,
+          "interval": [
+            0.00031593887341185194,
+            0.0010831481330392083
+          ],
+          "accepted": 13210,
+          "failures": 15
+        },
+        "C": {
+          "estimate": 0.0006748145246164506,
+          "interval": [
+            0.00031593887341185194,
+            0.0010831481330392083
+          ],
+          "accepted": 13210,
+          "failures": 15
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 66602,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 35146,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.737850627646201e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 40590,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1603118142458799,
+          "interval": [
+            0.14658700474314662,
+            0.1742441372918009
+          ],
+          "accepted": 52395,
+          "failures": 7454
+        },
+        "M": {
+          "estimate": 0.011904971888784177,
+          "interval": [
+            0.009592954409628282,
+            0.01427194134057116
+          ],
+          "accepted": 45359,
+          "failures": 418
+        },
+        "T": {
+          "estimate": 0.002499638873695543,
+          "interval": [
+            0.0015508828642183548,
+            0.0036108464374283228
+          ],
+          "accepted": 45042,
+          "failures": 101
+        },
+        "W": {
+          "estimate": 0.0024391670728637358,
+          "interval": [
+            0.0014890122205761666,
+            0.003562738263929393
+          ],
+          "accepted": 45037,
+          "failures": 96
+        },
+        "C": {
+          "estimate": 0.0024391670728637358,
+          "interval": [
+            0.0014890122205761666,
+            0.003562738263929393
+          ],
+          "accepted": 45037,
+          "failures": 96
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 66602,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 35227,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.742461889837833e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 40490,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1584986194597221,
+          "interval": [
+            0.1448926358021803,
+            0.17228099145677808
+          ],
+          "accepted": 52281,
+          "failures": 7429
+        },
+        "M": {
+          "estimate": 0.010949334379696777,
+          "interval": [
+            0.00886932093227298,
+            0.01310105060050859
+          ],
+          "accepted": 45265,
+          "failures": 413
+        },
+        "T": {
+          "estimate": 0.002503288334587087,
+          "interval": [
+            0.0015538635576677984,
+            0.0036145830121378695
+          ],
+          "accepted": 44953,
+          "failures": 101
+        },
+        "W": {
+          "estimate": 0.002442678823379602,
+          "interval": [
+            0.0014906958108033632,
+            0.0035674540721763394
+          ],
+          "accepted": 44948,
+          "failures": 96
+        },
+        "C": {
+          "estimate": 0.002442678823379602,
+          "interval": [
+            0.0014906958108033632,
+            0.0035674540721763394
+          ],
+          "accepted": 44948,
+          "failures": 96
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 32424,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 19575,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.3852858456559e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 22014,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15132862919406526,
+          "interval": [
+            0.14038935708352862,
+            0.16253009553798686
+          ],
+          "accepted": 28655,
+          "failures": 4447
+        },
+        "M": {
+          "estimate": 0.01614152472626533,
+          "interval": [
+            0.012875377405756346,
+            0.01940808035710987
+          ],
+          "accepted": 24568,
+          "failures": 360
+        },
+        "T": {
+          "estimate": 0.0035244424773959314,
+          "interval": [
+            0.0021530110074638956,
+            0.005143260182721777
+          ],
+          "accepted": 24304,
+          "failures": 96
+        },
+        "W": {
+          "estimate": 0.003415680897285127,
+          "interval": [
+            0.0020468274947979233,
+            0.005032593616470275
+          ],
+          "accepted": 24299,
+          "failures": 91
+        },
+        "C": {
+          "estimate": 0.003415680897285127,
+          "interval": [
+            0.0020468274947979233,
+            0.005032593616470275
+          ],
+          "accepted": 24299,
+          "failures": 91
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 32424,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 19601,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.392473548383564e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 21945,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14979521981721963,
+          "interval": [
+            0.13916062498590406,
+            0.16045937402899332
+          ],
+          "accepted": 28577,
+          "failures": 4422
+        },
+        "M": {
+          "estimate": 0.01521084547657369,
+          "interval": [
+            0.012256822449910948,
+            0.018209567341596265
+          ],
+          "accepted": 24512,
+          "failures": 357
+        },
+        "T": {
+          "estimate": 0.003530762516716357,
+          "interval": [
+            0.002157061095110998,
+            0.005148834502261313
+          ],
+          "accepted": 24251,
+          "failures": 96
+        },
+        "W": {
+          "estimate": 0.0034217543488972253,
+          "interval": [
+            0.002048949152281853,
+            0.005041078238748229
+          ],
+          "accepted": 24246,
+          "failures": 91
+        },
+        "C": {
+          "estimate": 0.0034217543488972253,
+          "interval": [
+            0.002048949152281853,
+            0.005041078238748229
+          ],
+          "accepted": 24246,
+          "failures": 91
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 74368,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 25158,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.2007684918347743e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 30489,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12919828006516168,
+          "interval": [
+            0.11478273239860642,
+            0.14357498451605855
+          ],
+          "accepted": 46452,
+          "failures": 5667
+        },
+        "M": {
+          "estimate": 0.011507730408308605,
+          "interval": [
+            0.009189888890388442,
+            0.013773999680563495
+          ],
+          "accepted": 41410,
+          "failures": 625
+        },
+        "T": {
+          "estimate": 0.0022495225554506684,
+          "interval": [
+            0.001366650752092433,
+            0.0032634418999161695
+          ],
+          "accepted": 40866,
+          "failures": 81
+        },
+        "W": {
+          "estimate": 0.002102147908024516,
+          "interval": [
+            0.0012474120594700164,
+            0.00310108506997251
+          ],
+          "accepted": 40862,
+          "failures": 77
+        },
+        "C": {
+          "estimate": 0.0011750812948203633,
+          "interval": [
+            0.0005053674970513282,
+            0.0020533758506379347
+          ],
+          "accepted": 40835,
+          "failures": 50
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 74368,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 25158,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 1.2007684918347743e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 30489,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12919828006516168,
+          "interval": [
+            0.11478273239860642,
+            0.14357498451605855
+          ],
+          "accepted": 46452,
+          "failures": 5667
+        },
+        "M": {
+          "estimate": 0.011507730408308605,
+          "interval": [
+            0.009189888890388442,
+            0.013773999680563495
+          ],
+          "accepted": 41410,
+          "failures": 625
+        },
+        "T": {
+          "estimate": 0.0022495225554506684,
+          "interval": [
+            0.001366650752092433,
+            0.0032634418999161695
+          ],
+          "accepted": 40866,
+          "failures": 81
+        },
+        "W": {
+          "estimate": 0.002102147908024516,
+          "interval": [
+            0.0012474120594700164,
+            0.00310108506997251
+          ],
+          "accepted": 40862,
+          "failures": 77
+        },
+        "C": {
+          "estimate": 0.0011750812948203633,
+          "interval": [
+            0.0005053674970513282,
+            0.0020533758506379347
+          ],
+          "accepted": 40835,
+          "failures": 50
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 37738,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 14263,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 2.0662754809447462e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 16945,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12479922930267942,
+          "interval": [
+            0.11103381202372338,
+            0.13878854053742412
+          ],
+          "accepted": 26793,
+          "failures": 3390
+        },
+        "M": {
+          "estimate": 0.014500069125205413,
+          "interval": [
+            0.011545044833864143,
+            0.01749631191019044
+          ],
+          "accepted": 23832,
+          "failures": 429
+        },
+        "T": {
+          "estimate": 0.003242638363174721,
+          "interval": [
+            0.0018565436729941361,
+            0.004891126408966211
+          ],
+          "accepted": 23479,
+          "failures": 76
+        },
+        "W": {
+          "estimate": 0.0030955319795610463,
+          "interval": [
+            0.0017240467565715093,
+            0.00476094269110193
+          ],
+          "accepted": 23476,
+          "failures": 73
+        },
+        "C": {
+          "estimate": 0.0016649221139185258,
+          "interval": [
+            0.000676479966394861,
+            0.002994921358238189
+          ],
+          "accepted": 23450,
+          "failures": 47
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 37738,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 14263,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 2.0662754809447462e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 16945,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12479922930267942,
+          "interval": [
+            0.11103381202372338,
+            0.13878854053742412
+          ],
+          "accepted": 26793,
+          "failures": 3390
+        },
+        "M": {
+          "estimate": 0.014500069125205413,
+          "interval": [
+            0.011545044833864143,
+            0.01749631191019044
+          ],
+          "accepted": 23832,
+          "failures": 429
+        },
+        "T": {
+          "estimate": 0.003242638363174721,
+          "interval": [
+            0.0018565436729941361,
+            0.004891126408966211
+          ],
+          "accepted": 23479,
+          "failures": 76
+        },
+        "W": {
+          "estimate": 0.0030955319795610463,
+          "interval": [
+            0.0017240467565715093,
+            0.00476094269110193
+          ],
+          "accepted": 23476,
+          "failures": 73
+        },
+        "C": {
+          "estimate": 0.0016649221139185258,
+          "interval": [
+            0.000676479966394861,
+            0.002994921358238189
+          ],
+          "accepted": 23450,
+          "failures": 47
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "L",
+      "queries": 49787,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 20836,
+          "opposite_groups": 2,
+          "minimum_lookup_mismatch": 3.030636325278808e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23484,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11844737008080718,
+          "interval": [
+            0.10550643642501593,
+            0.13210704814526117
+          ],
+          "accepted": 33651,
+          "failures": 3983
+        },
+        "M": {
+          "estimate": 0.008895823253202094,
+          "interval": [
+            0.006298698082372367,
+            0.011634665512626348
+          ],
+          "accepted": 29959,
+          "failures": 291
+        },
+        "T": {
+          "estimate": 0.0010056002483392562,
+          "interval": [
+            0.0005264231671456668,
+            0.001570060284002188
+          ],
+          "accepted": 29696,
+          "failures": 28
+        },
+        "W": {
+          "estimate": 0.0009664882463116532,
+          "interval": [
+            0.0005016737753134707,
+            0.0015226736710816488
+          ],
+          "accepted": 29695,
+          "failures": 27
+        },
+        "C": {
+          "estimate": 0.0008206962959876329,
+          "interval": [
+            0.0003843515500747243,
+            0.0013651580322584082
+          ],
+          "accepted": 29688,
+          "failures": 20
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "D",
+      "queries": 49787,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 20836,
+          "opposite_groups": 2,
+          "minimum_lookup_mismatch": 3.030636325278808e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23484,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.11844737008080718,
+          "interval": [
+            0.10550643642501593,
+            0.13210704814526117
+          ],
+          "accepted": 33651,
+          "failures": 3983
+        },
+        "M": {
+          "estimate": 0.008895823253202094,
+          "interval": [
+            0.006298698082372367,
+            0.011634665512626348
+          ],
+          "accepted": 29959,
+          "failures": 291
+        },
+        "T": {
+          "estimate": 0.0010056002483392562,
+          "interval": [
+            0.0005264231671456668,
+            0.001570060284002188
+          ],
+          "accepted": 29696,
+          "failures": 28
+        },
+        "W": {
+          "estimate": 0.0009664882463116532,
+          "interval": [
+            0.0005016737753134707,
+            0.0015226736710816488
+          ],
+          "accepted": 29695,
+          "failures": 27
+        },
+        "C": {
+          "estimate": 0.0008206962959876329,
+          "interval": [
+            0.0003843515500747243,
+            0.0013651580322584082
+          ],
+          "accepted": 29688,
+          "failures": 20
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "L",
+      "queries": 25622,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11449,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.5472263693491435e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13056,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.09217278991415068,
+          "interval": [
+            0.07963622218149369,
+            0.10595725160900239
+          ],
+          "accepted": 18938,
+          "failures": 2162
+        },
+        "M": {
+          "estimate": 0.008677149658016296,
+          "interval": [
+            0.006007217097978107,
+            0.01152200975458305
+          ],
+          "accepted": 16965,
+          "failures": 189
+        },
+        "T": {
+          "estimate": 0.0007385869916999151,
+          "interval": [
+            0.0003942824177728043,
+            0.0011280402055707504
+          ],
+          "accepted": 16794,
+          "failures": 18
+        },
+        "W": {
+          "estimate": 0.000685378596159678,
+          "interval": [
+            0.0003446109609010607,
+            0.0010745706411457038
+          ],
+          "accepted": 16793,
+          "failures": 17
+        },
+        "C": {
+          "estimate": 0.000603846404755764,
+          "interval": [
+            0.0002927956482753408,
+            0.0009755814506589868
+          ],
+          "accepted": 16790,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "D",
+      "queries": 25622,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11449,
+          "opposite_groups": 1,
+          "minimum_lookup_mismatch": 3.5472263693491435e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13056,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.09217278991415068,
+          "interval": [
+            0.07963622218149369,
+            0.10595725160900239
+          ],
+          "accepted": 18938,
+          "failures": 2162
+        },
+        "M": {
+          "estimate": 0.008677149658016296,
+          "interval": [
+            0.006007217097978107,
+            0.01152200975458305
+          ],
+          "accepted": 16965,
+          "failures": 189
+        },
+        "T": {
+          "estimate": 0.0007385869916999151,
+          "interval": [
+            0.0003942824177728043,
+            0.0011280402055707504
+          ],
+          "accepted": 16794,
+          "failures": 18
+        },
+        "W": {
+          "estimate": 0.000685378596159678,
+          "interval": [
+            0.0003446109609010607,
+            0.0010745706411457038
+          ],
+          "accepted": 16793,
+          "failures": 17
+        },
+        "C": {
+          "estimate": 0.000603846404755764,
+          "interval": [
+            0.0002927956482753408,
+            0.0009755814506589868
+          ],
+          "accepted": 16790,
+          "failures": 14
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 86653,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 34969,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.6126400811765e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 40491,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14130601028010606,
+          "interval": [
+            0.1289669087368485,
+            0.15373483453121156
+          ],
+          "accepted": 54092,
+          "failures": 7464
+        },
+        "M": {
+          "estimate": 0.017775243433479103,
+          "interval": [
+            0.01466146303942585,
+            0.02091267304503297
+          ],
+          "accepted": 47690,
+          "failures": 1062
+        },
+        "T": {
+          "estimate": 0.002984767212467725,
+          "interval": [
+            0.0018286902946717384,
+            0.00433638550626132
+          ],
+          "accepted": 46751,
+          "failures": 123
+        },
+        "W": {
+          "estimate": 0.0029116289679878933,
+          "interval": [
+            0.0017615157996756531,
+            0.004244157932683227
+          ],
+          "accepted": 46746,
+          "failures": 118
+        },
+        "C": {
+          "estimate": 0.002189317614219832,
+          "interval": [
+            0.001210486042381846,
+            0.0033527730804428016
+          ],
+          "accepted": 46713,
+          "failures": 85
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 86653,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 35026,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 7.622914631445039e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 40379,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14070879339989076,
+          "interval": [
+            0.1283758892178971,
+            0.15325679851256033
+          ],
+          "accepted": 53966,
+          "failures": 7481
+        },
+        "M": {
+          "estimate": 0.01784252287712917,
+          "interval": [
+            0.014892670616551697,
+            0.02078228712841625
+          ],
+          "accepted": 47565,
+          "failures": 1080
+        },
+        "T": {
+          "estimate": 0.002992314855114323,
+          "interval": [
+            0.0018325388412420668,
+            0.004345316801209701
+          ],
+          "accepted": 46608,
+          "failures": 123
+        },
+        "W": {
+          "estimate": 0.0029189610679321047,
+          "interval": [
+            0.0017647508956811892,
+            0.004253232812697181
+          ],
+          "accepted": 46603,
+          "failures": 118
+        },
+        "C": {
+          "estimate": 0.0021959650980235734,
+          "interval": [
+            0.0012127315646156768,
+            0.003365862575669185
+          ],
+          "accepted": 46570,
+          "failures": 85
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 43024,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 19908,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 8.330105705101144e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 22455,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13407220357951075,
+          "interval": [
+            0.12318864092272745,
+            0.14514473979865036
+          ],
+          "accepted": 30760,
+          "failures": 4259
+        },
+        "M": {
+          "estimate": 0.02239011944990449,
+          "interval": [
+            0.01830733087278673,
+            0.026498577649900434
+          ],
+          "accepted": 27249,
+          "failures": 748
+        },
+        "T": {
+          "estimate": 0.004429236041153121,
+          "interval": [
+            0.0027288645744924797,
+            0.0064172996712764325
+          ],
+          "accepted": 26619,
+          "failures": 118
+        },
+        "W": {
+          "estimate": 0.004274820664951839,
+          "interval": [
+            0.0026138140505092703,
+            0.006216253028407219
+          ],
+          "accepted": 26614,
+          "failures": 113
+        },
+        "C": {
+          "estimate": 0.0031951381859122883,
+          "interval": [
+            0.0017907864932658693,
+            0.004863010403537691
+          ],
+          "accepted": 26581,
+          "failures": 80
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 43024,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 19944,
+          "opposite_groups": 4,
+          "minimum_lookup_mismatch": 8.339895857138048e-05
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 22395,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.13445617303613547,
+          "interval": [
+            0.12350282872213841,
+            0.14557238729319327
+          ],
+          "accepted": 30700,
+          "failures": 4278
+        },
+        "M": {
+          "estimate": 0.022869731423451053,
+          "interval": [
+            0.018841330812820793,
+            0.026954940056409304
+          ],
+          "accepted": 27189,
+          "failures": 767
+        },
+        "T": {
+          "estimate": 0.004442593779028363,
+          "interval": [
+            0.002737635687603316,
+            0.006436182722426726
+          ],
+          "accepted": 26540,
+          "failures": 118
+        },
+        "W": {
+          "estimate": 0.004287749420279226,
+          "interval": [
+            0.0026201867752769174,
+            0.006231793097495713
+          ],
+          "accepted": 26535,
+          "failures": 113
+        },
+        "C": {
+          "estimate": 0.0032071064616695137,
+          "interval": [
+            0.001794102076398033,
+            0.004886828377471906
+          ],
+          "accepted": 26502,
+          "failures": 80
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 38801,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17995,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23054,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14738546480139167,
+          "interval": [
+            0.13142327840890006,
+            0.163779127031917
+          ],
+          "accepted": 33829,
+          "failures": 3570
+        },
+        "M": {
+          "estimate": 0.0029265535846230294,
+          "interval": [
+            0.0013469693070062528,
+            0.004785330548301065
+          ],
+          "accepted": 30311,
+          "failures": 52
+        },
+        "T": {
+          "estimate": 0.0024070441809575928,
+          "interval": [
+            0.0009184531778906366,
+            0.004184957509435288
+          ],
+          "accepted": 30292,
+          "failures": 33
+        },
+        "W": {
+          "estimate": 0.0004600160373586232,
+          "interval": [
+            7.16958622817999e-05,
+            0.0010221943635177332
+          ],
+          "accepted": 30269,
+          "failures": 10
+        },
+        "C": {
+          "estimate": 0.0004600160373586232,
+          "interval": [
+            7.16958622817999e-05,
+            0.0010221943635177332
+          ],
+          "accepted": 30269,
+          "failures": 10
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 38801,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 17995,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 23054,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.14738546480139167,
+          "interval": [
+            0.13142327840890006,
+            0.163779127031917
+          ],
+          "accepted": 33829,
+          "failures": 3570
+        },
+        "M": {
+          "estimate": 0.0029265535846230294,
+          "interval": [
+            0.0013469693070062528,
+            0.004785330548301065
+          ],
+          "accepted": 30311,
+          "failures": 52
+        },
+        "T": {
+          "estimate": 0.0024070441809575928,
+          "interval": [
+            0.0009184531778906366,
+            0.004184957509435288
+          ],
+          "accepted": 30292,
+          "failures": 33
+        },
+        "W": {
+          "estimate": 0.0004600160373586232,
+          "interval": [
+            7.16958622817999e-05,
+            0.0010221943635177332
+          ],
+          "accepted": 30269,
+          "failures": 10
+        },
+        "C": {
+          "estimate": 0.0004600160373586232,
+          "interval": [
+            7.16958622817999e-05,
+            0.0010221943635177332
+          ],
+          "accepted": 30269,
+          "failures": 10
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 19727,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11360,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13872,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12530251134579948,
+          "interval": [
+            0.11099158911105554,
+            0.13970637934181934
+          ],
+          "accepted": 18778,
+          "failures": 2227
+        },
+        "M": {
+          "estimate": 0.002288468447264713,
+          "interval": [
+            0.0010454667403110188,
+            0.0037692470102187146
+          ],
+          "accepted": 16585,
+          "failures": 34
+        },
+        "T": {
+          "estimate": 0.001784721155362216,
+          "interval": [
+            0.0006511786979393704,
+            0.003221285809245187
+          ],
+          "accepted": 16574,
+          "failures": 23
+        },
+        "W": {
+          "estimate": 0.0005711295231157561,
+          "interval": [
+            8.467741370791945e-05,
+            0.0012603943695946287
+          ],
+          "accepted": 16558,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0005711295231157561,
+          "interval": [
+            8.467741370791945e-05,
+            0.0012603943695946287
+          ],
+          "accepted": 16558,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 19727,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11360,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 13872,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12530251134579948,
+          "interval": [
+            0.11099158911105554,
+            0.13970637934181934
+          ],
+          "accepted": 18778,
+          "failures": 2227
+        },
+        "M": {
+          "estimate": 0.002288468447264713,
+          "interval": [
+            0.0010454667403110188,
+            0.0037692470102187146
+          ],
+          "accepted": 16585,
+          "failures": 34
+        },
+        "T": {
+          "estimate": 0.001784721155362216,
+          "interval": [
+            0.0006511786979393704,
+            0.003221285809245187
+          ],
+          "accepted": 16574,
+          "failures": 23
+        },
+        "W": {
+          "estimate": 0.0005711295231157561,
+          "interval": [
+            8.467741370791945e-05,
+            0.0012603943695946287
+          ],
+          "accepted": 16558,
+          "failures": 7
+        },
+        "C": {
+          "estimate": 0.0005711295231157561,
+          "interval": [
+            8.467741370791945e-05,
+            0.0012603943695946287
+          ],
+          "accepted": 16558,
+          "failures": 7
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "L",
+      "queries": 18105,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10394,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11823,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12485500616250604,
+          "interval": [
+            0.1116200356831993,
+            0.13931150507729756
+          ],
+          "accepted": 16692,
+          "failures": 1852
+        },
+        "M": {
+          "estimate": 0.0008383823551026656,
+          "interval": [
+            1.8907165815844207e-05,
+            0.0018966564651308336
+          ],
+          "accepted": 14845,
+          "failures": 5
+        },
+        "T": {
+          "estimate": 0.0008197637094140636,
+          "interval": [
+            0.0,
+            0.0018780378194422317
+          ],
+          "accepted": 14843,
+          "failures": 3
+        },
+        "W": {
+          "estimate": 0.0005723346519641292,
+          "interval": [
+            0.0,
+            0.0015500918302173753
+          ],
+          "accepted": 14842,
+          "failures": 2
+        },
+        "C": {
+          "estimate": 0.0005723346519641292,
+          "interval": [
+            0.0,
+            0.0015500918302173753
+          ],
+          "accepted": 14842,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "D",
+      "queries": 18105,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 10394,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 11823,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.12485500616250604,
+          "interval": [
+            0.1116200356831993,
+            0.13931150507729756
+          ],
+          "accepted": 16692,
+          "failures": 1852
+        },
+        "M": {
+          "estimate": 0.0008383823551026656,
+          "interval": [
+            1.8907165815844207e-05,
+            0.0018966564651308336
+          ],
+          "accepted": 14845,
+          "failures": 5
+        },
+        "T": {
+          "estimate": 0.0008197637094140636,
+          "interval": [
+            0.0,
+            0.0018780378194422317
+          ],
+          "accepted": 14843,
+          "failures": 3
+        },
+        "W": {
+          "estimate": 0.0005723346519641292,
+          "interval": [
+            0.0,
+            0.0015500918302173753
+          ],
+          "accepted": 14842,
+          "failures": 2
+        },
+        "C": {
+          "estimate": 0.0005723346519641292,
+          "interval": [
+            0.0,
+            0.0015500918302173753
+          ],
+          "accepted": 14842,
+          "failures": 2
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "L",
+      "queries": 10435,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6952,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7920,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.07187579142489571,
+          "interval": [
+            0.062464254265518854,
+            0.08207098618474098
+          ],
+          "accepted": 10249,
+          "failures": 1157
+        },
+        "M": {
+          "estimate": 0.000353472210112679,
+          "interval": [
+            0.0,
+            0.0009175989855002785
+          ],
+          "accepted": 9094,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.000353472210112679,
+          "interval": [
+            0.0,
+            0.0009175989855002785
+          ],
+          "accepted": 9094,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.00021065456527492047,
+          "interval": [
+            0.0,
+            0.0006319636958247615
+          ],
+          "accepted": 9093,
+          "failures": 1
+        },
+        "C": {
+          "estimate": 0.00021065456527492047,
+          "interval": [
+            0.0,
+            0.0006319636958247615
+          ],
+          "accepted": 9093,
+          "failures": 1
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "D",
+      "queries": 10435,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 6952,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 7920,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.07187579142489571,
+          "interval": [
+            0.062464254265518854,
+            0.08207098618474098
+          ],
+          "accepted": 10249,
+          "failures": 1157
+        },
+        "M": {
+          "estimate": 0.000353472210112679,
+          "interval": [
+            0.0,
+            0.0009175989855002785
+          ],
+          "accepted": 9094,
+          "failures": 2
+        },
+        "T": {
+          "estimate": 0.000353472210112679,
+          "interval": [
+            0.0,
+            0.0009175989855002785
+          ],
+          "accepted": 9094,
+          "failures": 2
+        },
+        "W": {
+          "estimate": 0.00021065456527492047,
+          "interval": [
+            0.0,
+            0.0006319636958247615
+          ],
+          "accepted": 9093,
+          "failures": 1
+        },
+        "C": {
+          "estimate": 0.00021065456527492047,
+          "interval": [
+            0.0,
+            0.0006319636958247615
+          ],
+          "accepted": 9093,
+          "failures": 1
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 57556,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 31202,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 37286,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15309122608112705,
+          "interval": [
+            0.13738310422409317,
+            0.16919798405521336
+          ],
+          "accepted": 48262,
+          "failures": 6070
+        },
+        "M": {
+          "estimate": 0.002757164003571092,
+          "interval": [
+            0.0013699251466585238,
+            0.00442925723148184
+          ],
+          "accepted": 42290,
+          "failures": 98
+        },
+        "T": {
+          "estimate": 0.0021439501386766287,
+          "interval": [
+            0.0009577576568488862,
+            0.003596318321118744
+          ],
+          "accepted": 42263,
+          "failures": 71
+        },
+        "W": {
+          "estimate": 0.0008184940882863646,
+          "interval": [
+            0.00023863304567575002,
+            0.0015634278478685343
+          ],
+          "accepted": 42216,
+          "failures": 24
+        },
+        "C": {
+          "estimate": 0.0008184940882863646,
+          "interval": [
+            0.00023863304567575002,
+            0.0015634278478685343
+          ],
+          "accepted": 42216,
+          "failures": 24
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 57556,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 31443,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 37224,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.15475579487826863,
+          "interval": [
+            0.13909714304274995,
+            0.17080810267144234
+          ],
+          "accepted": 48237,
+          "failures": 6096
+        },
+        "M": {
+          "estimate": 0.0026981839270143033,
+          "interval": [
+            0.0013259326922091513,
+            0.004362153641643894
+          ],
+          "accepted": 42233,
+          "failures": 92
+        },
+        "T": {
+          "estimate": 0.0021149604224419984,
+          "interval": [
+            0.0009196747731936506,
+            0.003576143406934614
+          ],
+          "accepted": 42209,
+          "failures": 68
+        },
+        "W": {
+          "estimate": 0.000788398534387857,
+          "interval": [
+            0.0002013081913485521,
+            0.0015373251573288923
+          ],
+          "accepted": 42162,
+          "failures": 21
+        },
+        "C": {
+          "estimate": 0.000788398534387857,
+          "interval": [
+            0.0002013081913485521,
+            0.0015373251573288923
+          ],
+          "accepted": 42162,
+          "failures": 21
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 28427,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18549,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 21276,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1367343069169999,
+          "interval": [
+            0.12287690572047671,
+            0.15065396926500563
+          ],
+          "accepted": 26809,
+          "failures": 3224
+        },
+        "M": {
+          "estimate": 0.0028329703263421527,
+          "interval": [
+            0.0015359542275060196,
+            0.004384933698080922
+          ],
+          "accepted": 23646,
+          "failures": 61
+        },
+        "T": {
+          "estimate": 0.0022934660788089156,
+          "interval": [
+            0.0010843495052489324,
+            0.0037808450116046067
+          ],
+          "accepted": 23633,
+          "failures": 48
+        },
+        "W": {
+          "estimate": 0.001137903552141738,
+          "interval": [
+            0.0003625999520165976,
+            0.002151287123384609
+          ],
+          "accepted": 23602,
+          "failures": 17
+        },
+        "C": {
+          "estimate": 0.001137903552141738,
+          "interval": [
+            0.0003625999520165976,
+            0.002151287123384609
+          ],
+          "accepted": 23602,
+          "failures": 17
+        }
+      }
+    },
+    {
+      "cohort": "original",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 28427,
+      "series": 30,
+      "signatures": {
+        "req": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 18639,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        },
+        "cat": {
+          "domain": "same schedule-specific T-accepted queries",
+          "groups": 21228,
+          "opposite_groups": 0,
+          "minimum_lookup_mismatch": 0.0
+        }
+      },
+      "metrics": {
+        "P": {
+          "estimate": 0.1386123389276024,
+          "interval": [
+            0.12461766047254864,
+            0.1528328751663016
+          ],
+          "accepted": 26795,
+          "failures": 3246
+        },
+        "M": {
+          "estimate": 0.0028060177968033174,
+          "interval": [
+            0.0014999459428052119,
+            0.004358975405258065
+          ],
+          "accepted": 23609,
+          "failures": 60
+        },
+        "T": {
+          "estimate": 0.002265923010518604,
+          "interval": [
+            0.001054910051817448,
+            0.0037569891403563516
+          ],
+          "accepted": 23596,
+          "failures": 47
+        },
+        "W": {
+          "estimate": 0.0011090261073934955,
+          "interval": [
+            0.0003256621021945126,
+            0.0021211038034739133
+          ],
+          "accepted": 23565,
+          "failures": 16
+        },
+        "C": {
+          "estimate": 0.0011090261073934955,
+          "interval": [
+            0.0003256621021945126,
+            0.0021211038034739133
+          ],
+          "accepted": 23565,
+          "failures": 16
+        }
+      }
+    }
+  ],
+  "density": {
+    "analysis_timing": "post-run descriptive diagnostic; not preregistered new hypothesis",
+    "cells": [
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 3422,
+        "singleton_groups": 2972,
+        "multistate_groups": 219,
+        "rows_in_multistate_groups": 607,
+        "T_accepted_rows": 4141
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 3644,
+        "singleton_groups": 3336,
+        "multistate_groups": 46,
+        "rows_in_multistate_groups": 154,
+        "T_accepted_rows": 4141
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 3422,
+        "singleton_groups": 2972,
+        "multistate_groups": 219,
+        "rows_in_multistate_groups": 607,
+        "T_accepted_rows": 4141
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 3644,
+        "singleton_groups": 3336,
+        "multistate_groups": 46,
+        "rows_in_multistate_groups": 154,
+        "T_accepted_rows": 4141
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 8330,
+        "singleton_groups": 7341,
+        "multistate_groups": 505,
+        "rows_in_multistate_groups": 1331,
+        "T_accepted_rows": 9894
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 8871,
+        "singleton_groups": 8241,
+        "multistate_groups": 117,
+        "rows_in_multistate_groups": 342,
+        "T_accepted_rows": 9894
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 8323,
+        "singleton_groups": 7348,
+        "multistate_groups": 488,
+        "rows_in_multistate_groups": 1292,
+        "T_accepted_rows": 9868
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 8840,
+        "singleton_groups": 8205,
+        "multistate_groups": 122,
+        "rows_in_multistate_groups": 352,
+        "T_accepted_rows": 9868
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 4532,
+        "singleton_groups": 4050,
+        "multistate_groups": 254,
+        "rows_in_multistate_groups": 631,
+        "T_accepted_rows": 5244
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 4787,
+        "singleton_groups": 4491,
+        "multistate_groups": 62,
+        "rows_in_multistate_groups": 184,
+        "T_accepted_rows": 5244
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 4526,
+        "singleton_groups": 4058,
+        "multistate_groups": 242,
+        "rows_in_multistate_groups": 607,
+        "T_accepted_rows": 5224
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 4765,
+        "singleton_groups": 4467,
+        "multistate_groups": 64,
+        "rows_in_multistate_groups": 188,
+        "T_accepted_rows": 5224
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 8244,
+        "singleton_groups": 7008,
+        "multistate_groups": 497,
+        "rows_in_multistate_groups": 1332,
+        "T_accepted_rows": 10185
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 8788,
+        "singleton_groups": 7902,
+        "multistate_groups": 103,
+        "rows_in_multistate_groups": 320,
+        "T_accepted_rows": 10185
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 8239,
+        "singleton_groups": 7026,
+        "multistate_groups": 476,
+        "rows_in_multistate_groups": 1278,
+        "T_accepted_rows": 10146
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 8756,
+        "singleton_groups": 7877,
+        "multistate_groups": 105,
+        "rows_in_multistate_groups": 324,
+        "T_accepted_rows": 10146
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 4564,
+        "singleton_groups": 3831,
+        "multistate_groups": 250,
+        "rows_in_multistate_groups": 642,
+        "T_accepted_rows": 5640
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 4823,
+        "singleton_groups": 4267,
+        "multistate_groups": 53,
+        "rows_in_multistate_groups": 172,
+        "T_accepted_rows": 5640
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 4567,
+        "singleton_groups": 3850,
+        "multistate_groups": 235,
+        "rows_in_multistate_groups": 607,
+        "T_accepted_rows": 5623
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 4807,
+        "singleton_groups": 4252,
+        "multistate_groups": 54,
+        "rows_in_multistate_groups": 174,
+        "T_accepted_rows": 5623
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 7539,
+        "singleton_groups": 6509,
+        "multistate_groups": 538,
+        "rows_in_multistate_groups": 1436,
+        "T_accepted_rows": 9245
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 8141,
+        "singleton_groups": 7515,
+        "multistate_groups": 106,
+        "rows_in_multistate_groups": 320,
+        "T_accepted_rows": 9245
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 7558,
+        "singleton_groups": 6549,
+        "multistate_groups": 515,
+        "rows_in_multistate_groups": 1384,
+        "T_accepted_rows": 9237
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 8123,
+        "singleton_groups": 7488,
+        "multistate_groups": 115,
+        "rows_in_multistate_groups": 339,
+        "T_accepted_rows": 9237
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 4445,
+        "singleton_groups": 3982,
+        "multistate_groups": 237,
+        "rows_in_multistate_groups": 592,
+        "T_accepted_rows": 5138
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 4693,
+        "singleton_groups": 4410,
+        "multistate_groups": 58,
+        "rows_in_multistate_groups": 176,
+        "T_accepted_rows": 5138
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 4456,
+        "singleton_groups": 4010,
+        "multistate_groups": 223,
+        "rows_in_multistate_groups": 564,
+        "T_accepted_rows": 5132
+      },
+      {
+        "cohort": "iem_rio",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 4682,
+        "singleton_groups": 4394,
+        "multistate_groups": 63,
+        "rows_in_multistate_groups": 186,
+        "T_accepted_rows": 5132
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 12018,
+        "singleton_groups": 9832,
+        "multistate_groups": 1037,
+        "rows_in_multistate_groups": 4088,
+        "T_accepted_rows": 16967
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 13626,
+        "singleton_groups": 11902,
+        "multistate_groups": 114,
+        "rows_in_multistate_groups": 551,
+        "T_accepted_rows": 16967
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 12018,
+        "singleton_groups": 9832,
+        "multistate_groups": 1037,
+        "rows_in_multistate_groups": 4088,
+        "T_accepted_rows": 16967
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 13626,
+        "singleton_groups": 11902,
+        "multistate_groups": 114,
+        "rows_in_multistate_groups": 551,
+        "T_accepted_rows": 16967
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 6848,
+        "singleton_groups": 5774,
+        "multistate_groups": 559,
+        "rows_in_multistate_groups": 1861,
+        "T_accepted_rows": 8954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 7617,
+        "singleton_groups": 6871,
+        "multistate_groups": 81,
+        "rows_in_multistate_groups": 320,
+        "T_accepted_rows": 8954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 6848,
+        "singleton_groups": 5774,
+        "multistate_groups": 559,
+        "rows_in_multistate_groups": 1861,
+        "T_accepted_rows": 8954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 7617,
+        "singleton_groups": 6871,
+        "multistate_groups": 81,
+        "rows_in_multistate_groups": 320,
+        "T_accepted_rows": 8954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 8977,
+        "singleton_groups": 7366,
+        "multistate_groups": 667,
+        "rows_in_multistate_groups": 1978,
+        "T_accepted_rows": 11552
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 9627,
+        "singleton_groups": 8257,
+        "multistate_groups": 208,
+        "rows_in_multistate_groups": 497,
+        "T_accepted_rows": 11552
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 8977,
+        "singleton_groups": 7366,
+        "multistate_groups": 667,
+        "rows_in_multistate_groups": 1978,
+        "T_accepted_rows": 11552
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 9627,
+        "singleton_groups": 8257,
+        "multistate_groups": 208,
+        "rows_in_multistate_groups": 497,
+        "T_accepted_rows": 11552
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 5138,
+        "singleton_groups": 4451,
+        "multistate_groups": 396,
+        "rows_in_multistate_groups": 1089,
+        "T_accepted_rows": 6196
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 5504,
+        "singleton_groups": 4989,
+        "multistate_groups": 154,
+        "rows_in_multistate_groups": 374,
+        "T_accepted_rows": 6196
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 5138,
+        "singleton_groups": 4451,
+        "multistate_groups": 396,
+        "rows_in_multistate_groups": 1089,
+        "T_accepted_rows": 6196
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 5504,
+        "singleton_groups": 4989,
+        "multistate_groups": 154,
+        "rows_in_multistate_groups": 374,
+        "T_accepted_rows": 6196
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 17264,
+        "singleton_groups": 15137,
+        "multistate_groups": 1078,
+        "rows_in_multistate_groups": 3534,
+        "T_accepted_rows": 21440
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 18999,
+        "singleton_groups": 17692,
+        "multistate_groups": 125,
+        "rows_in_multistate_groups": 517,
+        "T_accepted_rows": 21440
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 17280,
+        "singleton_groups": 15217,
+        "multistate_groups": 1006,
+        "rows_in_multistate_groups": 3347,
+        "T_accepted_rows": 21349
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 18913,
+        "singleton_groups": 17611,
+        "multistate_groups": 120,
+        "rows_in_multistate_groups": 507,
+        "T_accepted_rows": 21349
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 9653,
+        "singleton_groups": 8554,
+        "multistate_groups": 514,
+        "rows_in_multistate_groups": 1539,
+        "T_accepted_rows": 11656
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 10352,
+        "singleton_groups": 9636,
+        "multistate_groups": 81,
+        "rows_in_multistate_groups": 310,
+        "T_accepted_rows": 11656
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 9655,
+        "singleton_groups": 8588,
+        "multistate_groups": 482,
+        "rows_in_multistate_groups": 1460,
+        "T_accepted_rows": 11609
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 10309,
+        "singleton_groups": 9597,
+        "multistate_groups": 77,
+        "rows_in_multistate_groups": 302,
+        "T_accepted_rows": 11609
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 12512,
+        "singleton_groups": 9643,
+        "multistate_groups": 1052,
+        "rows_in_multistate_groups": 4324,
+        "T_accepted_rows": 19163
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 14195,
+        "singleton_groups": 11755,
+        "multistate_groups": 38,
+        "rows_in_multistate_groups": 376,
+        "T_accepted_rows": 19163
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 12512,
+        "singleton_groups": 9643,
+        "multistate_groups": 1052,
+        "rows_in_multistate_groups": 4324,
+        "T_accepted_rows": 19163
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 14195,
+        "singleton_groups": 11755,
+        "multistate_groups": 38,
+        "rows_in_multistate_groups": 376,
+        "T_accepted_rows": 19163
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 7028,
+        "singleton_groups": 5247,
+        "multistate_groups": 583,
+        "rows_in_multistate_groups": 2161,
+        "T_accepted_rows": 11037
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 7874,
+        "singleton_groups": 6387,
+        "multistate_groups": 29,
+        "rows_in_multistate_groups": 210,
+        "T_accepted_rows": 11037
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 7028,
+        "singleton_groups": 5247,
+        "multistate_groups": 583,
+        "rows_in_multistate_groups": 2161,
+        "T_accepted_rows": 11037
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 7874,
+        "singleton_groups": 6387,
+        "multistate_groups": 29,
+        "rows_in_multistate_groups": 210,
+        "T_accepted_rows": 11037
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 10097,
+        "singleton_groups": 8033,
+        "multistate_groups": 716,
+        "rows_in_multistate_groups": 2280,
+        "T_accepted_rows": 13931
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 10923,
+        "singleton_groups": 9153,
+        "multistate_groups": 108,
+        "rows_in_multistate_groups": 287,
+        "T_accepted_rows": 13931
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 10097,
+        "singleton_groups": 8033,
+        "multistate_groups": 716,
+        "rows_in_multistate_groups": 2280,
+        "T_accepted_rows": 13931
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 10923,
+        "singleton_groups": 9153,
+        "multistate_groups": 108,
+        "rows_in_multistate_groups": 287,
+        "T_accepted_rows": 13931
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 5540,
+        "singleton_groups": 4391,
+        "multistate_groups": 429,
+        "rows_in_multistate_groups": 1318,
+        "T_accepted_rows": 7839
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 6007,
+        "singleton_groups": 5049,
+        "multistate_groups": 93,
+        "rows_in_multistate_groups": 249,
+        "T_accepted_rows": 7839
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 5540,
+        "singleton_groups": 4391,
+        "multistate_groups": 429,
+        "rows_in_multistate_groups": 1318,
+        "T_accepted_rows": 7839
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 6007,
+        "singleton_groups": 5049,
+        "multistate_groups": 93,
+        "rows_in_multistate_groups": 249,
+        "T_accepted_rows": 7839
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 17031,
+        "singleton_groups": 14313,
+        "multistate_groups": 1081,
+        "rows_in_multistate_groups": 3527,
+        "T_accepted_rows": 22008
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 18808,
+        "singleton_groups": 16956,
+        "multistate_groups": 60,
+        "rows_in_multistate_groups": 385,
+        "T_accepted_rows": 22008
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 17028,
+        "singleton_groups": 14393,
+        "multistate_groups": 1001,
+        "rows_in_multistate_groups": 3326,
+        "T_accepted_rows": 21881
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 18700,
+        "singleton_groups": 16863,
+        "multistate_groups": 60,
+        "rows_in_multistate_groups": 385,
+        "T_accepted_rows": 21881
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 9687,
+        "singleton_groups": 7953,
+        "multistate_groups": 529,
+        "rows_in_multistate_groups": 1594,
+        "T_accepted_rows": 12583
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 10437,
+        "singleton_groups": 9121,
+        "multistate_groups": 38,
+        "rows_in_multistate_groups": 224,
+        "T_accepted_rows": 12583
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 9692,
+        "singleton_groups": 8014,
+        "multistate_groups": 481,
+        "rows_in_multistate_groups": 1477,
+        "T_accepted_rows": 12512
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 10378,
+        "singleton_groups": 9072,
+        "multistate_groups": 38,
+        "rows_in_multistate_groups": 224,
+        "T_accepted_rows": 12512
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 9178,
+        "singleton_groups": 7139,
+        "multistate_groups": 1063,
+        "rows_in_multistate_groups": 4483,
+        "T_accepted_rows": 14368
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 10781,
+        "singleton_groups": 9151,
+        "multistate_groups": 161,
+        "rows_in_multistate_groups": 667,
+        "T_accepted_rows": 14368
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 9178,
+        "singleton_groups": 7139,
+        "multistate_groups": 1063,
+        "rows_in_multistate_groups": 4483,
+        "T_accepted_rows": 14368
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 10781,
+        "singleton_groups": 9151,
+        "multistate_groups": 161,
+        "rows_in_multistate_groups": 667,
+        "T_accepted_rows": 14368
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 5741,
+        "singleton_groups": 4719,
+        "multistate_groups": 582,
+        "rows_in_multistate_groups": 2013,
+        "T_accepted_rows": 7866
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 6510,
+        "singleton_groups": 5781,
+        "multistate_groups": 118,
+        "rows_in_multistate_groups": 400,
+        "T_accepted_rows": 7866
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 5741,
+        "singleton_groups": 4719,
+        "multistate_groups": 582,
+        "rows_in_multistate_groups": 2013,
+        "T_accepted_rows": 7866
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 6510,
+        "singleton_groups": 5781,
+        "multistate_groups": 118,
+        "rows_in_multistate_groups": 400,
+        "T_accepted_rows": 7866
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 5036,
+        "singleton_groups": 3863,
+        "multistate_groups": 481,
+        "rows_in_multistate_groups": 1516,
+        "T_accepted_rows": 6954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 5503,
+        "singleton_groups": 4475,
+        "multistate_groups": 143,
+        "rows_in_multistate_groups": 368,
+        "T_accepted_rows": 6954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 5036,
+        "singleton_groups": 3863,
+        "multistate_groups": 481,
+        "rows_in_multistate_groups": 1516,
+        "T_accepted_rows": 6954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 5503,
+        "singleton_groups": 4475,
+        "multistate_groups": 143,
+        "rows_in_multistate_groups": 368,
+        "T_accepted_rows": 6954
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 3400,
+        "singleton_groups": 2893,
+        "multistate_groups": 317,
+        "rows_in_multistate_groups": 912,
+        "T_accepted_rows": 4219
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 3705,
+        "singleton_groups": 3339,
+        "multistate_groups": 102,
+        "rows_in_multistate_groups": 271,
+        "T_accepted_rows": 4219
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 3400,
+        "singleton_groups": 2893,
+        "multistate_groups": 317,
+        "rows_in_multistate_groups": 912,
+        "T_accepted_rows": 4219
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 3705,
+        "singleton_groups": 3339,
+        "multistate_groups": 102,
+        "rows_in_multistate_groups": 271,
+        "T_accepted_rows": 4219
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 15453,
+        "singleton_groups": 13126,
+        "multistate_groups": 1258,
+        "rows_in_multistate_groups": 4097,
+        "T_accepted_rows": 20121
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 17429,
+        "singleton_groups": 16067,
+        "multistate_groups": 151,
+        "rows_in_multistate_groups": 575,
+        "T_accepted_rows": 20121
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 15535,
+        "singleton_groups": 13276,
+        "multistate_groups": 1183,
+        "rows_in_multistate_groups": 3898,
+        "T_accepted_rows": 20086
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 17388,
+        "singleton_groups": 16017,
+        "multistate_groups": 160,
+        "rows_in_multistate_groups": 590,
+        "T_accepted_rows": 20086
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 9206,
+        "singleton_groups": 8053,
+        "multistate_groups": 606,
+        "rows_in_multistate_groups": 1772,
+        "T_accepted_rows": 11319
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 10008,
+        "singleton_groups": 9323,
+        "multistate_groups": 104,
+        "rows_in_multistate_groups": 358,
+        "T_accepted_rows": 11319
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 9232,
+        "singleton_groups": 8113,
+        "multistate_groups": 573,
+        "rows_in_multistate_groups": 1689,
+        "T_accepted_rows": 11294
+      },
+      {
+        "cohort": "multievent",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 9977,
+        "singleton_groups": 9285,
+        "multistate_groups": 111,
+        "rows_in_multistate_groups": 371,
+        "T_accepted_rows": 11294
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 23825,
+        "singleton_groups": 18868,
+        "multistate_groups": 2850,
+        "rows_in_multistate_groups": 11578,
+        "T_accepted_rows": 35692
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 28917,
+        "singleton_groups": 25175,
+        "multistate_groups": 524,
+        "rows_in_multistate_groups": 1840,
+        "T_accepted_rows": 35692
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 23825,
+        "singleton_groups": 18868,
+        "multistate_groups": 2850,
+        "rows_in_multistate_groups": 11578,
+        "T_accepted_rows": 35692
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 28917,
+        "singleton_groups": 25175,
+        "multistate_groups": 524,
+        "rows_in_multistate_groups": 1840,
+        "T_accepted_rows": 35692
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 13648,
+        "singleton_groups": 11230,
+        "multistate_groups": 1523,
+        "rows_in_multistate_groups": 5384,
+        "T_accepted_rows": 18816
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 16173,
+        "singleton_groups": 14639,
+        "multistate_groups": 288,
+        "rows_in_multistate_groups": 982,
+        "T_accepted_rows": 18816
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 13648,
+        "singleton_groups": 11230,
+        "multistate_groups": 1523,
+        "rows_in_multistate_groups": 5384,
+        "T_accepted_rows": 18816
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 16173,
+        "singleton_groups": 14639,
+        "multistate_groups": 288,
+        "rows_in_multistate_groups": 982,
+        "T_accepted_rows": 18816
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 18470,
+        "singleton_groups": 14867,
+        "multistate_groups": 1929,
+        "rows_in_multistate_groups": 5725,
+        "T_accepted_rows": 24464
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 20569,
+        "singleton_groups": 17882,
+        "multistate_groups": 467,
+        "rows_in_multistate_groups": 1325,
+        "T_accepted_rows": 24464
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 18470,
+        "singleton_groups": 14867,
+        "multistate_groups": 1929,
+        "rows_in_multistate_groups": 5725,
+        "T_accepted_rows": 24464
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 20569,
+        "singleton_groups": 17882,
+        "multistate_groups": 467,
+        "rows_in_multistate_groups": 1325,
+        "T_accepted_rows": 24464
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 10510,
+        "singleton_groups": 8887,
+        "multistate_groups": 1159,
+        "rows_in_multistate_groups": 3330,
+        "T_accepted_rows": 13211
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 11806,
+        "singleton_groups": 10842,
+        "multistate_groups": 306,
+        "rows_in_multistate_groups": 927,
+        "T_accepted_rows": 13211
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 10510,
+        "singleton_groups": 8887,
+        "multistate_groups": 1159,
+        "rows_in_multistate_groups": 3330,
+        "T_accepted_rows": 13211
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 11806,
+        "singleton_groups": 10842,
+        "multistate_groups": 306,
+        "rows_in_multistate_groups": 927,
+        "T_accepted_rows": 13211
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 35146,
+        "singleton_groups": 30635,
+        "multistate_groups": 2732,
+        "rows_in_multistate_groups": 9872,
+        "T_accepted_rows": 45042
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 40590,
+        "singleton_groups": 38052,
+        "multistate_groups": 446,
+        "rows_in_multistate_groups": 1485,
+        "T_accepted_rows": 45042
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 35227,
+        "singleton_groups": 30767,
+        "multistate_groups": 2656,
+        "rows_in_multistate_groups": 9583,
+        "T_accepted_rows": 44953
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 40490,
+        "singleton_groups": 37955,
+        "multistate_groups": 443,
+        "rows_in_multistate_groups": 1492,
+        "T_accepted_rows": 44953
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 19575,
+        "singleton_groups": 17229,
+        "multistate_groups": 1419,
+        "rows_in_multistate_groups": 4632,
+        "T_accepted_rows": 24304
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 22014,
+        "singleton_groups": 20686,
+        "multistate_groups": 276,
+        "rows_in_multistate_groups": 880,
+        "T_accepted_rows": 24304
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 19601,
+        "singleton_groups": 17274,
+        "multistate_groups": 1395,
+        "rows_in_multistate_groups": 4511,
+        "T_accepted_rows": 24251
+      },
+      {
+        "cohort": "original",
+        "scenario": "categories/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 21945,
+        "singleton_groups": 20613,
+        "multistate_groups": 280,
+        "rows_in_multistate_groups": 900,
+        "T_accepted_rows": 24251
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 25158,
+        "singleton_groups": 18780,
+        "multistate_groups": 2896,
+        "rows_in_multistate_groups": 12288,
+        "T_accepted_rows": 40866
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 30489,
+        "singleton_groups": 25183,
+        "multistate_groups": 303,
+        "rows_in_multistate_groups": 1305,
+        "T_accepted_rows": 40866
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 25158,
+        "singleton_groups": 18780,
+        "multistate_groups": 2896,
+        "rows_in_multistate_groups": 12288,
+        "T_accepted_rows": 40866
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 30489,
+        "singleton_groups": 25183,
+        "multistate_groups": 303,
+        "rows_in_multistate_groups": 1305,
+        "T_accepted_rows": 40866
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 14263,
+        "singleton_groups": 10422,
+        "multistate_groups": 1547,
+        "rows_in_multistate_groups": 6126,
+        "T_accepted_rows": 23479
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 16945,
+        "singleton_groups": 13784,
+        "multistate_groups": 160,
+        "rows_in_multistate_groups": 672,
+        "T_accepted_rows": 23479
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 14263,
+        "singleton_groups": 10422,
+        "multistate_groups": 1547,
+        "rows_in_multistate_groups": 6126,
+        "T_accepted_rows": 23479
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 16945,
+        "singleton_groups": 13784,
+        "multistate_groups": 160,
+        "rows_in_multistate_groups": 672,
+        "T_accepted_rows": 23479
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 20836,
+        "singleton_groups": 16144,
+        "multistate_groups": 2167,
+        "rows_in_multistate_groups": 6693,
+        "T_accepted_rows": 29696
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 23484,
+        "singleton_groups": 19915,
+        "multistate_groups": 293,
+        "rows_in_multistate_groups": 874,
+        "T_accepted_rows": 29696
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 20836,
+        "singleton_groups": 16144,
+        "multistate_groups": 2167,
+        "rows_in_multistate_groups": 6693,
+        "T_accepted_rows": 29696
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 23484,
+        "singleton_groups": 19915,
+        "multistate_groups": 293,
+        "rows_in_multistate_groups": 874,
+        "T_accepted_rows": 29696
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 11449,
+        "singleton_groups": 8862,
+        "multistate_groups": 1264,
+        "rows_in_multistate_groups": 3901,
+        "T_accepted_rows": 16794
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 13056,
+        "singleton_groups": 11198,
+        "multistate_groups": 179,
+        "rows_in_multistate_groups": 580,
+        "T_accepted_rows": 16794
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 11449,
+        "singleton_groups": 8862,
+        "multistate_groups": 1264,
+        "rows_in_multistate_groups": 3901,
+        "T_accepted_rows": 16794
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 13056,
+        "singleton_groups": 11198,
+        "multistate_groups": 179,
+        "rows_in_multistate_groups": 580,
+        "T_accepted_rows": 16794
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 34969,
+        "singleton_groups": 29169,
+        "multistate_groups": 2724,
+        "rows_in_multistate_groups": 9839,
+        "T_accepted_rows": 46751
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 40491,
+        "singleton_groups": 36681,
+        "multistate_groups": 309,
+        "rows_in_multistate_groups": 1179,
+        "T_accepted_rows": 46751
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 35026,
+        "singleton_groups": 29283,
+        "multistate_groups": 2629,
+        "rows_in_multistate_groups": 9478,
+        "T_accepted_rows": 46608
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 40379,
+        "singleton_groups": 36600,
+        "multistate_groups": 293,
+        "rows_in_multistate_groups": 1147,
+        "T_accepted_rows": 46608
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 19908,
+        "singleton_groups": 16240,
+        "multistate_groups": 1442,
+        "rows_in_multistate_groups": 4769,
+        "T_accepted_rows": 26619
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 22455,
+        "singleton_groups": 19804,
+        "multistate_groups": 176,
+        "rows_in_multistate_groups": 662,
+        "T_accepted_rows": 26619
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 19944,
+        "singleton_groups": 16291,
+        "multistate_groups": 1393,
+        "rows_in_multistate_groups": 4551,
+        "T_accepted_rows": 26540
+      },
+      {
+        "cohort": "original",
+        "scenario": "exact_weapons/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 22395,
+        "singleton_groups": 19763,
+        "multistate_groups": 165,
+        "rows_in_multistate_groups": 640,
+        "T_accepted_rows": 26540
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 17995,
+        "singleton_groups": 13370,
+        "multistate_groups": 2807,
+        "rows_in_multistate_groups": 12135,
+        "T_accepted_rows": 30292
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 23054,
+        "singleton_groups": 19557,
+        "multistate_groups": 497,
+        "rows_in_multistate_groups": 1882,
+        "T_accepted_rows": 30292
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 17995,
+        "singleton_groups": 13370,
+        "multistate_groups": 2807,
+        "rows_in_multistate_groups": 12135,
+        "T_accepted_rows": 30292
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 23054,
+        "singleton_groups": 19557,
+        "multistate_groups": 497,
+        "rows_in_multistate_groups": 1882,
+        "T_accepted_rows": 30292
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 11360,
+        "singleton_groups": 9008,
+        "multistate_groups": 1567,
+        "rows_in_multistate_groups": 5611,
+        "T_accepted_rows": 16574
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 13872,
+        "singleton_groups": 12377,
+        "multistate_groups": 320,
+        "rows_in_multistate_groups": 1078,
+        "T_accepted_rows": 16574
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 11360,
+        "singleton_groups": 9008,
+        "multistate_groups": 1567,
+        "rows_in_multistate_groups": 5611,
+        "T_accepted_rows": 16574
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/armor_kit_counts/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 13872,
+        "singleton_groups": 12377,
+        "multistate_groups": 320,
+        "rows_in_multistate_groups": 1078,
+        "T_accepted_rows": 16574
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 10394,
+        "singleton_groups": 7841,
+        "multistate_groups": 1319,
+        "rows_in_multistate_groups": 4235,
+        "T_accepted_rows": 14843
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 11823,
+        "singleton_groups": 9729,
+        "multistate_groups": 360,
+        "rows_in_multistate_groups": 1072,
+        "T_accepted_rows": 14843
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 10394,
+        "singleton_groups": 7841,
+        "multistate_groups": 1319,
+        "rows_in_multistate_groups": 4235,
+        "T_accepted_rows": 14843
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 11823,
+        "singleton_groups": 9729,
+        "multistate_groups": 360,
+        "rows_in_multistate_groups": 1072,
+        "T_accepted_rows": 14843
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 6952,
+        "singleton_groups": 5760,
+        "multistate_groups": 868,
+        "rows_in_multistate_groups": 2647,
+        "T_accepted_rows": 9094
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 7920,
+        "singleton_groups": 7142,
+        "multistate_groups": 261,
+        "rows_in_multistate_groups": 813,
+        "T_accepted_rows": 9094
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 6952,
+        "singleton_groups": 5760,
+        "multistate_groups": 868,
+        "rows_in_multistate_groups": 2647,
+        "T_accepted_rows": 9094
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/none/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 7920,
+        "singleton_groups": 7142,
+        "multistate_groups": 261,
+        "rows_in_multistate_groups": 813,
+        "T_accepted_rows": 9094
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 31202,
+        "singleton_groups": 26141,
+        "multistate_groups": 3184,
+        "rows_in_multistate_groups": 11215,
+        "T_accepted_rows": 42263
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 37286,
+        "singleton_groups": 34580,
+        "multistate_groups": 500,
+        "rows_in_multistate_groups": 1628,
+        "T_accepted_rows": 42263
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 31443,
+        "singleton_groups": 26529,
+        "multistate_groups": 3018,
+        "rows_in_multistate_groups": 10715,
+        "T_accepted_rows": 42209
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/ALL",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 37224,
+        "singleton_groups": 34528,
+        "multistate_groups": 489,
+        "rows_in_multistate_groups": 1623,
+        "T_accepted_rows": 42209
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "req",
+        "groups": 18549,
+        "singleton_groups": 15968,
+        "multistate_groups": 1710,
+        "rows_in_multistate_groups": 5319,
+        "T_accepted_rows": 23633
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "L",
+        "kind": "cat",
+        "groups": 21276,
+        "singleton_groups": 19953,
+        "multistate_groups": 337,
+        "rows_in_multistate_groups": 1020,
+        "T_accepted_rows": 23633
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "req",
+        "groups": 18639,
+        "singleton_groups": 16128,
+        "multistate_groups": 1640,
+        "rows_in_multistate_groups": 5105,
+        "T_accepted_rows": 23596
+      },
+      {
+        "cohort": "original",
+        "scenario": "merged_assault/private_bundles/matched_context",
+        "schedule": "D",
+        "kind": "cat",
+        "groups": 21228,
+        "singleton_groups": 19908,
+        "multistate_groups": 333,
+        "rows_in_multistate_groups": 1026,
+        "T_accepted_rows": 23596
+      }
+    ]
+  },
+  "theory": {
+    "status": "PASS",
+    "evidence_type": "constructed mathematical counterexample, NOT empirical match data",
+    "design_timing": "post-pilot analytical extension",
+    "side": "counter-terrorist",
+    "vocabulary": "primary families",
+    "item_prices": [
+      2900,
+      4750
+    ],
+    "probes": [
+      1050,
+      1200,
+      1700,
+      1950,
+      2900,
+      4750,
+      5000
+    ],
+    "epsilon": 50,
+    "states": {
+      "L": {
+        "residual_wallets": [
+          7600,
+          50,
+          0,
+          0,
+          0
+        ],
+        "total": 7650,
+        "capacities": [
+          7,
+          6,
+          4,
+          3,
+          2,
+          1,
+          1
+        ],
+        "P": true,
+        "T": true,
+        "W": true,
+        "C": true,
+        "O": false,
+        "feasible_payer_plans": [],
+        "exhaustive_payer_assignments_checked": 25
+      },
+      "R": {
+        "residual_wallets": [
+          7650,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total": 7650,
+        "capacities": [
+          7,
+          6,
+          4,
+          3,
+          2,
+          1,
+          1
+        ],
+        "P": true,
+        "T": true,
+        "W": true,
+        "C": true,
+        "O": true,
+        "feasible_payer_plans": [
+          [
+            0,
+            0
+          ]
+        ],
+        "exhaustive_payer_assignments_checked": 25
+      }
+    },
+    "demonstrates": "Finite family-price total/capacity summaries are not universally sufficient for exact joint feasibility.",
+    "empirical_cases_added": 0,
+    "new_model_fits": 0,
+    "engine_validation": false
+  },
+  "natural": [
+    {
+      "name": "left",
+      "demo_id": "ext07",
+      "round_num": 12,
+      "side": "counter-terrorist",
+      "W": true,
+      "C": true,
+      "required_signature": "[\"counter-terrorist\",[2900,2900,2900,4750,4750],[2900,4750],[[24850,6,2]]]",
+      "catalog_signature": "[\"counter-terrorist\",[2900,2900,2900,4750,4750],[1050,1200,1700,1950,2900,4750,5000],[[24850,22,17,12,11,6,2,2]]]",
+      "residual_wallets": [
+        2350,
+        4700,
+        6900,
+        4250,
+        6650
+      ],
+      "catalog_probes": [
+        1050,
+        1200,
+        1700,
+        1950,
+        2900,
+        4750,
+        5000
+      ],
+      "catalog_capacities": [
+        [
+          24850,
+          22,
+          17,
+          12,
+          11,
+          6,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "right",
+      "demo_id": "ext28",
+      "round_num": 18,
+      "side": "counter-terrorist",
+      "W": true,
+      "C": true,
+      "required_signature": "[\"counter-terrorist\",[2900,2900,2900,4750,4750],[2900,4750],[[24850,6,2]]]",
+      "catalog_signature": "[\"counter-terrorist\",[2900,2900,2900,4750,4750],[1050,1200,1700,1950,2900,4750,5000],[[24850,22,18,11,11,6,2,1]]]",
+      "residual_wallets": [
+        4550,
+        4350,
+        6600,
+        4450,
+        4900
+      ],
+      "catalog_probes": [
+        1050,
+        1200,
+        1700,
+        1950,
+        2900,
+        4750,
+        5000
+      ],
+      "catalog_capacities": [
+        [
+          24850,
+          22,
+          18,
+          11,
+          11,
+          6,
+          2,
+          1
+        ]
+      ]
+    }
+  ]
+}

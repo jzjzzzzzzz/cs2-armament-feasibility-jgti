@@ -1,0 +1,148 @@
+{
+  "rounds": [
+    {
+      "round_num": 1,
+      "winner": "t"
+    },
+    {
+      "round_num": 2,
+      "winner": "t"
+    },
+    {
+      "round_num": 3,
+      "winner": "t"
+    },
+    {
+      "round_num": 4,
+      "winner": "t"
+    },
+    {
+      "round_num": 5,
+      "winner": "t"
+    },
+    {
+      "round_num": 6,
+      "winner": "ct"
+    },
+    {
+      "round_num": 7,
+      "winner": "ct"
+    },
+    {
+      "round_num": 8,
+      "winner": "ct"
+    },
+    {
+      "round_num": 9,
+      "winner": "ct"
+    },
+    {
+      "round_num": 10,
+      "winner": "t"
+    },
+    {
+      "round_num": 11,
+      "winner": "ct"
+    },
+    {
+      "round_num": 12,
+      "winner": "ct"
+    },
+    {
+      "round_num": 13,
+      "winner": "t"
+    },
+    {
+      "round_num": 14,
+      "winner": "t"
+    },
+    {
+      "round_num": 15,
+      "winner": "t"
+    },
+    {
+      "round_num": 16,
+      "winner": "ct"
+    },
+    {
+      "round_num": 17,
+      "winner": "t"
+    },
+    {
+      "round_num": 18,
+      "winner": "ct"
+    },
+    {
+      "round_num": 19,
+      "winner": "ct"
+    },
+    {
+      "round_num": 20,
+      "winner": "ct"
+    },
+    {
+      "round_num": 21,
+      "winner": "t"
+    },
+    {
+      "round_num": 22,
+      "winner": "ct"
+    },
+    {
+      "round_num": 23,
+      "winner": "ct"
+    },
+    {
+      "round_num": 24,
+      "winner": "t"
+    },
+    {
+      "round_num": 25,
+      "winner": "ct"
+    },
+    {
+      "round_num": 26,
+      "winner": "t"
+    },
+    {
+      "round_num": 27,
+      "winner": "t"
+    },
+    {
+      "round_num": 28,
+      "winner": "ct"
+    },
+    {
+      "round_num": 29,
+      "winner": "t"
+    },
+    {
+      "round_num": 30,
+      "winner": "t"
+    },
+    {
+      "round_num": 31,
+      "winner": "ct"
+    },
+    {
+      "round_num": 32,
+      "winner": "ct"
+    },
+    {
+      "round_num": 33,
+      "winner": "t"
+    },
+    {
+      "round_num": 34,
+      "winner": "ct"
+    },
+    {
+      "round_num": 35,
+      "winner": "ct"
+    },
+    {
+      "round_num": 36,
+      "winner": "ct"
+    }
+  ]
+}

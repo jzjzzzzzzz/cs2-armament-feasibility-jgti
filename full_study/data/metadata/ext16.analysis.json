@@ -1,0 +1,84 @@
+{
+  "rounds": [
+    {
+      "round_num": 1,
+      "winner": "t"
+    },
+    {
+      "round_num": 2,
+      "winner": "ct"
+    },
+    {
+      "round_num": 3,
+      "winner": "ct"
+    },
+    {
+      "round_num": 4,
+      "winner": "ct"
+    },
+    {
+      "round_num": 5,
+      "winner": "t"
+    },
+    {
+      "round_num": 6,
+      "winner": "t"
+    },
+    {
+      "round_num": 7,
+      "winner": "t"
+    },
+    {
+      "round_num": 8,
+      "winner": "t"
+    },
+    {
+      "round_num": 9,
+      "winner": "t"
+    },
+    {
+      "round_num": 10,
+      "winner": "ct"
+    },
+    {
+      "round_num": 11,
+      "winner": "ct"
+    },
+    {
+      "round_num": 12,
+      "winner": "ct"
+    },
+    {
+      "round_num": 13,
+      "winner": "t"
+    },
+    {
+      "round_num": 14,
+      "winner": "t"
+    },
+    {
+      "round_num": 15,
+      "winner": "t"
+    },
+    {
+      "round_num": 16,
+      "winner": "t"
+    },
+    {
+      "round_num": 17,
+      "winner": "t"
+    },
+    {
+      "round_num": 18,
+      "winner": "t"
+    },
+    {
+      "round_num": 19,
+      "winner": "ct"
+    },
+    {
+      "round_num": 20,
+      "winner": "t"
+    }
+  ]
+}

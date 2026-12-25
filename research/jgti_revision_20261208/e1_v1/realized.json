@@ -1,0 +1,649 @@
+{
+  "share": [
+    {
+      "realized": "eco",
+      "len": 131,
+      "share": 0.10131477184841454
+    },
+    {
+      "realized": "force",
+      "len": 438,
+      "share": 0.33874709976798145
+    },
+    {
+      "realized": "full",
+      "len": 605,
+      "share": 0.46790409899458624
+    },
+    {
+      "realized": "pistol",
+      "len": 119,
+      "share": 0.0920340293890178
+    }
+  ],
+  "cross": [
+    {
+      "start_type": "eco",
+      "realized": "eco",
+      "len": 9
+    },
+    {
+      "start_type": "eco",
+      "realized": "force",
+      "len": 14
+    },
+    {
+      "start_type": "force",
+      "realized": "eco",
+      "len": 95
+    },
+    {
+      "start_type": "force",
+      "realized": "force",
+      "len": 215
+    },
+    {
+      "start_type": "force",
+      "realized": "full",
+      "len": 131
+    },
+    {
+      "start_type": "full",
+      "realized": "eco",
+      "len": 27
+    },
+    {
+      "start_type": "full",
+      "realized": "force",
+      "len": 209
+    },
+    {
+      "start_type": "full",
+      "realized": "full",
+      "len": 474
+    },
+    {
+      "start_type": "pistol",
+      "realized": "pistol",
+      "len": 119
+    }
+  ],
+  "ffp": {
+    "dev/primary/counts": {
+      "P": {
+        "eco": {
+          "estimate": 0.23231040850002285,
+          "interval": [
+            0.18378321475332673,
+            0.2992138610173583
+          ],
+          "series": 30,
+          "raw_accepts": 3580,
+          "raw_failures": 583
+        },
+        "force": {
+          "estimate": 0.12665098159911617,
+          "interval": [
+            0.1066463589938214,
+            0.14828511285980836
+          ],
+          "series": 30,
+          "raw_accepts": 18360,
+          "raw_failures": 2033
+        },
+        "full": {
+          "estimate": 0.16882955701081967,
+          "interval": [
+            0.14824219458776264,
+            0.1895237988048974
+          ],
+          "series": 30,
+          "raw_accepts": 30977,
+          "raw_failures": 5093
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 694,
+          "raw_failures": 0
+        }
+      },
+      "M": {
+        "eco": {
+          "estimate": 0.009484891252542446,
+          "interval": [
+            0.00246428634253924,
+            0.018436064700106503
+          ],
+          "series": 29,
+          "raw_accepts": 3031,
+          "raw_failures": 34
+        },
+        "force": {
+          "estimate": 0.009100122451729002,
+          "interval": [
+            0.005226271498932424,
+            0.01357796409175071
+          ],
+          "series": 30,
+          "raw_accepts": 16453,
+          "raw_failures": 126
+        },
+        "full": {
+          "estimate": 0.014202454006120727,
+          "interval": [
+            0.009749818712986124,
+            0.019105461834816897
+          ],
+          "series": 30,
+          "raw_accepts": 26285,
+          "raw_failures": 401
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 694,
+          "raw_failures": 0
+        }
+      },
+      "T": {
+        "eco": {
+          "estimate": 0.002947209696230128,
+          "interval": [
+            0.0,
+            0.008554272766851303
+          ],
+          "series": 29,
+          "raw_accepts": 3007,
+          "raw_failures": 10
+        },
+        "force": {
+          "estimate": 0.0011303870601127746,
+          "interval": [
+            0.00027794905864969176,
+            0.002185107023355379
+          ],
+          "series": 30,
+          "raw_accepts": 16347,
+          "raw_failures": 20
+        },
+        "full": {
+          "estimate": 0.0050011357842291255,
+          "interval": [
+            0.0028928177392892255,
+            0.007465257960632625
+          ],
+          "series": 30,
+          "raw_accepts": 26024,
+          "raw_failures": 140
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 694,
+          "raw_failures": 0
+        }
+      },
+      "O_N_share_pistol": [
+        1.0,
+        1.0
+      ],
+      "O_N_share_eco": [
+        0.5156397857783591,
+        0.49581504397213155
+      ],
+      "O_N_share_force": [
+        0.7749812678242931,
+        0.7405765731892439
+      ],
+      "O_N_share_full": [
+        0.8176363728801695,
+        0.7397205631475181
+      ]
+    },
+    "dev/full/counts": {
+      "P": {
+        "eco": {
+          "estimate": 0.12666722698522265,
+          "interval": [
+            0.07890113332922097,
+            0.1991554671295198
+          ],
+          "series": 30,
+          "raw_accepts": 3155,
+          "raw_failures": 196
+        },
+        "force": {
+          "estimate": 0.06004047728337615,
+          "interval": [
+            0.04726011536474063,
+            0.0734865278962389
+          ],
+          "series": 30,
+          "raw_accepts": 16812,
+          "raw_failures": 935
+        },
+        "full": {
+          "estimate": 0.05336872273095554,
+          "interval": [
+            0.04381763040983103,
+            0.06450966951926593
+          ],
+          "series": 30,
+          "raw_accepts": 24696,
+          "raw_failures": 1233
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 672,
+          "raw_failures": 0
+        }
+      },
+      "M": {
+        "eco": {
+          "estimate": 0.001987908586702528,
+          "interval": [
+            0.00026811274573398036,
+            0.004091018316382668
+          ],
+          "series": 29,
+          "raw_accepts": 2965,
+          "raw_failures": 6
+        },
+        "force": {
+          "estimate": 0.004794890706472626,
+          "interval": [
+            0.0022923978991274472,
+            0.008425000938628746
+          ],
+          "series": 30,
+          "raw_accepts": 15925,
+          "raw_failures": 48
+        },
+        "full": {
+          "estimate": 0.0053097795544498885,
+          "interval": [
+            0.004224742596998413,
+            0.006490435490585563
+          ],
+          "series": 30,
+          "raw_accepts": 23585,
+          "raw_failures": 122
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 672,
+          "raw_failures": 0
+        }
+      },
+      "T": {
+        "eco": {
+          "estimate": 0.0006041944195729877,
+          "interval": [
+            0.0,
+            0.0018125832587189631
+          ],
+          "series": 29,
+          "raw_accepts": 2961,
+          "raw_failures": 2
+        },
+        "force": {
+          "estimate": 0.0010827904163856494,
+          "interval": [
+            0.0004199821131208156,
+            0.0019132561834910148
+          ],
+          "series": 30,
+          "raw_accepts": 15894,
+          "raw_failures": 17
+        },
+        "full": {
+          "estimate": 0.004992183491605113,
+          "interval": [
+            0.003916777463409394,
+            0.0061467352625290015
+          ],
+          "series": 30,
+          "raw_accepts": 23577,
+          "raw_failures": 114
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 672,
+          "raw_failures": 0
+        }
+      },
+      "O_N_share_pistol": [
+        0.9964788732394365,
+        0.49759389671361504
+      ],
+      "O_N_share_eco": [
+        0.5097128095288023,
+        0.4532349535592379
+      ],
+      "O_N_share_force": [
+        0.7526379744899686,
+        0.5856323908231524
+      ],
+      "O_N_share_full": [
+        0.7403921403707702,
+        0.4828921039126325
+      ]
+    },
+    "xmap/primary/counts": {
+      "P": {
+        "eco": {
+          "estimate": 0.22338389892649405,
+          "interval": [
+            0.2031839208370637,
+            0.24495027578897183
+          ],
+          "series": 30,
+          "raw_accepts": 17502,
+          "raw_failures": 3492
+        },
+        "force": {
+          "estimate": 0.11338464741229635,
+          "interval": [
+            0.09918358188189179,
+            0.1280931374504986
+          ],
+          "series": 30,
+          "raw_accepts": 83479,
+          "raw_failures": 8368
+        },
+        "full": {
+          "estimate": 0.16162453540213886,
+          "interval": [
+            0.1400653009070371,
+            0.18332509986779352
+          ],
+          "series": 30,
+          "raw_accepts": 141179,
+          "raw_failures": 22013
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 4285,
+          "raw_failures": 0
+        }
+      },
+      "M": {
+        "eco": {
+          "estimate": 0.00586123474344669,
+          "interval": [
+            0.002301823975132633,
+            0.010941626182745618
+          ],
+          "series": 30,
+          "raw_accepts": 14107,
+          "raw_failures": 97
+        },
+        "force": {
+          "estimate": 0.005687850839465339,
+          "interval": [
+            0.003406982051527188,
+            0.008431721047412003
+          ],
+          "series": 30,
+          "raw_accepts": 75514,
+          "raw_failures": 403
+        },
+        "full": {
+          "estimate": 0.013285444669659162,
+          "interval": [
+            0.0095333980176922,
+            0.017307687370345496
+          ],
+          "series": 30,
+          "raw_accepts": 120881,
+          "raw_failures": 1715
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 4285,
+          "raw_failures": 0
+        }
+      },
+      "T": {
+        "eco": {
+          "estimate": 0.0017244877821844255,
+          "interval": [
+            8.15516079849662e-05,
+            0.004031390018624507
+          ],
+          "series": 30,
+          "raw_accepts": 14037,
+          "raw_failures": 27
+        },
+        "force": {
+          "estimate": 0.0009335110104093339,
+          "interval": [
+            0.0004741141203115021,
+            0.0014728481626554478
+          ],
+          "series": 30,
+          "raw_accepts": 75176,
+          "raw_failures": 65
+        },
+        "full": {
+          "estimate": 0.0047704825095944885,
+          "interval": [
+            0.0028212857373237595,
+            0.007020673802266364
+          ],
+          "series": 30,
+          "raw_accepts": 119781,
+          "raw_failures": 615
+        },
+        "pistol": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "series": 30,
+          "raw_accepts": 4285,
+          "raw_failures": 0
+        }
+      },
+      "O_N_share_pistol": [
+        1.0,
+        1.0
+      ],
+      "O_N_share_eco": [
+        0.5810223415280892,
+        0.561351744618825
+      ],
+      "O_N_share_force": [
+        0.8123242717543699,
+        0.7754426862276441
+      ],
+      "O_N_share_full": [
+        0.8263181562409503,
+        0.7496534715161393
+      ]
+    },
+    "xmap/full/counts": {
+      "P": {
+        "eco": {
+          "estimate": 0.10192588532906055,
+          "interval": [
+            0.0887687870380007,
+            0.11623821270335812
+          ],
+          "series": 30,
+          "raw_accepts": 14812,
+          "raw_failures": 1203
+        },
+        "force": {
+          "estimate": 0.05880184981870241,
+          "interval": [
+            0.04762832393043824,
+            0.0707826729219536
+          ],
+          "series": 30,
+          "raw_accepts": 77174,
+          "raw_failures": 4105
+        },
+        "full": {
+          "estimate": 0.04814993788812079,
+          "interval": [
+            0.03935447909307329,
+            0.058133014803343645
+          ],
+          "series": 30,
+          "raw_accepts": 112303,
+          "raw_failures": 4995
+        },
+        "pistol": {
+          "estimate": 0.00023980815347721828,
+          "interval": [
+            0.0,
+            0.0007194244604316548
+          ],
+          "series": 30,
+          "raw_accepts": 4163,
+          "raw_failures": 6
+        }
+      },
+      "M": {
+        "eco": {
+          "estimate": 0.002990048023802598,
+          "interval": [
+            0.0018499607071238676,
+            0.004356968374917339
+          ],
+          "series": 30,
+          "raw_accepts": 13651,
+          "raw_failures": 42
+        },
+        "force": {
+          "estimate": 0.0019495352492639193,
+          "interval": [
+            0.001291726975959908,
+            0.0028216727359545606
+          ],
+          "series": 30,
+          "raw_accepts": 73205,
+          "raw_failures": 136
+        },
+        "full": {
+          "estimate": 0.0051372902590454,
+          "interval": [
+            0.004260696118669199,
+            0.006033185047792943
+          ],
+          "series": 30,
+          "raw_accepts": 107846,
+          "raw_failures": 538
+        },
+        "pistol": {
+          "estimate": 0.00023980815347721828,
+          "interval": [
+            0.0,
+            0.0007194244604316548
+          ],
+          "series": 30,
+          "raw_accepts": 4163,
+          "raw_failures": 6
+        }
+      },
+      "T": {
+        "eco": {
+          "estimate": 0.0018480907848223357,
+          "interval": [
+            0.0009943909570064515,
+            0.002919361236979012
+          ],
+          "series": 30,
+          "raw_accepts": 13633,
+          "raw_failures": 24
+        },
+        "force": {
+          "estimate": 0.0011416188011102839,
+          "interval": [
+            0.0007678340773768038,
+            0.0015704307324615678
+          ],
+          "series": 30,
+          "raw_accepts": 73140,
+          "raw_failures": 71
+        },
+        "full": {
+          "estimate": 0.004966298786254078,
+          "interval": [
+            0.004095225765909661,
+            0.005852597531665943
+          ],
+          "series": 30,
+          "raw_accepts": 107828,
+          "raw_failures": 520
+        },
+        "pistol": {
+          "estimate": 0.00023980815347721828,
+          "interval": [
+            0.0,
+            0.0007194244604316548
+          ],
+          "series": 30,
+          "raw_accepts": 4163,
+          "raw_failures": 6
+        }
+      },
+      "O_N_share_pistol": [
+        0.9958730158730159,
+        0.3655061986378476
+      ],
+      "O_N_share_eco": [
+        0.5654678199193511,
+        0.48315198137601917
+      ],
+      "O_N_share_force": [
+        0.7880055094722767,
+        0.6054929369746088
+      ],
+      "O_N_share_full": [
+        0.7449580883672515,
+        0.4813118028908606
+      ]
+    }
+  }
+}

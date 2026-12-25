@@ -1,0 +1,2162 @@
+[
+  {
+    "cohort": "original",
+    "scenario": "categories/armor_kit_counts/ALL",
+    "queries": 49141,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 40531,
+      "L_M": 35851,
+      "L_T": 35692,
+      "L_O": 35631,
+      "L_N": 34555,
+      "D_P": 40531,
+      "D_M": 35851,
+      "D_T": 35692,
+      "D_O": 35631,
+      "D_N": 34555
+    },
+    "false_feasible_counts": {
+      "L_P": 4900,
+      "L_M": 220,
+      "L_T": 61,
+      "D_P": 4900,
+      "D_M": 220,
+      "D_T": 61
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.14784712426788538,
+      "interval": [
+        0.13098595586528894,
+        0.16464693120111776
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.008088413046308491,
+      "interval": [
+        0.006287977445736158,
+        0.009986354231477637
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.002229225790326343,
+      "interval": [
+        0.0014405473525418043,
+        0.003089772723657771
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.14784712426788538,
+      "interval": [
+        0.13098595586528894,
+        0.16464693120111776
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.008088413046308491,
+      "interval": [
+        0.006287977445736158,
+        0.009986354231477637
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.002229225790326343,
+      "interval": [
+        0.0014405473525418043,
+        0.003089772723657771
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.14092171793914998,
+      "interval": [
+        0.1241432126434395,
+        0.15767780603426423
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.0050144534285184545,
+      "interval": [
+        0.0036890447713188146,
+        0.006408539906372486
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.001910952900216933,
+      "interval": [
+        0.001231386903128808,
+        0.0026643209442223544
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "categories/armor_kit_counts/matched_context",
+    "queries": 24613,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 22072,
+      "L_M": 18952,
+      "L_T": 18816,
+      "L_O": 18759,
+      "L_N": 17926,
+      "D_P": 22072,
+      "D_M": 18952,
+      "D_T": 18816,
+      "D_O": 18759,
+      "D_N": 17926
+    },
+    "false_feasible_counts": {
+      "L_P": 3313,
+      "L_M": 193,
+      "L_T": 57,
+      "D_P": 3313,
+      "D_M": 193,
+      "D_T": 57
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.14057767116766087,
+      "interval": [
+        0.12608579638163236,
+        0.1549626727102715
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.010479480300425215,
+      "interval": [
+        0.008102680077764263,
+        0.012921523997738311
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0030807372412248743,
+      "interval": [
+        0.0018861324584277183,
+        0.004468177470195465
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.14057767116766087,
+      "interval": [
+        0.12608579638163236,
+        0.1549626727102715
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.010479480300425215,
+      "interval": [
+        0.008102680077764263,
+        0.012921523997738311
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0030807372412248743,
+      "interval": [
+        0.0018861324584277183,
+        0.004468177470195465
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.1314616816799609,
+      "interval": [
+        0.11697194169758042,
+        0.14586673298870215
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.00644464173460467,
+      "interval": [
+        0.0046617500336100645,
+        0.008359963532835068
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.002671347753095314,
+      "interval": [
+        0.0016282616162085375,
+        0.0038853543507177896
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "categories/none/ALL",
+    "queries": 31677,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 27865,
+      "L_M": 24528,
+      "L_T": 24464,
+      "L_O": 24439,
+      "L_N": 24227,
+      "D_P": 27865,
+      "D_M": 24528,
+      "D_T": 24464,
+      "D_O": 24439,
+      "D_N": 24227
+    },
+    "false_feasible_counts": {
+      "L_P": 3426,
+      "L_M": 89,
+      "L_T": 25,
+      "D_P": 3426,
+      "D_M": 89,
+      "D_T": 25
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.13427393923437975,
+      "interval": [
+        0.11907996510831198,
+        0.14966534913797422
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.008451775444383008,
+      "interval": [
+        0.005122896491232497,
+        0.012168177211816832
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0009954931228304627,
+      "interval": [
+        0.0005372572229759708,
+        0.0015193847170037558
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.13427393923437975,
+      "interval": [
+        0.11907996510831198,
+        0.14966534913797422
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.008451775444383008,
+      "interval": [
+        0.005122896491232497,
+        0.012168177211816832
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0009954931228304627,
+      "interval": [
+        0.0005372572229759708,
+        0.0015193847170037558
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.12704888210019458,
+      "interval": [
+        0.11328253311762515,
+        0.14115704497344334
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.006389196057695551,
+      "interval": [
+        0.0037638834252795837,
+        0.009340942818314156
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0008358610764896023,
+      "interval": [
+        0.00044949827219197924,
+        0.0012806902085322864
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "categories/none/matched_context",
+    "queries": 16394,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 15511,
+      "L_M": 13268,
+      "L_T": 13211,
+      "L_O": 13195,
+      "L_N": 13018,
+      "D_P": 15511,
+      "D_M": 13268,
+      "D_T": 13211,
+      "D_O": 13195,
+      "D_N": 13018
+    },
+    "false_feasible_counts": {
+      "L_P": 2316,
+      "L_M": 73,
+      "L_T": 16,
+      "D_P": 2316,
+      "D_M": 73,
+      "D_T": 16
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.10335158882593376,
+      "interval": [
+        0.09060860994882892,
+        0.1166849097573231
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.00708606843288718,
+      "interval": [
+        0.003948456366039442,
+        0.010510664039340563
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.000720481333684995,
+      "interval": [
+        0.00036019954499551813,
+        0.0011256084123198087
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.10335158882593376,
+      "interval": [
+        0.09060860994882892,
+        0.1166849097573231
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.00708606843288718,
+      "interval": [
+        0.003948456366039442,
+        0.010510664039340563
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.000720481333684995,
+      "interval": [
+        0.00036019954499551813,
+        0.0011256084123198087
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.09702970389431866,
+      "interval": [
+        0.08525011243321115,
+        0.10943028938410308
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.005685102148324137,
+      "interval": [
+        0.003075503804657384,
+        0.00851269719246521
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0006367827832909855,
+      "interval": [
+        0.0003219402212244853,
+        0.0009870122244554388
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "categories/private_bundles/ALL",
+    "queries": 66602,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 52395,
+      "L_M": 45359,
+      "L_T": 45042,
+      "L_O": 44941,
+      "L_N": 42478,
+      "D_P": 52281,
+      "D_M": 45265,
+      "D_T": 44953,
+      "D_O": 44852,
+      "D_N": 42384
+    },
+    "false_feasible_counts": {
+      "L_P": 7454,
+      "L_M": 418,
+      "L_T": 101,
+      "D_P": 7429,
+      "D_M": 413,
+      "D_T": 101
+    },
+    "price_losses": {
+      "queries": 89,
+      "states": 34,
+      "series": 23
+    },
+    "L_P_FFP": {
+      "estimate": 0.1603118142458799,
+      "interval": [
+        0.14658700474314662,
+        0.1742441372918009
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.011904971888784177,
+      "interval": [
+        0.009592954409628282,
+        0.014271941340571161
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.002499638873695543,
+      "interval": [
+        0.0015508828642183548,
+        0.0036108464374283228
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.15849861945972213,
+      "interval": [
+        0.1448926358021803,
+        0.17228099145677808
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.010949334379696777,
+      "interval": [
+        0.00886932093227298,
+        0.01310105060050859
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.002503288334587087,
+      "interval": [
+        0.0015538635576677984,
+        0.0036145830121378695
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0018581562695719111,
+      "interval": [
+        0.001107991993733758,
+        0.002734030794318474
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.15013436412323256,
+      "interval": [
+        0.13600186238769676,
+        0.16459019053377213
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.008031167045583988,
+      "interval": [
+        0.006142923515788493,
+        0.009983974597759458
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0021462830770633554,
+      "interval": [
+        0.0013093866151540677,
+        0.0031269554137032486
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0015569336496870792,
+      "interval": [
+        0.0009266945400674817,
+        0.002295124964661115
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "categories/private_bundles/matched_context",
+    "queries": 32424,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 28655,
+      "L_M": 24568,
+      "L_T": 24304,
+      "L_O": 24208,
+      "L_N": 22469,
+      "D_P": 28577,
+      "D_M": 24512,
+      "D_T": 24251,
+      "D_O": 24155,
+      "D_N": 22410
+    },
+    "false_feasible_counts": {
+      "L_P": 4447,
+      "L_M": 360,
+      "L_T": 96,
+      "D_P": 4422,
+      "D_M": 357,
+      "D_T": 96
+    },
+    "price_losses": {
+      "queries": 53,
+      "states": 30,
+      "series": 20
+    },
+    "L_P_FFP": {
+      "estimate": 0.15132862919406526,
+      "interval": [
+        0.14038935708352862,
+        0.1625300955379869
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.01614152472626533,
+      "interval": [
+        0.012875377405756347,
+        0.01940808035710987
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0035244424773959314,
+      "interval": [
+        0.002153011007463895,
+        0.005143260182721777
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.14979521981721963,
+      "interval": [
+        0.1391606249859041,
+        0.16045937402899335
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.015210845476573693,
+      "interval": [
+        0.012256822449910948,
+        0.018209567341596265
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.003530762516716357,
+      "interval": [
+        0.002157061095110998,
+        0.005148834502261313
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0018511624224895643,
+      "interval": [
+        0.0010429520651283168,
+        0.0028877624807595917
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.13739251733918206,
+      "interval": [
+        0.12654888526929606,
+        0.14848167450694313
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.010907453571328994,
+      "interval": [
+        0.00836778212895407,
+        0.013482711295337322
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.003028658283554182,
+      "interval": [
+        0.0018365713917199325,
+        0.004431700905011966
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0015701851794056715,
+      "interval": [
+        0.0008787295342908259,
+        0.002467765960358753
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/armor_kit_counts/ALL",
+    "queries": 74368,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 46452,
+      "L_M": 41410,
+      "L_T": 40866,
+      "L_O": 40785,
+      "L_N": 39361,
+      "D_P": 46452,
+      "D_M": 41410,
+      "D_T": 40866,
+      "D_O": 40785,
+      "D_N": 39361
+    },
+    "false_feasible_counts": {
+      "L_P": 5667,
+      "L_M": 625,
+      "L_T": 81,
+      "D_P": 5667,
+      "D_M": 625,
+      "D_T": 81
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.12919828006516168,
+      "interval": [
+        0.11478273239860642,
+        0.14357498451605855
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.011507730408308605,
+      "interval": [
+        0.009189888890388442,
+        0.013773999680563493
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0022495225554506684,
+      "interval": [
+        0.001366650752092433,
+        0.0032634418999161695
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.12919828006516168,
+      "interval": [
+        0.11478273239860642,
+        0.14357498451605855
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.011507730408308605,
+      "interval": [
+        0.009189888890388442,
+        0.013773999680563493
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0022495225554506684,
+      "interval": [
+        0.001366650752092433,
+        0.0032634418999161695
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.11906254049185946,
+      "interval": [
+        0.10490106662484883,
+        0.13348754396931756
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.00817019379907272,
+      "interval": [
+        0.006274185816953658,
+        0.01006518441833215
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.001965545774229481,
+      "interval": [
+        0.0011859605689387173,
+        0.002871913997446883
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/armor_kit_counts/matched_context",
+    "queries": 37738,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 26793,
+      "L_M": 23832,
+      "L_T": 23479,
+      "L_O": 23403,
+      "L_N": 22359,
+      "D_P": 26793,
+      "D_M": 23832,
+      "D_T": 23479,
+      "D_O": 23403,
+      "D_N": 22359
+    },
+    "false_feasible_counts": {
+      "L_P": 3390,
+      "L_M": 429,
+      "L_T": 76,
+      "D_P": 3390,
+      "D_M": 429,
+      "D_T": 76
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.12479922930267942,
+      "interval": [
+        0.11103381202372338,
+        0.13878854053742412
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.014500069125205413,
+      "interval": [
+        0.011545044833864143,
+        0.01749631191019044
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0032426383631747216,
+      "interval": [
+        0.0018565436729941361,
+        0.004891126408966211
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.12479922930267942,
+      "interval": [
+        0.11103381202372338,
+        0.13878854053742412
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.014500069125205413,
+      "interval": [
+        0.011545044833864143,
+        0.01749631191019044
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0032426383631747216,
+      "interval": [
+        0.0018565436729941361,
+        0.004891126408966211
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.11186445430455387,
+      "interval": [
+        0.09791297195100744,
+        0.1262672450368721
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.010066585700265841,
+      "interval": [
+        0.007812974364127328,
+        0.012383123841766657
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.002868189297859715,
+      "interval": [
+        0.0016238093340905434,
+        0.004361637945195831
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/none/ALL",
+    "queries": 49787,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 33651,
+      "L_M": 29959,
+      "L_T": 29696,
+      "L_O": 29668,
+      "L_N": 29310,
+      "D_P": 33651,
+      "D_M": 29959,
+      "D_T": 29696,
+      "D_O": 29668,
+      "D_N": 29310
+    },
+    "false_feasible_counts": {
+      "L_P": 3983,
+      "L_M": 291,
+      "L_T": 28,
+      "D_P": 3983,
+      "D_M": 291,
+      "D_T": 28
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.11844737008080718,
+      "interval": [
+        0.10550643642501593,
+        0.13210704814526117
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.008895823253202094,
+      "interval": [
+        0.006298698082372367,
+        0.011634665512626348
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0010056002483392562,
+      "interval": [
+        0.0005264231671456668,
+        0.001570060284002188
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.11844737008080718,
+      "interval": [
+        0.10550643642501593,
+        0.13210704814526117
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.008895823253202094,
+      "interval": [
+        0.006298698082372367,
+        0.011634665512626348
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0010056002483392562,
+      "interval": [
+        0.0005264231671456668,
+        0.001570060284002188
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.11065091755120585,
+      "interval": [
+        0.09896587311857304,
+        0.1228478023124426
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.006928368058179748,
+      "interval": [
+        0.004912386359018789,
+        0.00908787617646968
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0008680844714216103,
+      "interval": [
+        0.000453747049080126,
+        0.001358187580597911
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/none/matched_context",
+    "queries": 25622,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 18938,
+      "L_M": 16965,
+      "L_T": 16794,
+      "L_O": 16776,
+      "L_N": 16497,
+      "D_P": 18938,
+      "D_M": 16965,
+      "D_T": 16794,
+      "D_O": 16776,
+      "D_N": 16497
+    },
+    "false_feasible_counts": {
+      "L_P": 2162,
+      "L_M": 189,
+      "L_T": 18,
+      "D_P": 2162,
+      "D_M": 189,
+      "D_T": 18
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.09217278991415069,
+      "interval": [
+        0.07963622218149369,
+        0.10595725160900239
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.008677149658016296,
+      "interval": [
+        0.006007217097978107,
+        0.011522009754583049
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0007385869916999151,
+      "interval": [
+        0.00039428241777280434,
+        0.0011280402055707504
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.09217278991415069,
+      "interval": [
+        0.07963622218149369,
+        0.10595725160900239
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.008677149658016296,
+      "interval": [
+        0.006007217097978107,
+        0.011522009754583049
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0007385869916999151,
+      "interval": [
+        0.00039428241777280434,
+        0.0011280402055707504
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.08429891289148728,
+      "interval": [
+        0.07255023802692517,
+        0.0972367374239483
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.0072067504106750465,
+      "interval": [
+        0.0049785365614278725,
+        0.009532425001120984
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0006671266119883755,
+      "interval": [
+        0.0003582863415654344,
+        0.0010126349376073237
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/private_bundles/ALL",
+    "queries": 86653,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 54092,
+      "L_M": 47690,
+      "L_T": 46751,
+      "L_O": 46628,
+      "L_N": 43984,
+      "D_P": 53966,
+      "D_M": 47565,
+      "D_T": 46608,
+      "D_O": 46485,
+      "D_N": 43840
+    },
+    "false_feasible_counts": {
+      "L_P": 7464,
+      "L_M": 1062,
+      "L_T": 123,
+      "D_P": 7481,
+      "D_M": 1080,
+      "D_T": 123
+    },
+    "price_losses": {
+      "queries": 143,
+      "states": 39,
+      "series": 22
+    },
+    "L_P_FFP": {
+      "estimate": 0.14130601028010606,
+      "interval": [
+        0.1289669087368485,
+        0.1537348345312115
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.017775243433479103,
+      "interval": [
+        0.01466146303942585,
+        0.02091267304503297
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.002984767212467725,
+      "interval": [
+        0.0018286902946717384,
+        0.00433638550626132
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.14070879339989076,
+      "interval": [
+        0.1283758892178971,
+        0.15325679851256033
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.01784252287712917,
+      "interval": [
+        0.014892670616551697,
+        0.02078228712841625
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0029923148551143234,
+      "interval": [
+        0.0018325388412420668,
+        0.004345316801209701
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.002352577771873971,
+      "interval": [
+        0.0014016354175232313,
+        0.003518547342051454
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.12572706950777926,
+      "interval": [
+        0.11342188249033468,
+        0.13859531876105197
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.01299004229985803,
+      "interval": [
+        0.010590400525685072,
+        0.015455254500637642
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0025888984724687794,
+      "interval": [
+        0.0015802267270002477,
+        0.0037561395458697187
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0020125542166406427,
+      "interval": [
+        0.0011991936387523966,
+        0.0030329706522243508
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "exact_weapons/private_bundles/matched_context",
+    "queries": 43024,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 30760,
+      "L_M": 27249,
+      "L_T": 26619,
+      "L_O": 26501,
+      "L_N": 24613,
+      "D_P": 30700,
+      "D_M": 27189,
+      "D_T": 26540,
+      "D_O": 26422,
+      "D_N": 24518
+    },
+    "false_feasible_counts": {
+      "L_P": 4259,
+      "L_M": 748,
+      "L_T": 118,
+      "D_P": 4278,
+      "D_M": 767,
+      "D_T": 118
+    },
+    "price_losses": {
+      "queries": 79,
+      "states": 30,
+      "series": 18
+    },
+    "L_P_FFP": {
+      "estimate": 0.13407220357951075,
+      "interval": [
+        0.12318864092272745,
+        0.14514473979865036
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.02239011944990449,
+      "interval": [
+        0.01830733087278673,
+        0.026498577649900434
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.004429236041153121,
+      "interval": [
+        0.0027288645744924797,
+        0.0064172996712764325
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.13445617303613547,
+      "interval": [
+        0.12350282872213841,
+        0.14557238729319327
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.022869731423451056,
+      "interval": [
+        0.018841330812820797,
+        0.026954940056409304
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.004442593779028363,
+      "interval": [
+        0.002737635687603316,
+        0.006436182722426726
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.00219027672164016,
+      "interval": [
+        0.0010984143054726084,
+        0.0036932826536183365
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.11419933270018295,
+      "interval": [
+        0.10337599900893235,
+        0.12530788002739301
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.016013900934803996,
+      "interval": [
+        0.013056040005169064,
+        0.019089634281395387
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.003858969944523747,
+      "interval": [
+        0.002370030499300983,
+        0.005595474732720612
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.00189909208535464,
+      "interval": [
+        0.0009376231538260443,
+        0.0032435522193680314
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/armor_kit_counts/ALL",
+    "queries": 38801,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 33829,
+      "L_M": 30311,
+      "L_T": 30292,
+      "L_O": 30259,
+      "L_N": 29776,
+      "D_P": 33829,
+      "D_M": 30311,
+      "D_T": 30292,
+      "D_O": 30259,
+      "D_N": 29776
+    },
+    "false_feasible_counts": {
+      "L_P": 3570,
+      "L_M": 52,
+      "L_T": 33,
+      "D_P": 3570,
+      "D_M": 52,
+      "D_T": 33
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.14738546480139167,
+      "interval": [
+        0.13142327840890006,
+        0.163779127031917
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.002926553584623029,
+      "interval": [
+        0.0013469693070062528,
+        0.004785330548301065
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.002407044180957593,
+      "interval": [
+        0.0009184531778906366,
+        0.004184957509435288
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.14738546480139167,
+      "interval": [
+        0.13142327840890006,
+        0.163779127031917
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.002926553584623029,
+      "interval": [
+        0.0013469693070062528,
+        0.004785330548301065
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.002407044180957593,
+      "interval": [
+        0.0009184531778906366,
+        0.004184957509435288
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.14496118440761901,
+      "interval": [
+        0.12952995104316103,
+        0.1608767547771001
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.00042142295167323703,
+      "interval": [
+        7.254345598008251e-05,
+        0.0010605630621762867
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0020028574420993977,
+      "interval": [
+        0.0007579946231109696,
+        0.0034885726243310137
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/armor_kit_counts/matched_context",
+    "queries": 19727,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 18778,
+      "L_M": 16585,
+      "L_T": 16574,
+      "L_O": 16551,
+      "L_N": 16206,
+      "D_P": 18778,
+      "D_M": 16585,
+      "D_T": 16574,
+      "D_O": 16551,
+      "D_N": 16206
+    },
+    "false_feasible_counts": {
+      "L_P": 2227,
+      "L_M": 34,
+      "L_T": 23,
+      "D_P": 2227,
+      "D_M": 34,
+      "D_T": 23
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.12530251134579948,
+      "interval": [
+        0.11099158911105554,
+        0.13970637934181937
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.002288468447264713,
+      "interval": [
+        0.001045466740311019,
+        0.0037692470102187146
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.001784721155362216,
+      "interval": [
+        0.0006511786979393706,
+        0.0032212858092451873
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.12530251134579948,
+      "interval": [
+        0.11099158911105554,
+        0.13970637934181937
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.002288468447264713,
+      "interval": [
+        0.001045466740311019,
+        0.0037692470102187146
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.001784721155362216,
+      "interval": [
+        0.0006511786979393706,
+        0.0032212858092451873
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.12334375074986416,
+      "interval": [
+        0.10954121637210283,
+        0.1372676121067534
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.00042011364618687295,
+      "interval": [
+        7.728886133740167e-05,
+        0.0009861229152175457
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0015386469497484538,
+      "interval": [
+        0.0005522874964162258,
+        0.0027905425702118617
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/none/ALL",
+    "queries": 18105,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 16692,
+      "L_M": 14845,
+      "L_T": 14843,
+      "L_O": 14840,
+      "L_N": 14794,
+      "D_P": 16692,
+      "D_M": 14845,
+      "D_T": 14843,
+      "D_O": 14840,
+      "D_N": 14794
+    },
+    "false_feasible_counts": {
+      "L_P": 1852,
+      "L_M": 5,
+      "L_T": 3,
+      "D_P": 1852,
+      "D_M": 5,
+      "D_T": 3
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.12485500616250604,
+      "interval": [
+        0.11162003568319931,
+        0.13931150507729756
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.0008383823551026656,
+      "interval": [
+        1.8907165815844203e-05,
+        0.0018966564651308336
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0008197637094140635,
+      "interval": [
+        0.0,
+        0.0018780378194422317
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.12485500616250604,
+      "interval": [
+        0.11162003568319931,
+        0.13931150507729756
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.0008383823551026656,
+      "interval": [
+        1.8907165815844203e-05,
+        0.0018966564651308336
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.0008197637094140635,
+      "interval": [
+        0.0,
+        0.0018780378194422317
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.1241468559540046,
+      "interval": [
+        0.11107038677004297,
+        0.13823122811089528
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 1.549713612457961e-05,
+      "interval": [
+        0.0,
+        3.923082607503847e-05
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0006926530723768839,
+      "interval": [
+        0.0,
+        0.0015696055134449328
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/none/matched_context",
+    "queries": 10435,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 10249,
+      "L_M": 9094,
+      "L_T": 9094,
+      "L_O": 9092,
+      "L_N": 9047,
+      "D_P": 10249,
+      "D_M": 9094,
+      "D_T": 9094,
+      "D_O": 9092,
+      "D_N": 9047
+    },
+    "false_feasible_counts": {
+      "L_P": 1157,
+      "L_M": 2,
+      "L_T": 2,
+      "D_P": 1157,
+      "D_M": 2,
+      "D_T": 2
+    },
+    "price_losses": {
+      "queries": 0,
+      "states": 0,
+      "series": 0
+    },
+    "L_P_FFP": {
+      "estimate": 0.07187579142489571,
+      "interval": [
+        0.062464254265518854,
+        0.08207098618474098
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.000353472210112679,
+      "interval": [
+        0.0,
+        0.0009175989855002787
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.000353472210112679,
+      "interval": [
+        0.0,
+        0.0009175989855002787
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.07187579142489571,
+      "interval": [
+        0.062464254265518854,
+        0.08207098618474098
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.000353472210112679,
+      "interval": [
+        0.0,
+        0.0009175989855002787
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.000353472210112679,
+      "interval": [
+        0.0,
+        0.0009175989855002787
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.07154964339927773,
+      "interval": [
+        0.062174548351513356,
+        0.0816769419669395
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.00032614802561798994,
+      "interval": [
+        0.0,
+        0.0008431803999508973
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/private_bundles/ALL",
+    "queries": 57556,
+    "states": 1293,
+    "series": 30,
+    "accepted": {
+      "L_P": 48262,
+      "L_M": 42290,
+      "L_T": 42263,
+      "L_O": 42192,
+      "L_N": 41176,
+      "D_P": 48237,
+      "D_M": 42233,
+      "D_T": 42209,
+      "D_O": 42141,
+      "D_N": 41143
+    },
+    "false_feasible_counts": {
+      "L_P": 6070,
+      "L_M": 98,
+      "L_T": 71,
+      "D_P": 6096,
+      "D_M": 92,
+      "D_T": 68
+    },
+    "price_losses": {
+      "queries": 51,
+      "states": 17,
+      "series": 14
+    },
+    "L_P_FFP": {
+      "estimate": 0.15309122608112705,
+      "interval": [
+        0.13738310422409317,
+        0.16919798405521336
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.002757164003571092,
+      "interval": [
+        0.0013699251466585238,
+        0.004429257231481839
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0021439501386766283,
+      "interval": [
+        0.0009577576568488862,
+        0.0035963183211187434
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.15475579487826857,
+      "interval": [
+        0.13909714304274995,
+        0.17080810267144234
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.0026981839270143033,
+      "interval": [
+        0.0013259326922091517,
+        0.004362153641643895
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.002114960422441999,
+      "interval": [
+        0.0009196747731936507,
+        0.003576143406934614
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0023749068199816754,
+      "interval": [
+        0.001115193296499608,
+        0.0038413557330033133
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.15080091495922704,
+      "interval": [
+        0.13552933454674876,
+        0.16662962230052802
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.0004968825684150224,
+      "interval": [
+        0.00013085110896305543,
+        0.0011677561415099746
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.0017934285534849724,
+      "interval": [
+        0.0008060510309770225,
+        0.0030030835027020793
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0020051249903257438,
+      "interval": [
+        0.0009513725521146331,
+        0.003214102656863346
+      ],
+      "defined_series": 30
+    }
+  },
+  {
+    "cohort": "original",
+    "scenario": "merged_assault/private_bundles/matched_context",
+    "queries": 28427,
+    "states": 1285,
+    "series": 30,
+    "accepted": {
+      "L_P": 26809,
+      "L_M": 23646,
+      "L_T": 23633,
+      "L_O": 23585,
+      "L_N": 22901,
+      "D_P": 26795,
+      "D_M": 23609,
+      "D_T": 23596,
+      "D_O": 23549,
+      "D_N": 22874
+    },
+    "false_feasible_counts": {
+      "L_P": 3224,
+      "L_M": 61,
+      "L_T": 48,
+      "D_P": 3246,
+      "D_M": 60,
+      "D_T": 47
+    },
+    "price_losses": {
+      "queries": 36,
+      "states": 16,
+      "series": 14
+    },
+    "L_P_FFP": {
+      "estimate": 0.1367343069169999,
+      "interval": [
+        0.12287690572047671,
+        0.15065396926500563
+      ],
+      "defined_series": 30
+    },
+    "L_M_FFP": {
+      "estimate": 0.0028329703263421527,
+      "interval": [
+        0.0015359542275060196,
+        0.004384933698080922
+      ],
+      "defined_series": 30
+    },
+    "L_T_FFP": {
+      "estimate": 0.0022934660788089156,
+      "interval": [
+        0.0010843495052489324,
+        0.0037808450116046067
+      ],
+      "defined_series": 30
+    },
+    "D_P_FFP": {
+      "estimate": 0.1386123389276024,
+      "interval": [
+        0.12461766047254864,
+        0.1528328751663016
+      ],
+      "defined_series": 30
+    },
+    "D_M_FFP": {
+      "estimate": 0.0028060177968033174,
+      "interval": [
+        0.0014999459428052119,
+        0.004358975405258066
+      ],
+      "defined_series": 30
+    },
+    "D_T_FFP": {
+      "estimate": 0.002265923010518604,
+      "interval": [
+        0.001054910051817448,
+        0.0037569891403563516
+      ],
+      "defined_series": 30
+    },
+    "price_loss_among_L_O": {
+      "estimate": 0.0024721528516294905,
+      "interval": [
+        0.0010862505657441561,
+        0.00419772761881638
+      ],
+      "defined_series": 30
+    },
+    "loss_P_to_M_among_L_P": {
+      "estimate": 0.13431231905078433,
+      "interval": [
+        0.12083408667197695,
+        0.14806526927310065
+      ],
+      "defined_series": 30
+    },
+    "loss_M_to_T_among_L_P": {
+      "estimate": 0.00044664735295283606,
+      "interval": [
+        0.00012158859106684253,
+        0.0009569391396634292
+      ],
+      "defined_series": 30
+    },
+    "loss_T_to_O_among_L_P": {
+      "estimate": 0.00197534051326276,
+      "interval": [
+        0.0009373179225265831,
+        0.003249964462520403
+      ],
+      "defined_series": 30
+    },
+    "loss_O_L_to_O_D_among_L_P": {
+      "estimate": 0.0021151362255213404,
+      "interval": [
+        0.000939187092563245,
+        0.0035586654186863602
+      ],
+      "defined_series": 30
+    }
+  }
+]

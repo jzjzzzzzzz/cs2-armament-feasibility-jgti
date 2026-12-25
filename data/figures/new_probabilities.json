@@ -1,0 +1,878 @@
+[
+  {
+    "model": "paired_feasible",
+    "conditional_nll": {
+      "event_balanced": 0.24260228592509292,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.31936701267105627
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.17392738494838728
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.44350839683580084
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.13527456354236939
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.2955420954876077
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.23100663732826912
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.12668017950899157
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.2155120170782612
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.10556009248172767
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.24229467741504687
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.217794145272056
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.24421912938448223
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.10813833343390529
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.14522202558407785
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.38442831373670955
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.25430571160540294
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.12898761387701987
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.1415615132077189
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.11941241893580022
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.31161161522072217
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.442247558809225
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.4447692348623767
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.23178514683889018
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.35929904413632524
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    },
+    "brier": {
+      "event_balanced": 0.12119953629682581,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.1412192276753062
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.07400039881853035
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.18078201498109814
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.08950924710767577
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.16915249547492373
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.10609912656331538
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.08874644063054082
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.12008733912321609
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.06344364766621645
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.08455714997084424
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.11105604648306326
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.1011422066435675
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.09307381998925122
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.08441906127183042
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.1624745719109376
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.11996388343967483
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.11746491270451144
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.06155358151084011
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.06790254053572749
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.17227213771070468
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.1820525925955131
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.1795114373666832
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.13912893459288023
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.19917605635696722
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    },
+    "feasible_mass": {
+      "event_balanced": 0.7672729252369774,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.6761946606756827
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.8553733629504001
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.8430943288360933
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.7910540817937866
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.6964037663661435
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.6985690367242734
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.7932354834850754
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.7842586810643644
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.8443998725335238
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.8663468533672765
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.6897567012512734
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.7073813721972733
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.7412070238982679
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.8452639430718829
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.597625028231839
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.7547642931195263
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.6926796153813483
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.889428548206225
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.8418733939112472
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.7266439682174815
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.8474000219521768
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.8387886357200097
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.7986496210519242
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.5941579116803628
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    }
+  },
+  {
+    "model": "paired_independent",
+    "conditional_nll": {
+      "event_balanced": 0.2626677274023827,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.33021813680924283
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.18298993300992308
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.502313588656834
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.12143374642758997
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.3202552564972853
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.27593450059055974
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.19316674483593185
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.1750299123916949
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.10023959341391597
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.2657402726059302
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.3188461781794778
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.2330228230016417
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.11977387720386257
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.26655961246800114
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.3185312894187895
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.3419049841996962
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.11124493434924011
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.13162255850593982
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.08161126794579006
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.26844855683759977
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.4996121844217994
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.5050149928918686
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.1928658445350311
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.4476446684595395
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    },
+    "brier": {
+      "event_balanced": 0.1193680441289358,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.11951593074638905
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.0813634005374719
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.1887066059643095
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.06990590439757069
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.16534228234886722
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.11663047375235547
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.10124828844543116
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.11223146683909148
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.06989911660944521
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.09282768446549859
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.13017184437078777
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.10308910313392317
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.08123187804492492
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.12126469884593738
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.10779925003362956
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.13123261145914855
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.07567539536028504
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.06413641343485633
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.03779414818770913
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.18666878549047383
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.19331328300645356
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.18409992892216542
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.11087290595027732
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.21981165874745714
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    },
+    "feasible_mass": {
+      "event_balanced": 0.8912022196149378,
+      "defined_events": 8,
+      "event_values": [
+        {
+          "event": "BC Game Masters Championship Season 1",
+          "series": 2,
+          "value": 0.8207629674583341
+        },
+        {
+          "event": "CCT Season 3 North America Series 4",
+          "series": 2,
+          "value": 0.9369956633687646
+        },
+        {
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "series": 2,
+          "value": 0.9238054653030405
+        },
+        {
+          "event": "Elisa Open Finland Season 12",
+          "series": 2,
+          "value": 0.9119456074053667
+        },
+        {
+          "event": "NODWIN Clutch Series 6",
+          "series": 2,
+          "value": 0.8610418056840246
+        },
+        {
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "series": 2,
+          "value": 0.8854362146774732
+        },
+        {
+          "event": "ROG JOURNEY Spring 2026",
+          "series": 2,
+          "value": 0.9347682789569358
+        },
+        {
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "series": 2,
+          "value": 0.854861754065564
+        }
+      ],
+      "series_values": [
+        {
+          "demo_id": "extME01",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_mirage",
+          "value": 0.9311724003646887
+        },
+        {
+          "demo_id": "extME02",
+          "event": "CCT Season 3 North America Series 4",
+          "map_name": "de_inferno",
+          "value": 0.9428189263728405
+        },
+        {
+          "demo_id": "extME03",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_mirage",
+          "value": 0.863604195893803
+        },
+        {
+          "demo_id": "extME04",
+          "event": "PGL Astana 2026 Europe Open Qualifier 1",
+          "map_name": "de_overpass",
+          "value": 0.9072682334611434
+        },
+        {
+          "demo_id": "extME05",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_anubis",
+          "value": 0.9062106117898203
+        },
+        {
+          "demo_id": "extME06",
+          "event": "ROG JOURNEY Spring 2026",
+          "map_name": "de_inferno",
+          "value": 0.9633259461240512
+        },
+        {
+          "demo_id": "extME07",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_dust2",
+          "value": 0.7694902186055478
+        },
+        {
+          "demo_id": "extME08",
+          "event": "BC Game Masters Championship Season 1",
+          "map_name": "de_nuke",
+          "value": 0.8720357163111205
+        },
+        {
+          "demo_id": "extME09",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_nuke",
+          "value": 0.8712206162510302
+        },
+        {
+          "demo_id": "extME10",
+          "event": "Elisa Open Finland Season 12",
+          "map_name": "de_ancient",
+          "value": 0.9526705985597032
+        },
+        {
+          "demo_id": "extME11",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_ancient",
+          "value": 0.9234226439875451
+        },
+        {
+          "demo_id": "extME12",
+          "event": "XSE GangKui Cup Season 2 Finals",
+          "map_name": "de_anubis",
+          "value": 0.7863008641435828
+        },
+        {
+          "demo_id": "extME13",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_dust2",
+          "value": 0.9227177197134909
+        },
+        {
+          "demo_id": "extME14",
+          "event": "ESL Challenger League Season 51 South America Cup 3",
+          "map_name": "de_ancient",
+          "value": 0.92489321089259
+        },
+        {
+          "demo_id": "extME15",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_anubis",
+          "value": 0.9200038415948072
+        },
+        {
+          "demo_id": "extME16",
+          "event": "NODWIN Clutch Series 6",
+          "map_name": "de_overpass",
+          "value": 0.8020797697732419
+        }
+      ],
+      "uncertainty": "descriptive constrained held-out sample; no IID intervals"
+    }
+  }
+]

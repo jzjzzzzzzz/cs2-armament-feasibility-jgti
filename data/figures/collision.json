@@ -1,0 +1,112 @@
+{
+  "left": {
+    "demo_id": "ext07",
+    "round_num": 12,
+    "side": "counter-terrorist",
+    "cash": [
+      3000,
+      5350,
+      7550,
+      4900,
+      7300
+    ],
+    "private_costs": [
+      650,
+      650,
+      650,
+      650,
+      650
+    ],
+    "residuals": [
+      2350,
+      4700,
+      6900,
+      4250,
+      6650
+    ],
+    "after_awps": [
+      2350,
+      4700,
+      2150,
+      4250,
+      1900
+    ],
+    "awp": [
+      0,
+      1,
+      2
+    ],
+    "max_service": [
+      5,
+      4,
+      2
+    ],
+    "eligible_rifle_buyers": [
+      2,
+      4
+    ]
+  },
+  "right": {
+    "demo_id": "ext28",
+    "round_num": 18,
+    "side": "counter-terrorist",
+    "cash": [
+      5200,
+      5000,
+      7250,
+      5100,
+      5550
+    ],
+    "private_costs": [
+      650,
+      650,
+      650,
+      650,
+      650
+    ],
+    "residuals": [
+      4550,
+      4350,
+      6600,
+      4450,
+      4900
+    ],
+    "after_awps": [
+      4550,
+      4350,
+      1850,
+      4450,
+      150
+    ],
+    "awp": [
+      0,
+      1,
+      2
+    ],
+    "max_service": [
+      5,
+      4,
+      3
+    ],
+    "eligible_rifle_buyers": [
+      1,
+      2,
+      4
+    ]
+  },
+  "aggregate_key": [
+    "counter-terrorist",
+    28100,
+    3250,
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      11,
+      2
+    ]
+  ]
+}

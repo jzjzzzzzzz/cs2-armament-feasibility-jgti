@@ -1,0 +1,1927 @@
+{
+  "series": [
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM01",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_anubis",
+      "tasks": 26,
+      "selected_tasks": 26,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9629629629629629,
+      "whole_plan_agreement": 0.8846153846153846,
+      "gift_precision": 1.0,
+      "gift_recall": 0.9,
+      "transfer_edge_f1": 0.7368421052631579,
+      "gift_payer_accuracy": 0.7,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.8947368421052632
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM01",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_anubis",
+      "tasks": 26,
+      "selected_tasks": 26,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9629629629629629,
+      "whole_plan_agreement": 0.8846153846153846,
+      "gift_precision": 1.0,
+      "gift_recall": 0.9,
+      "transfer_edge_f1": 0.7368421052631579,
+      "gift_payer_accuracy": 0.7,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.8947368421052632
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM02",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 47,
+      "selected_tasks": 47,
+      "units": 151,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9403973509933775,
+      "whole_plan_agreement": 0.851063829787234,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.6875,
+      "gift_payer_accuracy": 0.55,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.967741935483871
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM02",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 47,
+      "selected_tasks": 47,
+      "units": 151,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9470198675496688,
+      "whole_plan_agreement": 0.8723404255319149,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.75,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 1.0
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM03",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_overpass",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9393939393939394,
+      "whole_plan_agreement": 0.8387096774193549,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6428571428571429,
+      "transfer_edge_f1": 0.6956521739130435,
+      "gift_payer_accuracy": 0.5714285714285714,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9230769230769231
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM03",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_overpass",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9393939393939394,
+      "whole_plan_agreement": 0.8387096774193549,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6428571428571429,
+      "transfer_edge_f1": 0.6956521739130435,
+      "gift_payer_accuracy": 0.5714285714285714,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9230769230769231
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM04",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9393939393939394,
+      "whole_plan_agreement": 0.8214285714285714,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7777777777777778,
+      "transfer_edge_f1": 0.75,
+      "gift_payer_accuracy": 0.6666666666666666,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8846153846153846
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM04",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9393939393939394,
+      "whole_plan_agreement": 0.8214285714285714,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7777777777777778,
+      "transfer_edge_f1": 0.75,
+      "gift_payer_accuracy": 0.6666666666666666,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8846153846153846
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM05",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 46,
+      "selected_tasks": 46,
+      "units": 143,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9230769230769231,
+      "whole_plan_agreement": 0.8260869565217391,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.46153846153846156,
+      "transfer_edge_f1": 0.3,
+      "gift_payer_accuracy": 0.23076923076923078,
+      "replacement_accuracy": 0.9411764705882353,
+      "self_infeasible_accuracy": 0.7142857142857143
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM05",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 46,
+      "selected_tasks": 46,
+      "units": 143,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9230769230769231,
+      "whole_plan_agreement": 0.8260869565217391,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.46153846153846156,
+      "transfer_edge_f1": 0.3,
+      "gift_payer_accuracy": 0.23076923076923078,
+      "replacement_accuracy": 0.9411764705882353,
+      "self_infeasible_accuracy": 0.7142857142857143
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM06",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 87,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8850574712643678,
+      "whole_plan_agreement": 0.7142857142857143,
+      "gift_precision": 0.875,
+      "gift_recall": 0.4666666666666667,
+      "transfer_edge_f1": 0.5217391304347826,
+      "gift_payer_accuracy": 0.4,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.85
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM06",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 87,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8620689655172413,
+      "whole_plan_agreement": 0.6428571428571429,
+      "gift_precision": 0.875,
+      "gift_recall": 0.4666666666666667,
+      "transfer_edge_f1": 0.34782608695652173,
+      "gift_payer_accuracy": 0.26666666666666666,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.75
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM07",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 23,
+      "selected_tasks": 23,
+      "units": 69,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9420289855072463,
+      "whole_plan_agreement": 0.8695652173913043,
+      "gift_precision": 1.0,
+      "gift_recall": 0.25,
+      "transfer_edge_f1": 0.0,
+      "gift_payer_accuracy": 0.0,
+      "replacement_accuracy": 0.75,
+      "self_infeasible_accuracy": 0.0
+    },
+    {
+      "cohort": "iem_rio",
+      "demo_id": "extIEM07",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 23,
+      "selected_tasks": 23,
+      "units": 69,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9420289855072463,
+      "whole_plan_agreement": 0.8695652173913043,
+      "gift_precision": 1.0,
+      "gift_recall": 0.25,
+      "transfer_edge_f1": 0.0,
+      "gift_payer_accuracy": 0.0,
+      "replacement_accuracy": 0.75,
+      "self_infeasible_accuracy": 0.0
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext01",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 107,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9626168224299065,
+      "whole_plan_agreement": 0.8857142857142857,
+      "gift_precision": 1.0,
+      "gift_recall": 0.8235294117647058,
+      "transfer_edge_f1": 0.8387096774193549,
+      "gift_payer_accuracy": 0.7647058823529411,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9411764705882353
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext01",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 107,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9719626168224299,
+      "whole_plan_agreement": 0.9142857142857143,
+      "gift_precision": 1.0,
+      "gift_recall": 0.8235294117647058,
+      "transfer_edge_f1": 0.9032258064516129,
+      "gift_payer_accuracy": 0.8235294117647058,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9705882352941176
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext02",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 20,
+      "selected_tasks": 20,
+      "units": 70,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9571428571428572,
+      "whole_plan_agreement": 0.85,
+      "gift_precision": 1.0,
+      "gift_recall": 0.4,
+      "transfer_edge_f1": 0.5714285714285714,
+      "gift_payer_accuracy": 0.4,
+      "replacement_accuracy": 0.8,
+      "self_infeasible_accuracy": 0.8
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext02",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 20,
+      "selected_tasks": 20,
+      "units": 70,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9428571428571428,
+      "whole_plan_agreement": 0.8,
+      "gift_precision": 1.0,
+      "gift_recall": 0.4,
+      "transfer_edge_f1": 0.2857142857142857,
+      "gift_payer_accuracy": 0.2,
+      "replacement_accuracy": 0.8,
+      "self_infeasible_accuracy": 0.6
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext03",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 91,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9340659340659341,
+      "whole_plan_agreement": 0.8214285714285714,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5,
+      "transfer_edge_f1": 0.5333333333333333,
+      "gift_payer_accuracy": 0.4,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.8823529411764706
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext03",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 28,
+      "selected_tasks": 28,
+      "units": 91,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9340659340659341,
+      "whole_plan_agreement": 0.8214285714285714,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5,
+      "transfer_edge_f1": 0.5333333333333333,
+      "gift_payer_accuracy": 0.4,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.8823529411764706
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext04",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 101,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9207920792079208,
+      "whole_plan_agreement": 0.7931034482758621,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5333333333333333,
+      "transfer_edge_f1": 0.6086956521739131,
+      "gift_payer_accuracy": 0.4666666666666667,
+      "replacement_accuracy": 0.9,
+      "self_infeasible_accuracy": 0.8235294117647058
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext04",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 101,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9207920792079208,
+      "whole_plan_agreement": 0.7931034482758621,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5333333333333333,
+      "transfer_edge_f1": 0.6086956521739131,
+      "gift_payer_accuracy": 0.4666666666666667,
+      "replacement_accuracy": 0.9,
+      "self_infeasible_accuracy": 0.8235294117647058
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext05",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 33,
+      "selected_tasks": 33,
+      "units": 106,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9056603773584906,
+      "whole_plan_agreement": 0.7575757575757576,
+      "gift_precision": 1.0,
+      "gift_recall": 0.4375,
+      "transfer_edge_f1": 0.5217391304347826,
+      "gift_payer_accuracy": 0.375,
+      "replacement_accuracy": 0.7333333333333333,
+      "self_infeasible_accuracy": 0.6923076923076923
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext05",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 33,
+      "selected_tasks": 33,
+      "units": 106,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9056603773584906,
+      "whole_plan_agreement": 0.7575757575757576,
+      "gift_precision": 1.0,
+      "gift_recall": 0.4375,
+      "transfer_edge_f1": 0.5217391304347826,
+      "gift_payer_accuracy": 0.375,
+      "replacement_accuracy": 0.7333333333333333,
+      "self_infeasible_accuracy": 0.6923076923076923
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext06",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9696969696969697,
+      "whole_plan_agreement": 0.9032258064516129,
+      "gift_precision": 1.0,
+      "gift_recall": 0.8333333333333334,
+      "transfer_edge_f1": 0.8181818181818182,
+      "gift_payer_accuracy": 0.75,
+      "replacement_accuracy": 0.9166666666666666,
+      "self_infeasible_accuracy": 0.9047619047619048
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext06",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9595959595959596,
+      "whole_plan_agreement": 0.9032258064516129,
+      "gift_precision": 1.0,
+      "gift_recall": 0.8333333333333334,
+      "transfer_edge_f1": 0.7272727272727273,
+      "gift_payer_accuracy": 0.6666666666666666,
+      "replacement_accuracy": 0.9166666666666666,
+      "self_infeasible_accuracy": 0.8571428571428571
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext07",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 24,
+      "selected_tasks": 24,
+      "units": 78,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8461538461538461,
+      "whole_plan_agreement": 0.625,
+      "gift_precision": 0.9,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.32,
+      "gift_payer_accuracy": 0.26666666666666666,
+      "replacement_accuracy": 0.6666666666666666,
+      "self_infeasible_accuracy": 0.6666666666666666
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext07",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 24,
+      "selected_tasks": 24,
+      "units": 78,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8461538461538461,
+      "whole_plan_agreement": 0.625,
+      "gift_precision": 0.9,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.32,
+      "gift_payer_accuracy": 0.26666666666666666,
+      "replacement_accuracy": 0.6666666666666666,
+      "self_infeasible_accuracy": 0.6666666666666666
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext08",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 111,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.918918918918919,
+      "whole_plan_agreement": 0.8,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5714285714285714,
+      "transfer_edge_f1": 0.45454545454545453,
+      "gift_payer_accuracy": 0.35714285714285715,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.7333333333333333
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext08",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 111,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.918918918918919,
+      "whole_plan_agreement": 0.8,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5714285714285714,
+      "transfer_edge_f1": 0.45454545454545453,
+      "gift_payer_accuracy": 0.35714285714285715,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.7333333333333333
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext09",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 34,
+      "selected_tasks": 34,
+      "units": 110,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8909090909090909,
+      "whole_plan_agreement": 0.7647058823529411,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.4,
+      "transfer_edge_f1": 0.36363636363636365,
+      "gift_payer_accuracy": 0.26666666666666666,
+      "replacement_accuracy": 0.875,
+      "self_infeasible_accuracy": 0.7619047619047619
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext09",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 34,
+      "selected_tasks": 34,
+      "units": 110,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8909090909090909,
+      "whole_plan_agreement": 0.7647058823529411,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.4,
+      "transfer_edge_f1": 0.36363636363636365,
+      "gift_payer_accuracy": 0.26666666666666666,
+      "replacement_accuracy": 0.875,
+      "self_infeasible_accuracy": 0.7619047619047619
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext10",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 101,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8811881188118812,
+      "whole_plan_agreement": 0.7741935483870968,
+      "gift_precision": 0.9090909090909091,
+      "gift_recall": 0.5882352941176471,
+      "transfer_edge_f1": 0.42857142857142855,
+      "gift_payer_accuracy": 0.35294117647058826,
+      "replacement_accuracy": 0.75,
+      "self_infeasible_accuracy": 0.6111111111111112
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext10",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 31,
+      "selected_tasks": 31,
+      "units": 101,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.900990099009901,
+      "whole_plan_agreement": 0.7741935483870968,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6470588235294118,
+      "transfer_edge_f1": 0.5,
+      "gift_payer_accuracy": 0.4117647058823529,
+      "replacement_accuracy": 0.75,
+      "self_infeasible_accuracy": 0.7222222222222222
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext11",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 116,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9396551724137931,
+      "whole_plan_agreement": 0.8571428571428571,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5333333333333333,
+      "transfer_edge_f1": 0.6956521739130435,
+      "gift_payer_accuracy": 0.5333333333333333,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9473684210526315
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext11",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 116,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9396551724137931,
+      "whole_plan_agreement": 0.8571428571428571,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5333333333333333,
+      "transfer_edge_f1": 0.6956521739130435,
+      "gift_payer_accuracy": 0.5333333333333333,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9473684210526315
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext12",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 44,
+      "selected_tasks": 44,
+      "units": 148,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9594594594594594,
+      "whole_plan_agreement": 0.8863636363636364,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.6923076923076923,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.90625
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext12",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 44,
+      "selected_tasks": 44,
+      "units": 148,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9527027027027027,
+      "whole_plan_agreement": 0.8636363636363636,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.6153846153846154,
+      "gift_payer_accuracy": 0.5333333333333333,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.875
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext13",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 34,
+      "selected_tasks": 34,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8787878787878788,
+      "whole_plan_agreement": 0.7647058823529411,
+      "gift_precision": null,
+      "gift_recall": 0.0,
+      "transfer_edge_f1": 0.0,
+      "gift_payer_accuracy": 0.0,
+      "replacement_accuracy": 0.9166666666666666,
+      "self_infeasible_accuracy": null
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext13",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 34,
+      "selected_tasks": 34,
+      "units": 99,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8787878787878788,
+      "whole_plan_agreement": 0.7647058823529411,
+      "gift_precision": null,
+      "gift_recall": 0.0,
+      "transfer_edge_f1": 0.0,
+      "gift_payer_accuracy": 0.0,
+      "replacement_accuracy": 0.9166666666666666,
+      "self_infeasible_accuracy": null
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext14",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 36,
+      "selected_tasks": 36,
+      "units": 116,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9224137931034483,
+      "whole_plan_agreement": 0.7777777777777778,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7307692307692307,
+      "transfer_edge_f1": 0.7555555555555555,
+      "gift_payer_accuracy": 0.6538461538461539,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.926829268292683
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext14",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 36,
+      "selected_tasks": 36,
+      "units": 116,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9137931034482759,
+      "whole_plan_agreement": 0.7777777777777778,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7307692307692307,
+      "transfer_edge_f1": 0.7111111111111111,
+      "gift_payer_accuracy": 0.6153846153846154,
+      "replacement_accuracy": 0.9090909090909091,
+      "self_infeasible_accuracy": 0.9024390243902439
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext15",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 58,
+      "selected_tasks": 58,
+      "units": 201,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9203980099502488,
+      "whole_plan_agreement": 0.7758620689655172,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5862068965517241,
+      "transfer_edge_f1": 0.5652173913043478,
+      "gift_payer_accuracy": 0.4482758620689655,
+      "replacement_accuracy": 0.7272727272727273,
+      "self_infeasible_accuracy": 0.8431372549019608
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext15",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 58,
+      "selected_tasks": 58,
+      "units": 201,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9253731343283582,
+      "whole_plan_agreement": 0.7931034482758621,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5862068965517241,
+      "transfer_edge_f1": 0.6086956521739131,
+      "gift_payer_accuracy": 0.4827586206896552,
+      "replacement_accuracy": 0.7272727272727273,
+      "self_infeasible_accuracy": 0.8627450980392157
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext16",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 30,
+      "selected_tasks": 30,
+      "units": 98,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8979591836734694,
+      "whole_plan_agreement": 0.7333333333333333,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5294117647058824,
+      "transfer_edge_f1": 0.5384615384615384,
+      "gift_payer_accuracy": 0.4117647058823529,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8928571428571429
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext16",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 30,
+      "selected_tasks": 30,
+      "units": 98,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9081632653061225,
+      "whole_plan_agreement": 0.7666666666666667,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5294117647058824,
+      "transfer_edge_f1": 0.6153846153846154,
+      "gift_payer_accuracy": 0.47058823529411764,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9285714285714286
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext17",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 110,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8636363636363636,
+      "whole_plan_agreement": 0.6857142857142857,
+      "gift_precision": 1.0,
+      "gift_recall": 0.35,
+      "transfer_edge_f1": 0.37037037037037035,
+      "gift_payer_accuracy": 0.25,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext17",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 110,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8636363636363636,
+      "whole_plan_agreement": 0.6857142857142857,
+      "gift_precision": 1.0,
+      "gift_recall": 0.35,
+      "transfer_edge_f1": 0.37037037037037035,
+      "gift_payer_accuracy": 0.25,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext18",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 27,
+      "selected_tasks": 27,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8765432098765432,
+      "whole_plan_agreement": 0.8148148148148148,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.42857142857142855,
+      "transfer_edge_f1": 0.47619047619047616,
+      "gift_payer_accuracy": 0.35714285714285715,
+      "replacement_accuracy": 0.8181818181818182,
+      "self_infeasible_accuracy": 0.5789473684210527
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext18",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 27,
+      "selected_tasks": 27,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8641975308641975,
+      "whole_plan_agreement": 0.8148148148148148,
+      "gift_precision": 0.8571428571428571,
+      "gift_recall": 0.42857142857142855,
+      "transfer_edge_f1": 0.38095238095238093,
+      "gift_payer_accuracy": 0.2857142857142857,
+      "replacement_accuracy": 0.8181818181818182,
+      "self_infeasible_accuracy": 0.5263157894736842
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext19",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 38,
+      "selected_tasks": 38,
+      "units": 125,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.952,
+      "whole_plan_agreement": 0.868421052631579,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.75,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 0.9411764705882353,
+      "self_infeasible_accuracy": 0.9565217391304348
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext19",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 38,
+      "selected_tasks": 38,
+      "units": 125,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.952,
+      "whole_plan_agreement": 0.868421052631579,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6,
+      "transfer_edge_f1": 0.75,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 0.9411764705882353,
+      "self_infeasible_accuracy": 0.9565217391304348
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext20",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 26,
+      "selected_tasks": 26,
+      "units": 78,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8076923076923077,
+      "whole_plan_agreement": 0.6153846153846154,
+      "gift_precision": 0.875,
+      "gift_recall": 0.3888888888888889,
+      "transfer_edge_f1": 0.3076923076923077,
+      "gift_payer_accuracy": 0.2222222222222222,
+      "replacement_accuracy": 0.6666666666666666,
+      "self_infeasible_accuracy": 0.6923076923076923
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext20",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 26,
+      "selected_tasks": 26,
+      "units": 78,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.8333333333333334,
+      "whole_plan_agreement": 0.6153846153846154,
+      "gift_precision": 1.0,
+      "gift_recall": 0.4444444444444444,
+      "transfer_edge_f1": 0.38461538461538464,
+      "gift_payer_accuracy": 0.2777777777777778,
+      "replacement_accuracy": 0.6666666666666666,
+      "self_infeasible_accuracy": 0.7692307692307693
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext22",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 36,
+      "selected_tasks": 36,
+      "units": 113,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9469026548672567,
+      "whole_plan_agreement": 0.8333333333333334,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6153846153846154,
+      "transfer_edge_f1": 0.6666666666666666,
+      "gift_payer_accuracy": 0.5384615384615384,
+      "replacement_accuracy": 0.9545454545454546,
+      "self_infeasible_accuracy": 0.9444444444444444
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext22",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 36,
+      "selected_tasks": 36,
+      "units": 113,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9469026548672567,
+      "whole_plan_agreement": 0.8333333333333334,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6153846153846154,
+      "transfer_edge_f1": 0.6666666666666666,
+      "gift_payer_accuracy": 0.5384615384615384,
+      "replacement_accuracy": 0.9545454545454546,
+      "self_infeasible_accuracy": 0.9444444444444444
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext23",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 96,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9166666666666666,
+      "whole_plan_agreement": 0.8620689655172413,
+      "gift_precision": 0.8,
+      "gift_recall": 0.5,
+      "transfer_edge_f1": 0.15384615384615385,
+      "gift_payer_accuracy": 0.125,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.6111111111111112
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext23",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 96,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9166666666666666,
+      "whole_plan_agreement": 0.8620689655172413,
+      "gift_precision": 0.8,
+      "gift_recall": 0.5,
+      "transfer_edge_f1": 0.15384615384615385,
+      "gift_payer_accuracy": 0.125,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.6111111111111112
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext24",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 24,
+      "selected_tasks": 24,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9629629629629629,
+      "whole_plan_agreement": 0.875,
+      "gift_precision": 1.0,
+      "gift_recall": 0.625,
+      "transfer_edge_f1": 0.7692307692307693,
+      "gift_payer_accuracy": 0.625,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 1.0
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext24",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 24,
+      "selected_tasks": 24,
+      "units": 81,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9629629629629629,
+      "whole_plan_agreement": 0.875,
+      "gift_precision": 1.0,
+      "gift_recall": 0.625,
+      "transfer_edge_f1": 0.7692307692307693,
+      "gift_payer_accuracy": 0.625,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 1.0
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext25",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 25,
+      "selected_tasks": 25,
+      "units": 76,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9342105263157895,
+      "whole_plan_agreement": 0.88,
+      "gift_precision": 1.0,
+      "gift_recall": 0.42857142857142855,
+      "transfer_edge_f1": 0.4,
+      "gift_payer_accuracy": 0.2857142857142857,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.7777777777777778
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext25",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 25,
+      "selected_tasks": 25,
+      "units": 76,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9342105263157895,
+      "whole_plan_agreement": 0.88,
+      "gift_precision": 1.0,
+      "gift_recall": 0.42857142857142855,
+      "transfer_edge_f1": 0.4,
+      "gift_payer_accuracy": 0.2857142857142857,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.7777777777777778
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext26",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 32,
+      "selected_tasks": 32,
+      "units": 102,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9313725490196079,
+      "whole_plan_agreement": 0.8125,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7058823529411765,
+      "transfer_edge_f1": 0.6896551724137931,
+      "gift_payer_accuracy": 0.5882352941176471,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8709677419354839
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext26",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 32,
+      "selected_tasks": 32,
+      "units": 102,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9313725490196079,
+      "whole_plan_agreement": 0.8125,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7058823529411765,
+      "transfer_edge_f1": 0.6896551724137931,
+      "gift_payer_accuracy": 0.5882352941176471,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8709677419354839
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext27",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_dust2",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 94,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9148936170212766,
+      "whole_plan_agreement": 0.7931034482758621,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6153846153846154,
+      "transfer_edge_f1": 0.47619047619047616,
+      "gift_payer_accuracy": 0.38461538461538464,
+      "replacement_accuracy": 0.8888888888888888,
+      "self_infeasible_accuracy": 0.7058823529411765
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext27",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_dust2",
+      "tasks": 29,
+      "selected_tasks": 29,
+      "units": 94,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.925531914893617,
+      "whole_plan_agreement": 0.7931034482758621,
+      "gift_precision": 1.0,
+      "gift_recall": 0.6153846153846154,
+      "transfer_edge_f1": 0.5714285714285714,
+      "gift_payer_accuracy": 0.46153846153846156,
+      "replacement_accuracy": 0.8888888888888888,
+      "self_infeasible_accuracy": 0.7647058823529411
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext28",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_inferno",
+      "tasks": 40,
+      "selected_tasks": 40,
+      "units": 125,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.896,
+      "whole_plan_agreement": 0.775,
+      "gift_precision": 1.0,
+      "gift_recall": 0.3684210526315789,
+      "transfer_edge_f1": 0.46153846153846156,
+      "gift_payer_accuracy": 0.3157894736842105,
+      "replacement_accuracy": 0.8571428571428571,
+      "self_infeasible_accuracy": 0.92
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext28",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_inferno",
+      "tasks": 40,
+      "selected_tasks": 40,
+      "units": 125,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.896,
+      "whole_plan_agreement": 0.775,
+      "gift_precision": 1.0,
+      "gift_recall": 0.3684210526315789,
+      "transfer_edge_f1": 0.46153846153846156,
+      "gift_payer_accuracy": 0.3157894736842105,
+      "replacement_accuracy": 0.8571428571428571,
+      "self_infeasible_accuracy": 0.92
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext29",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_mirage",
+      "tasks": 33,
+      "selected_tasks": 33,
+      "units": 104,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9326923076923077,
+      "whole_plan_agreement": 0.8787878787878788,
+      "gift_precision": 0.9166666666666666,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.6666666666666666,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 0.8888888888888888,
+      "self_infeasible_accuracy": 0.8387096774193549
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext29",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_mirage",
+      "tasks": 33,
+      "selected_tasks": 33,
+      "units": 104,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9326923076923077,
+      "whole_plan_agreement": 0.8787878787878788,
+      "gift_precision": 0.9166666666666666,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.6666666666666666,
+      "gift_payer_accuracy": 0.6,
+      "replacement_accuracy": 0.8888888888888888,
+      "self_infeasible_accuracy": 0.8387096774193549
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext30",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_nuke",
+      "tasks": 37,
+      "selected_tasks": 37,
+      "units": 120,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9416666666666667,
+      "whole_plan_agreement": 0.8108108108108109,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.6153846153846154,
+      "gift_payer_accuracy": 0.5333333333333333,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.8620689655172413
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext30",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_nuke",
+      "tasks": 37,
+      "selected_tasks": 37,
+      "units": 120,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9583333333333334,
+      "whole_plan_agreement": 0.8648648648648649,
+      "gift_precision": 1.0,
+      "gift_recall": 0.7333333333333333,
+      "transfer_edge_f1": 0.7692307692307693,
+      "gift_payer_accuracy": 0.6666666666666666,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9310344827586207
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext31",
+      "rule": "min_gifts_then_richest",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 112,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9285714285714286,
+      "whole_plan_agreement": 0.8,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5625,
+      "transfer_edge_f1": 0.64,
+      "gift_payer_accuracy": 0.5,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9615384615384616
+    },
+    {
+      "cohort": "original",
+      "demo_id": "ext31",
+      "rule": "min_gifts_then_spare",
+      "map_name": "de_ancient",
+      "tasks": 35,
+      "selected_tasks": 35,
+      "units": 112,
+      "coverage": 1.0,
+      "invalid_selected": 0.0,
+      "unit_accuracy": 0.9285714285714286,
+      "whole_plan_agreement": 0.8,
+      "gift_precision": 1.0,
+      "gift_recall": 0.5625,
+      "transfer_edge_f1": 0.64,
+      "gift_payer_accuracy": 0.5,
+      "replacement_accuracy": 1.0,
+      "self_infeasible_accuracy": 0.9615384615384616
+    }
+  ],
+  "summaries": [
+    {
+      "cohort": "original",
+      "rule": "min_gifts_then_richest",
+      "coverage": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "defined_series": 30
+      },
+      "unit_accuracy": {
+        "estimate": 0.9170543257691096,
+        "interval": [
+          0.9048635929551412,
+          0.928746263727447
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.8025024020464203,
+        "interval": [
+          0.7786812641869649,
+          0.8258774412629315
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.5383155972485985,
+        "interval": [
+          0.486680014810149,
+          0.5873068128490344
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "rule": "min_gifts_then_spare",
+      "coverage": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "defined_series": 30
+      },
+      "unit_accuracy": {
+        "estimate": 0.9185597631347876,
+        "interval": [
+          0.9072321858146911,
+          0.9297419056813279
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.8045181661311499,
+        "interval": [
+          0.781123457016648,
+          0.8272244178572747
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.537953076282992,
+        "interval": [
+          0.484851998124753,
+          0.5892451087432584
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "rule": "min_gifts_then_richest",
+      "coverage": {
+        "estimate": 1.0,
+        "interval": null,
+        "defined_series": 7
+      },
+      "unit_accuracy": {
+        "estimate": 0.9331873675132509,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.8293936216356147,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.5273904870872834,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "rule": "min_gifts_then_spare",
+      "coverage": {
+        "estimate": 1.0,
+        "interval": null,
+        "defined_series": 7
+      },
+      "unit_accuracy": {
+        "estimate": 0.9308493690574172,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.8222290536807734,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.5114743380189604,
+        "interval": null,
+        "defined_series": 7
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "cohort": "original",
+      "model": "logistic/request_pooled",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": -0.00745745769828576,
+        "interval": [
+          -0.012143426721189794,
+          -0.0027091706941564037
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.02224180904714113,
+        "interval": [
+          -0.033256365933070985,
+          -0.009950311951054688
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.0738867681290341,
+        "interval": [
+          -0.1265679768382691,
+          -0.025607294464005618
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "logistic/request_pooled",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": -0.00896289506396373,
+        "interval": [
+          -0.013261712446103005,
+          -0.004533080684512903
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.024257573131870738,
+        "interval": [
+          -0.03361853971839637,
+          -0.014465743651313824
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.07352424716342758,
+        "interval": [
+          -0.1099269918709199,
+          -0.03753124366240309
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "logistic/request_wallets",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": 0.0006441585012166777,
+        "interval": [
+          -0.0037797315237433527,
+          0.00519590614643688
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.0030224356657357343,
+        "interval": [
+          -0.004355896444277404,
+          0.010754387236937907
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.0023551422780679196,
+        "interval": [
+          -0.03729039826159009,
+          0.032543221705433736
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "logistic/request_wallets",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": -0.0008612788644612938,
+        "interval": [
+          -0.005167107391135561,
+          0.0035852983726383995
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.0010066715810061245,
+        "interval": [
+          -0.003928881956190258,
+          0.006165728701459201
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.0019926213124614066,
+        "interval": [
+          -0.030336639209902583,
+          0.02865736940748184
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "mlp/request_pooled",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": -0.010662489602802779,
+        "interval": [
+          -0.015478400098575972,
+          -0.005932135797348644
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.026737554882305545,
+        "interval": [
+          -0.04006812664522691,
+          -0.012991210148224267
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.0771227548438423,
+        "interval": [
+          -0.13119190099490358,
+          -0.030142839202647195
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "mlp/request_pooled",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": -0.012167926968480751,
+        "interval": [
+          -0.01751793087399245,
+          -0.006840255894890673
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.028753318967035153,
+        "interval": [
+          -0.04105430662221204,
+          -0.01634310129143316
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.07676023387823581,
+        "interval": [
+          -0.1184703461736786,
+          -0.036348268210245255
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "mlp/request_wallets",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": 0.002929551502389486,
+        "interval": [
+          -0.001867961917393632,
+          0.00778849837612465
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.004180930744558372,
+        "interval": [
+          -0.005594279562556261,
+          0.013830101412122292
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.030541754227168427,
+        "interval": [
+          -0.006241271080167429,
+          0.06897676498263502
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "original",
+      "model": "mlp/request_wallets",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": 0.0014241141367115147,
+        "interval": [
+          -0.003347518104027861,
+          0.006296598476666489
+        ],
+        "defined_series": 30
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.002165166659828762,
+        "interval": [
+          -0.007232328339384523,
+          0.011349212117628276
+        ],
+        "defined_series": 30
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.03090427519277494,
+        "interval": [
+          -0.004830298181541951,
+          0.06889087129366427
+        ],
+        "defined_series": 30
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "logistic/request_pooled",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": -0.009056078021595295,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.03011849901250823,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.06405279503105589,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "logistic/request_pooled",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": -0.006718079565761695,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.022953931057666726,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.04813664596273291,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "logistic/request_wallets",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": 0.007417351745187825,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.007490956248720236,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.06495995423340963,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "logistic/request_wallets",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": 0.009755350201021426,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.014655524203561738,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.0808761033017326,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "mlp/request_pooled",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": -0.006372809727203158,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.02084868420549243,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.0538423288962681,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "mlp/request_pooled",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": -0.004034811271369557,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": -0.013684116250650928,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": -0.03792617982794512,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "mlp/request_wallets",
+      "rule": "min_gifts_then_richest",
+      "unit_accuracy": {
+        "estimate": -0.0013203627169271481,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.008594040701834718,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.04521598004637389,
+        "interval": null,
+        "defined_series": 7
+      }
+    },
+    {
+      "cohort": "iem_rio",
+      "model": "mlp/request_wallets",
+      "rule": "min_gifts_then_spare",
+      "unit_accuracy": {
+        "estimate": 0.0010176357389064528,
+        "interval": null,
+        "defined_series": 7
+      },
+      "whole_plan_agreement": {
+        "estimate": 0.01575860865667622,
+        "interval": null,
+        "defined_series": 7
+      },
+      "transfer_edge_f1": {
+        "estimate": 0.06113212911469686,
+        "interval": null,
+        "defined_series": 7
+      }
+    }
+  ],
+  "chronology": "post-outcome challenge; no refitting or hyperparameter selection"
+}

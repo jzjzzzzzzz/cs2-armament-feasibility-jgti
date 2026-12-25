@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accepted JGTI article and this version of the replication package."
+title: "Beyond Team Money: Transfer-Aware Armament Feasibility in Counter-Strike 2"
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Zhixuan
+    affiliation: "Princeton International School of Mathematics and Science"
+    orcid: "https://orcid.org/0009-0001-7584-4692"
+version: "jgti-accepted"
+repository-code: "https://github.com/jzjzzzzzzz/cs2-armament-feasibility-jgti"

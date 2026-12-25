@@ -1,0 +1,27 @@
+{
+  "held_awp": {
+    "held_awp_starts": 299,
+    "stays_with_holder": 209,
+    "holder_is_main_awper": 165,
+    "holder_not_main_and_main_exists": 77,
+    "moved": 89,
+    "moved_to_main_awper": 66,
+    "nonmain_holder_hands_to_main": 76
+  },
+  "awp_requests": {
+    "awp_units": 316,
+    "recipient_main_awper": 184,
+    "gifted": 95,
+    "recipient_no_armor_at_end": 13,
+    "recipient_main_and_no_armor": 8
+  },
+  "gifts": {
+    "gifts": 542,
+    "donor_is_richest_budget": 290,
+    "donor_cash_ge_10000": 40,
+    "donor_cash_ge_14600": 2,
+    "gift_to_main_awper_awp": 61,
+    "original_gifts": 448,
+    "iem_rio_gifts": 94
+  }
+}

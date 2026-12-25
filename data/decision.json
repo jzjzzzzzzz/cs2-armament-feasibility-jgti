@@ -1,0 +1,6053 @@
+{
+  "summary": [
+    {
+      "cohort": "original",
+      "dataset": "complete_three_family",
+      "eligible_series": 30,
+      "eligible_starts": 1293,
+      "equal_event": {
+        "count_gap": 0.029744787904046978,
+        "count_strict_gap": 0.0268045614258588,
+        "count_unsafe_tie": 0.03931547998867656,
+        "envelope_lower": 0.032943786799267474,
+        "envelope_upper": 0.032943786799267474,
+        "exposure_lower": 0.06612004141453537,
+        "exposure_upper": 0.06612004141453537,
+        "price_gap": 106.98440200722638,
+        "price_strict_gap": 0.06291742703545039,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.029744787904046978,
+        "count_strict_gap": 0.0268045614258588,
+        "count_unsafe_tie": 0.03931547998867656,
+        "envelope_lower": 0.032943786799267474,
+        "envelope_upper": 0.032943786799267474,
+        "exposure_lower": 0.06612004141453537,
+        "exposure_upper": 0.06612004141453537,
+        "price_gap": 106.98440200722638,
+        "price_strict_gap": 0.06291742703545039,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "M",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "complete_three_family",
+      "eligible_series": 30,
+      "eligible_starts": 1293,
+      "equal_event": {
+        "count_gap": 0.3080475005676082,
+        "count_strict_gap": 0.12991921576045926,
+        "count_unsafe_tie": 0.5986291738237522,
+        "envelope_lower": 1.9618754979598159,
+        "envelope_upper": 1.9618754979598159,
+        "exposure_lower": 0.731061617097439,
+        "exposure_upper": 0.731061617097439,
+        "price_gap": 3142.845588989476,
+        "price_strict_gap": 0.729777770225357,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.3080475005676082,
+        "count_strict_gap": 0.12991921576045926,
+        "count_unsafe_tie": 0.5986291738237522,
+        "envelope_lower": 1.9618754979598159,
+        "envelope_upper": 1.9618754979598159,
+        "exposure_lower": 0.731061617097439,
+        "exposure_upper": 0.731061617097439,
+        "price_gap": 3142.845588989476,
+        "price_strict_gap": 0.729777770225357,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "P",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "iem_rio",
+      "dataset": "reference_primary",
+      "eligible_series": 7,
+      "eligible_starts": 288,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.013711226117241154,
+        "envelope_upper": 0.013711226117241154,
+        "exposure_lower": 0.022051882954138593,
+        "exposure_upper": 0.022051882954138593,
+        "price_gap": 24.852309344790548,
+        "price_strict_gap": 0.017722878625134265,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.013711226117241154,
+        "envelope_upper": 0.013711226117241154,
+        "exposure_lower": 0.022051882954138593,
+        "exposure_upper": 0.022051882954138593,
+        "price_gap": 24.852309344790548,
+        "price_strict_gap": 0.017722878625134265,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "C",
+      "no_O_candidate": 1,
+      "no_reference_support": 1,
+      "series": 7,
+      "total_starts": 290,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "iem_rio",
+      "dataset": "reference_primary",
+      "eligible_series": 7,
+      "eligible_starts": 288,
+      "equal_event": {
+        "count_gap": 0.03361379639575128,
+        "count_strict_gap": 0.02698114333452679,
+        "count_unsafe_tie": 0.024602903362301858,
+        "envelope_lower": 0.050668201890006405,
+        "envelope_upper": 0.050668201890006405,
+        "exposure_lower": 0.05413506710499192,
+        "exposure_upper": 0.05413506710499192,
+        "price_gap": 110.03759398496241,
+        "price_strict_gap": 0.049806062775987585,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.03361379639575128,
+        "count_strict_gap": 0.02698114333452679,
+        "count_unsafe_tie": 0.024602903362301858,
+        "envelope_lower": 0.050668201890006405,
+        "envelope_upper": 0.050668201890006405,
+        "exposure_lower": 0.05413506710499192,
+        "exposure_upper": 0.05413506710499192,
+        "price_gap": 110.03759398496241,
+        "price_strict_gap": 0.049806062775987585,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "M",
+      "no_O_candidate": 1,
+      "no_reference_support": 1,
+      "series": 7,
+      "total_starts": 290,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "iem_rio",
+      "dataset": "reference_primary",
+      "eligible_series": 7,
+      "eligible_starts": 288,
+      "equal_event": {
+        "count_gap": 0.46318559321655295,
+        "count_strict_gap": 0.20969070243727475,
+        "count_unsafe_tie": 0.2891810312641803,
+        "envelope_lower": 0.7010107445423677,
+        "envelope_upper": 0.7010107445423677,
+        "exposure_lower": 0.5167134158288514,
+        "exposure_upper": 0.5167134158288514,
+        "price_gap": 1425.972780659313,
+        "price_strict_gap": 0.5141623954206882,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.46318559321655295,
+        "count_strict_gap": 0.20969070243727475,
+        "count_unsafe_tie": 0.2891810312641803,
+        "envelope_lower": 0.7010107445423677,
+        "envelope_upper": 0.7010107445423677,
+        "exposure_lower": 0.5167134158288514,
+        "exposure_upper": 0.5167134158288514,
+        "price_gap": 1425.972780659313,
+        "price_strict_gap": 0.5141623954206882,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "P",
+      "no_O_candidate": 1,
+      "no_reference_support": 1,
+      "series": 7,
+      "total_starts": 290,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "iem_rio",
+      "dataset": "reference_primary",
+      "eligible_series": 7,
+      "eligible_starts": 288,
+      "equal_event": {
+        "count_gap": 0.00510204081632653,
+        "count_strict_gap": 0.002551020408163265,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.01626224652540442,
+        "envelope_upper": 0.01626224652540442,
+        "exposure_lower": 0.024602903362301858,
+        "exposure_upper": 0.024602903362301858,
+        "price_gap": 32.12271750805586,
+        "price_strict_gap": 0.020273899033297526,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.00510204081632653,
+        "count_strict_gap": 0.002551020408163265,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.01626224652540442,
+        "envelope_upper": 0.01626224652540442,
+        "exposure_lower": 0.024602903362301858,
+        "exposure_upper": 0.024602903362301858,
+        "price_gap": 32.12271750805586,
+        "price_strict_gap": 0.020273899033297526,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "T",
+      "no_O_candidate": 1,
+      "no_reference_support": 1,
+      "series": 7,
+      "total_starts": 290,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "iem_rio",
+      "dataset": "reference_primary",
+      "eligible_series": 7,
+      "eligible_starts": 288,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.013711226117241154,
+        "envelope_upper": 0.013711226117241154,
+        "exposure_lower": 0.022051882954138593,
+        "exposure_upper": 0.022051882954138593,
+        "price_gap": 24.852309344790548,
+        "price_strict_gap": 0.017722878625134265,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.01829248445789799,
+        "envelope_lower": 0.013711226117241154,
+        "envelope_upper": 0.013711226117241154,
+        "exposure_lower": 0.022051882954138593,
+        "exposure_upper": 0.022051882954138593,
+        "price_gap": 24.852309344790548,
+        "price_strict_gap": 0.017722878625134265,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "W",
+      "no_O_candidate": 1,
+      "no_reference_support": 1,
+      "series": 7,
+      "total_starts": 290,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "multievent",
+      "dataset": "reference_primary",
+      "eligible_series": 16,
+      "eligible_starts": 608,
+      "equal_event": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.466627275910366,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.466627275910366,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 8,
+      "headline_weighting": "equal_event",
+      "model": "C",
+      "no_O_candidate": 3,
+      "no_reference_support": 1,
+      "series": 16,
+      "total_starts": 612,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "multievent",
+      "dataset": "reference_primary",
+      "eligible_series": 16,
+      "eligible_starts": 608,
+      "equal_event": {
+        "count_gap": 0.02283080574641117,
+        "count_strict_gap": 0.01658080574641117,
+        "count_unsafe_tie": 0.0332265100807765,
+        "envelope_lower": 0.04918893269389559,
+        "envelope_upper": 0.04918893269389559,
+        "exposure_lower": 0.05942413130337814,
+        "exposure_upper": 0.05942413130337814,
+        "price_gap": 91.45388493142055,
+        "price_strict_gap": 0.056819964636711476,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.02283080574641117,
+        "count_strict_gap": 0.016580805746411173,
+        "count_unsafe_tie": 0.0332265100807765,
+        "envelope_lower": 0.04918893269389559,
+        "envelope_upper": 0.04918893269389559,
+        "exposure_lower": 0.05942413130337815,
+        "exposure_upper": 0.05942413130337815,
+        "price_gap": 91.45388493142055,
+        "price_strict_gap": 0.056819964636711476,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 8,
+      "headline_weighting": "equal_event",
+      "model": "M",
+      "no_O_candidate": 3,
+      "no_reference_support": 1,
+      "series": 16,
+      "total_starts": 612,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "multievent",
+      "dataset": "reference_primary",
+      "eligible_series": 16,
+      "eligible_starts": 608,
+      "equal_event": {
+        "count_gap": 0.4131171071167145,
+        "count_strict_gap": 0.16928664883180933,
+        "count_unsafe_tie": 0.29968350119270476,
+        "envelope_lower": 0.7104247884097284,
+        "envelope_upper": 0.7104247884097284,
+        "exposure_lower": 0.48146652594636385,
+        "exposure_upper": 0.48146652594636385,
+        "price_gap": 1323.0750174534319,
+        "price_strict_gap": 0.47351178154860474,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.4131171071167145,
+        "count_strict_gap": 0.16928664883180936,
+        "count_unsafe_tie": 0.29968350119270476,
+        "envelope_lower": 0.7104247884097284,
+        "envelope_upper": 0.7104247884097284,
+        "exposure_lower": 0.48146652594636385,
+        "exposure_upper": 0.48146652594636385,
+        "price_gap": 1323.0750174534319,
+        "price_strict_gap": 0.47351178154860474,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 8,
+      "headline_weighting": "equal_event",
+      "model": "P",
+      "no_O_candidate": 3,
+      "no_reference_support": 1,
+      "series": 16,
+      "total_starts": 612,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "multievent",
+      "dataset": "reference_primary",
+      "eligible_series": 16,
+      "eligible_starts": 608,
+      "equal_event": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.674960609243698,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.674960609243698,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 8,
+      "headline_weighting": "equal_event",
+      "model": "T",
+      "no_O_candidate": 3,
+      "no_reference_support": 1,
+      "series": 16,
+      "total_starts": 612,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "multievent",
+      "dataset": "reference_primary",
+      "eligible_series": 16,
+      "eligible_starts": 608,
+      "equal_event": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.466627275910366,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.007738095238095238,
+        "count_strict_gap": 0.003050595238095238,
+        "count_unsafe_tie": 0.011213235294117647,
+        "envelope_lower": 0.013815578314659197,
+        "envelope_upper": 0.013815578314659197,
+        "exposure_lower": 0.020975577731092435,
+        "exposure_upper": 0.020975577731092435,
+        "price_gap": 27.466627275910366,
+        "price_strict_gap": 0.0194874824929972,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 8,
+      "headline_weighting": "equal_event",
+      "model": "W",
+      "no_O_candidate": 3,
+      "no_reference_support": 1,
+      "series": 16,
+      "total_starts": 612,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "eligible_series": 30,
+      "eligible_starts": 1275,
+      "equal_event": {
+        "count_gap": 0.00472114556416882,
+        "count_strict_gap": 0.0023955641688199825,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.017086828232859817,
+        "envelope_upper": 0.017086828232859817,
+        "exposure_lower": 0.025014747924862888,
+        "exposure_upper": 0.025014747924862888,
+        "price_gap": 28.205680755546055,
+        "price_strict_gap": 0.023201022434666808,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.00472114556416882,
+        "count_strict_gap": 0.0023955641688199825,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.017086828232859817,
+        "envelope_upper": 0.017086828232859817,
+        "exposure_lower": 0.025014747924862888,
+        "exposure_upper": 0.025014747924862888,
+        "price_gap": 28.205680755546055,
+        "price_strict_gap": 0.023201022434666808,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "C",
+      "no_O_candidate": 10,
+      "no_reference_support": 8,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "eligible_series": 30,
+      "eligible_starts": 1275,
+      "equal_event": {
+        "count_gap": 0.040937778485851437,
+        "count_strict_gap": 0.024989428296911934,
+        "count_unsafe_tie": 0.03722347234767528,
+        "envelope_lower": 0.06486568226245668,
+        "envelope_upper": 0.06486568226245668,
+        "exposure_lower": 0.074397302564163,
+        "exposure_upper": 0.074397302564163,
+        "price_gap": 129.22869234493106,
+        "price_strict_gap": 0.07132037948723992,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.040937778485851437,
+        "count_strict_gap": 0.024989428296911934,
+        "count_unsafe_tie": 0.03722347234767528,
+        "envelope_lower": 0.06486568226245668,
+        "envelope_upper": 0.06486568226245668,
+        "exposure_lower": 0.074397302564163,
+        "exposure_upper": 0.074397302564163,
+        "price_gap": 129.22869234493106,
+        "price_strict_gap": 0.07132037948723992,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "M",
+      "no_O_candidate": 10,
+      "no_reference_support": 8,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "eligible_series": 30,
+      "eligible_starts": 1275,
+      "equal_event": {
+        "count_gap": 0.4423566040102714,
+        "count_strict_gap": 0.17667266100721601,
+        "count_unsafe_tie": 0.30700166614067076,
+        "envelope_lower": 0.7383343295953837,
+        "envelope_upper": 0.7383343295953837,
+        "exposure_lower": 0.49648412150972787,
+        "exposure_upper": 0.49648412150972787,
+        "price_gap": 1430.0123832418706,
+        "price_strict_gap": 0.482982166852965,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.4423566040102714,
+        "count_strict_gap": 0.17667266100721601,
+        "count_unsafe_tie": 0.30700166614067076,
+        "envelope_lower": 0.7383343295953837,
+        "envelope_upper": 0.7383343295953837,
+        "exposure_lower": 0.49648412150972787,
+        "exposure_upper": 0.49648412150972787,
+        "price_gap": 1430.0123832418706,
+        "price_strict_gap": 0.482982166852965,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "P",
+      "no_O_candidate": 10,
+      "no_reference_support": 8,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "eligible_series": 30,
+      "eligible_starts": 1275,
+      "equal_event": {
+        "count_gap": 0.00617042092648766,
+        "count_strict_gap": 0.003120201849979403,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.01800526436363164,
+        "envelope_upper": 0.01800526436363164,
+        "exposure_lower": 0.02651457940447192,
+        "exposure_upper": 0.02651457940447192,
+        "price_gap": 32.30692185866071,
+        "price_strict_gap": 0.02470085391427584,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.00617042092648766,
+        "count_strict_gap": 0.003120201849979403,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.01800526436363164,
+        "envelope_upper": 0.01800526436363164,
+        "exposure_lower": 0.02651457940447192,
+        "exposure_upper": 0.02651457940447192,
+        "price_gap": 32.30692185866071,
+        "price_strict_gap": 0.02470085391427584,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "T",
+      "no_O_candidate": 10,
+      "no_reference_support": 8,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "eligible_series": 30,
+      "eligible_starts": 1275,
+      "equal_event": {
+        "count_gap": 0.00472114556416882,
+        "count_strict_gap": 0.0023955641688199825,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.017086828232859817,
+        "envelope_upper": 0.017086828232859817,
+        "exposure_lower": 0.025014747924862888,
+        "exposure_upper": 0.025014747924862888,
+        "price_gap": 28.205680755546055,
+        "price_strict_gap": 0.023201022434666808,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.00472114556416882,
+        "count_strict_gap": 0.0023955641688199825,
+        "count_unsafe_tie": 0.02011101382140238,
+        "envelope_lower": 0.017086828232859817,
+        "envelope_upper": 0.017086828232859817,
+        "exposure_lower": 0.025014747924862888,
+        "exposure_upper": 0.025014747924862888,
+        "price_gap": 28.205680755546055,
+        "price_strict_gap": 0.023201022434666808,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "W",
+      "no_O_candidate": 10,
+      "no_reference_support": 8,
+      "series": 30,
+      "total_starts": 1293,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver01",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 36,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "C",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 36,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver01",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 36,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "M",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 36,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver01",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 36,
+      "equal_event": {
+        "count_gap": 0.3333333333333333,
+        "count_strict_gap": 0.1388888888888889,
+        "count_unsafe_tie": 0.25,
+        "envelope_lower": 0.5648148148148148,
+        "envelope_upper": 0.5648148148148148,
+        "exposure_lower": 0.4166666666666667,
+        "exposure_upper": 0.4166666666666667,
+        "price_gap": 969.4444444444445,
+        "price_strict_gap": 0.3888888888888889,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.3333333333333333,
+        "count_strict_gap": 0.1388888888888889,
+        "count_unsafe_tie": 0.25,
+        "envelope_lower": 0.5648148148148148,
+        "envelope_upper": 0.5648148148148148,
+        "exposure_lower": 0.4166666666666667,
+        "exposure_upper": 0.4166666666666667,
+        "price_gap": 969.4444444444445,
+        "price_strict_gap": 0.3888888888888889,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "P",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 36,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver01",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 36,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "T",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 36,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver01",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 36,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "W",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 36,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver02",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 26,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "C",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 26,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver02",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 26,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "M",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 26,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver02",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 26,
+      "equal_event": {
+        "count_gap": 0.19230769230769232,
+        "count_strict_gap": 0.07692307692307693,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.15384615384615385,
+        "envelope_upper": 0.15384615384615385,
+        "exposure_lower": 0.07692307692307693,
+        "exposure_upper": 0.07692307692307693,
+        "price_gap": 253.84615384615384,
+        "price_strict_gap": 0.07692307692307693,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.19230769230769232,
+        "count_strict_gap": 0.07692307692307693,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.15384615384615385,
+        "envelope_upper": 0.15384615384615385,
+        "exposure_lower": 0.07692307692307693,
+        "exposure_upper": 0.07692307692307693,
+        "price_gap": 253.84615384615384,
+        "price_strict_gap": 0.07692307692307693,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "P",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 26,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver02",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 26,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "T",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 26,
+      "uncertain_envelopes": 0
+    },
+    {
+      "cohort": "ver02",
+      "dataset": "version_fixture_primary",
+      "eligible_series": 1,
+      "eligible_starts": 26,
+      "equal_event": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "equal_series": {
+        "count_gap": 0.0,
+        "count_strict_gap": 0.0,
+        "count_unsafe_tie": 0.0,
+        "envelope_lower": 0.0,
+        "envelope_upper": 0.0,
+        "exposure_lower": 0.0,
+        "exposure_upper": 0.0,
+        "price_gap": 0.0,
+        "price_strict_gap": 0.0,
+        "price_unsafe_tie": 0.0
+      },
+      "event_labels": 1,
+      "headline_weighting": "equal_series",
+      "model": "W",
+      "no_O_candidate": 0,
+      "no_reference_support": 0,
+      "series": 1,
+      "total_starts": 26,
+      "uncertain_envelopes": 0
+    }
+  ],
+  "intervals": [
+    {
+      "cohort": "original",
+      "dataset": "complete_three_family",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.029744787904046978,
+          "lower": 0.019550784052554976,
+          "upper": 0.04065205783007416
+        },
+        "count_strict_gap": {
+          "estimate": 0.0268045614258588,
+          "lower": 0.017468090765014137,
+          "upper": 0.03682223704938574
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.03931547998867656,
+          "lower": 0.028525219162541828,
+          "upper": 0.05044923600970216
+        },
+        "envelope_lower": {
+          "estimate": 0.032943786799267474,
+          "lower": 0.024596067779913324,
+          "upper": 0.0417100911291686
+        },
+        "envelope_upper": {
+          "estimate": 0.032943786799267474,
+          "lower": 0.024596067779913324,
+          "upper": 0.0417100911291686
+        },
+        "exposure_lower": {
+          "estimate": 0.06612004141453537,
+          "lower": 0.049815700091713704,
+          "upper": 0.08316051412871085
+        },
+        "exposure_upper": {
+          "estimate": 0.06612004141453537,
+          "lower": 0.049815700091713704,
+          "upper": 0.08316051412871085
+        },
+        "price_gap": {
+          "estimate": 106.98440200722638,
+          "lower": 77.97855787494571,
+          "upper": 138.87996253264902
+        },
+        "price_strict_gap": {
+          "estimate": 0.06291742703545039,
+          "lower": 0.04710828606709812,
+          "upper": 0.07964058291963834
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "M",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "complete_three_family",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.3080475005676082,
+          "lower": 0.27108348621383116,
+          "upper": 0.3478369930844054
+        },
+        "count_strict_gap": {
+          "estimate": 0.12991921576045926,
+          "lower": 0.11654546822311665,
+          "upper": 0.14463637051798245
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.5986291738237522,
+          "lower": 0.5774680705682061,
+          "upper": 0.6183981780243443
+        },
+        "envelope_lower": {
+          "estimate": 1.9618754979598159,
+          "lower": 1.9006732830306852,
+          "upper": 2.0223556867319425
+        },
+        "envelope_upper": {
+          "estimate": 1.9618754979598159,
+          "lower": 1.9006732830306852,
+          "upper": 2.0223556867319425
+        },
+        "exposure_lower": {
+          "estimate": 0.731061617097439,
+          "lower": 0.7094648512020527,
+          "upper": 0.753476978632113
+        },
+        "exposure_upper": {
+          "estimate": 0.731061617097439,
+          "lower": 0.7094648512020527,
+          "upper": 0.753476978632113
+        },
+        "price_gap": {
+          "estimate": 3142.845588989476,
+          "lower": 3025.4144643040772,
+          "upper": 3256.3170920892303
+        },
+        "price_strict_gap": {
+          "estimate": 0.729777770225357,
+          "lower": 0.7074180475794853,
+          "upper": 0.7528191612261584
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "P",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.00472114556416882,
+          "lower": 0.0,
+          "upper": 0.01092269595176572
+        },
+        "count_strict_gap": {
+          "estimate": 0.0023955641688199825,
+          "lower": 0.0,
+          "upper": 0.004871877691645133
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.02011101382140238,
+          "lower": 0.014598502417399278,
+          "upper": 0.025767891765193476
+        },
+        "envelope_lower": {
+          "estimate": 0.017086828232859817,
+          "lower": 0.013143180274192671,
+          "upper": 0.02121752256635008
+        },
+        "envelope_upper": {
+          "estimate": 0.017086828232859817,
+          "lower": 0.013143180274192671,
+          "upper": 0.02121752256635008
+        },
+        "exposure_lower": {
+          "estimate": 0.025014747924862888,
+          "lower": 0.019380040224166967,
+          "upper": 0.03096896933272415
+        },
+        "exposure_upper": {
+          "estimate": 0.025014747924862888,
+          "lower": 0.019380040224166967,
+          "upper": 0.03096896933272415
+        },
+        "price_gap": {
+          "estimate": 28.205680755546055,
+          "lower": 19.828189027215473,
+          "upper": 37.25027454265656
+        },
+        "price_strict_gap": {
+          "estimate": 0.023201022434666808,
+          "lower": 0.01767808149085813,
+          "upper": 0.028713374786068512
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "C",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.040937778485851437,
+          "lower": 0.025358095111429585,
+          "upper": 0.058622352492567795
+        },
+        "count_strict_gap": {
+          "estimate": 0.024989428296911934,
+          "lower": 0.017748949081363256,
+          "upper": 0.032855727140398916
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.03722347234767528,
+          "lower": 0.02621571932635715,
+          "upper": 0.04880642639716817
+        },
+        "envelope_lower": {
+          "estimate": 0.06486568226245668,
+          "lower": 0.052947809802281774,
+          "upper": 0.07744436441199487
+        },
+        "envelope_upper": {
+          "estimate": 0.06486568226245668,
+          "lower": 0.052947809802281774,
+          "upper": 0.07744436441199487
+        },
+        "exposure_lower": {
+          "estimate": 0.074397302564163,
+          "lower": 0.06118218730865045,
+          "upper": 0.0876279844035186
+        },
+        "exposure_upper": {
+          "estimate": 0.074397302564163,
+          "lower": 0.06118218730865045,
+          "upper": 0.0876279844035186
+        },
+        "price_gap": {
+          "estimate": 129.22869234493106,
+          "lower": 100.45790293126618,
+          "upper": 159.47433940862396
+        },
+        "price_strict_gap": {
+          "estimate": 0.07132037948723992,
+          "lower": 0.0581597153568708,
+          "upper": 0.08436278957127201
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "M",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.4423566040102714,
+          "lower": 0.3982963452589401,
+          "upper": 0.4907172043217082
+        },
+        "count_strict_gap": {
+          "estimate": 0.17667266100721601,
+          "lower": 0.158292767310623,
+          "upper": 0.197947452378417
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.30700166614067076,
+          "lower": 0.2864337201758157,
+          "upper": 0.3288358550671871
+        },
+        "envelope_lower": {
+          "estimate": 0.7383343295953837,
+          "lower": 0.6944423920909882,
+          "upper": 0.7838168844397562
+        },
+        "envelope_upper": {
+          "estimate": 0.7383343295953837,
+          "lower": 0.6944423920909882,
+          "upper": 0.7838168844397562
+        },
+        "exposure_lower": {
+          "estimate": 0.49648412150972787,
+          "lower": 0.47268487313587004,
+          "upper": 0.5210222644110545
+        },
+        "exposure_upper": {
+          "estimate": 0.49648412150972787,
+          "lower": 0.47268487313587004,
+          "upper": 0.5210222644110545
+        },
+        "price_gap": {
+          "estimate": 1430.0123832418706,
+          "lower": 1346.1507833556077,
+          "upper": 1517.8386926382736
+        },
+        "price_strict_gap": {
+          "estimate": 0.482982166852965,
+          "lower": 0.46017038096587687,
+          "upper": 0.5066600043948886
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "P",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.00617042092648766,
+          "lower": 0.0009259259259259259,
+          "upper": 0.013097545219638242
+        },
+        "count_strict_gap": {
+          "estimate": 0.003120201849979403,
+          "lower": 0.0007246376811594203,
+          "upper": 0.006039115455192301
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.02011101382140238,
+          "lower": 0.014598502417399278,
+          "upper": 0.025767891765193476
+        },
+        "envelope_lower": {
+          "estimate": 0.01800526436363164,
+          "lower": 0.013931167132056606,
+          "upper": 0.02227511105478198
+        },
+        "envelope_upper": {
+          "estimate": 0.01800526436363164,
+          "lower": 0.013931167132056606,
+          "upper": 0.02227511105478198
+        },
+        "exposure_lower": {
+          "estimate": 0.02651457940447192,
+          "lower": 0.020468877044956986,
+          "upper": 0.03276469320890145
+        },
+        "exposure_upper": {
+          "estimate": 0.02651457940447192,
+          "lower": 0.020468877044956986,
+          "upper": 0.03276469320890145
+        },
+        "price_gap": {
+          "estimate": 32.30692185866071,
+          "lower": 22.090096088378942,
+          "upper": 43.54616087782823
+        },
+        "price_strict_gap": {
+          "estimate": 0.02470085391427584,
+          "lower": 0.01874042218345362,
+          "upper": 0.030570519768426587
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "T",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    },
+    {
+      "cohort": "original",
+      "dataset": "reference_primary",
+      "draws": 10000,
+      "eligible_series": [
+        "ext01",
+        "ext02",
+        "ext03",
+        "ext04",
+        "ext05",
+        "ext06",
+        "ext07",
+        "ext08",
+        "ext09",
+        "ext10",
+        "ext11",
+        "ext12",
+        "ext13",
+        "ext14",
+        "ext15",
+        "ext16",
+        "ext17",
+        "ext18",
+        "ext19",
+        "ext20",
+        "ext22",
+        "ext23",
+        "ext24",
+        "ext25",
+        "ext26",
+        "ext27",
+        "ext28",
+        "ext29",
+        "ext30",
+        "ext31"
+      ],
+      "excluded_all_ineligible": [],
+      "metrics": {
+        "count_gap": {
+          "estimate": 0.00472114556416882,
+          "lower": 0.0,
+          "upper": 0.01092269595176572
+        },
+        "count_strict_gap": {
+          "estimate": 0.0023955641688199825,
+          "lower": 0.0,
+          "upper": 0.004871877691645133
+        },
+        "count_unsafe_tie": {
+          "estimate": 0.02011101382140238,
+          "lower": 0.014598502417399278,
+          "upper": 0.025767891765193476
+        },
+        "envelope_lower": {
+          "estimate": 0.017086828232859817,
+          "lower": 0.013143180274192671,
+          "upper": 0.02121752256635008
+        },
+        "envelope_upper": {
+          "estimate": 0.017086828232859817,
+          "lower": 0.013143180274192671,
+          "upper": 0.02121752256635008
+        },
+        "exposure_lower": {
+          "estimate": 0.025014747924862888,
+          "lower": 0.019380040224166967,
+          "upper": 0.03096896933272415
+        },
+        "exposure_upper": {
+          "estimate": 0.025014747924862888,
+          "lower": 0.019380040224166967,
+          "upper": 0.03096896933272415
+        },
+        "price_gap": {
+          "estimate": 28.205680755546055,
+          "lower": 19.828189027215473,
+          "upper": 37.25027454265656
+        },
+        "price_strict_gap": {
+          "estimate": 0.023201022434666808,
+          "lower": 0.01767808149085813,
+          "upper": 0.028713374786068512
+        },
+        "price_unsafe_tie": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "model": "W",
+      "scope": "pointwise descriptive map-stratified series intervals, fixed domain/value class; not player-utility uncertainty",
+      "seed": 20261026
+    }
+  ],
+  "receipt": {
+    "new_model_fits": 0,
+    "new_raw_downloads": 0,
+    "new_resource_queries": 0,
+    "output_bytes": 6550122,
+    "peak_self_rss_bytes": 389906432,
+    "problem_classifications": {
+      "POSITIVE": 2143
+    },
+    "problem_methods": {
+      "LP_rational_certificate": 2143
+    },
+    "reused_query_rows": 115157,
+    "scientific_files": [
+      "states.json",
+      "queries.parquet",
+      "certificates.json",
+      "state_metrics.parquet",
+      "series.json",
+      "summaries.json",
+      "bootstrap.json"
+    ],
+    "seconds": 3.5533837920229416,
+    "solver_statuses": {
+      "0": 2143
+    },
+    "state_domain_instances": 3550,
+    "state_model_rows": 13871,
+    "status": "COMPLETE",
+    "unique_geometry_problems": 2143
+  },
+  "independent": {
+    "status": "PASS",
+    "original_rows_reconstructed": 115157,
+    "state_domain_instances": 3550,
+    "state_model_rows": 13871,
+    "rational_certificates": 2143,
+    "expected_problem_coverage_complete": true,
+    "series_rows": 335,
+    "summaries": 27,
+    "bootstrap_outputs": 7,
+    "largest_numeric_reduction_absolute_difference": 9.094947017729282e-13,
+    "rational_decisions_use_tolerance": false,
+    "scipy_imported": false,
+    "producer_imported": false,
+    "resource_labels_and_game_rules_shared": true,
+    "new_model_fits": 0,
+    "seconds": 2.8615111669932958
+  },
+  "replay": {
+    "status": "PASS",
+    "files": [
+      {
+        "path": "states.json",
+        "sha256": "aae775ecc777dbee366f878151c25d3d73ee02e840baa19722c403f3751e3ace",
+        "bytes": 1944461
+      },
+      {
+        "path": "queries.parquet",
+        "sha256": "b62ebb543864706daa1372003d455b31821f6115bd6b868eb2381f96a4b16dbe",
+        "bytes": 412264
+      },
+      {
+        "path": "certificates.json",
+        "sha256": "90073b366948fa8429ddaff99510b3dcd0487c34772b5c4f49815b224dcc76e4",
+        "bytes": 3841244
+      },
+      {
+        "path": "state_metrics.parquet",
+        "sha256": "74dc7367b6c47ce3b06103ddc476e09b2ff9155958740a026f12330a5fd9906c",
+        "bytes": 74677
+      },
+      {
+        "path": "series.json",
+        "sha256": "1283f019766eb5e17a1990701d1c855d31eb1bed66c6c47c6094b892324ed6d5",
+        "bytes": 230331
+      },
+      {
+        "path": "summaries.json",
+        "sha256": "c2e6cdcae605da239bfd7f56dd9f9066e5543c656ffb5baecff8b4d736cd7d1f",
+        "bytes": 31419
+      },
+      {
+        "path": "bootstrap.json",
+        "sha256": "3204ef20b30e714563341d659a56e5d92a9f658e3dc3f0aca20b08cb7dbeac4f",
+        "bytes": 15726
+      }
+    ],
+    "compared_files": 7,
+    "excluded": [
+      "RUN_RECEIPT.json"
+    ],
+    "same_code_separate_outputs": true,
+    "not_independent_verification": true
+  },
+  "fixture_summary": [
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 694,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07992741566642253,
+          "accepted": 630,
+          "failures": 60,
+          "weighted_accepted": 33.54590570719603,
+          "weighted_failures": 2.681237549365673
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 544,
+          "failures": 0,
+          "weighted_accepted": 28.97398108668554,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 694,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07992741566642253,
+          "accepted": 630,
+          "failures": 60,
+          "weighted_accepted": 33.54590570719603,
+          "weighted_failures": 2.681237549365673
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 570,
+          "failures": 0,
+          "weighted_accepted": 30.86466815783036,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 544,
+          "failures": 0,
+          "weighted_accepted": 28.97398108668554,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 1368,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.10077269800386349,
+          "accepted": 1125,
+          "failures": 100,
+          "weighted_accepted": 28.236363636363638,
+          "weighted_failures": 2.8454545454545452
+        },
+        "M": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "T": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "W": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "C": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1025,
+          "failures": 0,
+          "weighted_accepted": 25.39090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 995,
+          "failures": 0,
+          "weighted_accepted": 23.927272727272726,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 1368,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.10077269800386349,
+          "accepted": 1125,
+          "failures": 100,
+          "weighted_accepted": 28.236363636363638,
+          "weighted_failures": 2.8454545454545452
+        },
+        "M": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "T": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "W": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "C": {
+          "FFP": 0.0017869907076483202,
+          "accepted": 1027,
+          "failures": 2,
+          "weighted_accepted": 25.436363636363637,
+          "weighted_failures": 0.045454545454545456
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1025,
+          "failures": 0,
+          "weighted_accepted": 25.39090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 995,
+          "failures": 0,
+          "weighted_accepted": 23.927272727272726,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 928,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12780196498871274,
+          "accepted": 842,
+          "failures": 82,
+          "weighted_accepted": 32.826302729528535,
+          "weighted_failures": 4.195265992148091
+        },
+        "M": {
+          "FFP": 0.015050637187299506,
+          "accepted": 764,
+          "failures": 4,
+          "weighted_accepted": 29.068536737380445,
+          "weighted_failures": 0.4375
+        },
+        "T": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 760,
+          "failures": 0,
+          "weighted_accepted": 28.631036737380445,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 696,
+          "failures": 0,
+          "weighted_accepted": 25.66153059797994,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 928,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12780196498871274,
+          "accepted": 842,
+          "failures": 82,
+          "weighted_accepted": 32.826302729528535,
+          "weighted_failures": 4.195265992148091
+        },
+        "M": {
+          "FFP": 0.015050637187299506,
+          "accepted": 764,
+          "failures": 4,
+          "weighted_accepted": 29.068536737380445,
+          "weighted_failures": 0.4375
+        },
+        "T": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.012218878085127238,
+          "accepted": 761,
+          "failures": 1,
+          "weighted_accepted": 28.985203404047112,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 760,
+          "failures": 0,
+          "weighted_accepted": 28.631036737380445,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 696,
+          "failures": 0,
+          "weighted_accepted": 25.66153059797994,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 1854,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.1401080351114112,
+          "accepted": 1454,
+          "failures": 146,
+          "weighted_accepted": 26.927272727272726,
+          "weighted_failures": 3.772727272727273
+        },
+        "M": {
+          "FFP": 0.01087378640776699,
+          "accepted": 1312,
+          "failures": 4,
+          "weighted_accepted": 23.40909090909091,
+          "weighted_failures": 0.2545454545454545
+        },
+        "T": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1308,
+          "failures": 0,
+          "weighted_accepted": 23.154545454545456,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1232,
+          "failures": 0,
+          "weighted_accepted": 20.945454545454545,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 1854,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.1398176291793313,
+          "accepted": 1453,
+          "failures": 145,
+          "weighted_accepted": 26.918181818181818,
+          "weighted_failures": 3.7636363636363637
+        },
+        "M": {
+          "FFP": 0.01087378640776699,
+          "accepted": 1312,
+          "failures": 4,
+          "weighted_accepted": 23.40909090909091,
+          "weighted_failures": 0.2545454545454545
+        },
+        "T": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.008177570093457943,
+          "accepted": 1309,
+          "failures": 1,
+          "weighted_accepted": 23.345454545454544,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1308,
+          "failures": 0,
+          "weighted_accepted": 23.154545454545456,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1232,
+          "failures": 0,
+          "weighted_accepted": 20.945454545454545,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/none/matched_context",
+      "schedule": "L",
+      "queries": 448,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.10005374390877347,
+          "accepted": 424,
+          "failures": 72,
+          "weighted_accepted": 34.92059553349876,
+          "weighted_failures": 3.4939363226505433
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 346,
+          "failures": 0,
+          "weighted_accepted": 30.48028867997064,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/none/matched_context",
+      "schedule": "D",
+      "queries": 448,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.10005374390877347,
+          "accepted": 424,
+          "failures": 72,
+          "weighted_accepted": 34.92059553349876,
+          "weighted_failures": 3.4939363226505433
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 352,
+          "failures": 0,
+          "weighted_accepted": 31.426659210848214,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 346,
+          "failures": 0,
+          "weighted_accepted": 30.48028867997064,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/none/ALL",
+      "schedule": "L",
+      "queries": 882,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.14357757342035005,
+          "accepted": 764,
+          "failures": 105,
+          "weighted_accepted": 30.645454545454545,
+          "weighted_failures": 4.4
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 651,
+          "failures": 0,
+          "weighted_accepted": 25.563636363636363,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "categories/none/ALL",
+      "schedule": "D",
+      "queries": 882,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.14357757342035005,
+          "accepted": 764,
+          "failures": 105,
+          "weighted_accepted": 30.645454545454545,
+          "weighted_failures": 4.4
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 659,
+          "failures": 0,
+          "weighted_accepted": 26.245454545454546,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 651,
+          "failures": 0,
+          "weighted_accepted": 25.563636363636363,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 1086,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07226060858925759,
+          "accepted": 765,
+          "failures": 46,
+          "weighted_accepted": 28.715760755600602,
+          "weighted_failures": 2.0750183483032187
+        },
+        "M": {
+          "FFP": 0.002415858619922769,
+          "accepted": 721,
+          "failures": 2,
+          "weighted_accepted": 26.70525853632964,
+          "weighted_failures": 0.06451612903225806
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 688,
+          "failures": 0,
+          "weighted_accepted": 25.33207953261338,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 1086,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07226060858925759,
+          "accepted": 765,
+          "failures": 46,
+          "weighted_accepted": 28.715760755600602,
+          "weighted_failures": 2.0750183483032187
+        },
+        "M": {
+          "FFP": 0.002415858619922769,
+          "accepted": 721,
+          "failures": 2,
+          "weighted_accepted": 26.70525853632964,
+          "weighted_failures": 0.06451612903225806
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 719,
+          "failures": 0,
+          "weighted_accepted": 26.64074240729738,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 688,
+          "failures": 0,
+          "weighted_accepted": 25.33207953261338,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 2070,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.09238310708898945,
+          "accepted": 1265,
+          "failures": 95,
+          "weighted_accepted": 24.10909090909091,
+          "weighted_failures": 2.227272727272727
+        },
+        "M": {
+          "FFP": 0.002899751449875725,
+          "accepted": 1174,
+          "failures": 4,
+          "weighted_accepted": 21.945454545454545,
+          "weighted_failures": 0.06363636363636363
+        },
+        "T": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "W": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "C": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1170,
+          "failures": 0,
+          "weighted_accepted": 21.881818181818183,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1135,
+          "failures": 0,
+          "weighted_accepted": 20.87272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 2070,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.09238310708898945,
+          "accepted": 1265,
+          "failures": 95,
+          "weighted_accepted": 24.10909090909091,
+          "weighted_failures": 2.227272727272727
+        },
+        "M": {
+          "FFP": 0.002899751449875725,
+          "accepted": 1174,
+          "failures": 4,
+          "weighted_accepted": 21.945454545454545,
+          "weighted_failures": 0.06363636363636363
+        },
+        "T": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "W": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "C": {
+          "FFP": 0.0020729684908789387,
+          "accepted": 1172,
+          "failures": 2,
+          "weighted_accepted": 21.927272727272726,
+          "weighted_failures": 0.045454545454545456
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1170,
+          "failures": 0,
+          "weighted_accepted": 21.881818181818183,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1135,
+          "failures": 0,
+          "weighted_accepted": 20.87272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 1244,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.1209979753827336,
+          "accepted": 904,
+          "failures": 73,
+          "weighted_accepted": 28.318118075699857,
+          "weighted_failures": 3.426434953808875
+        },
+        "M": {
+          "FFP": 0.02051109013599166,
+          "accepted": 838,
+          "failures": 7,
+          "weighted_accepted": 25.412930020154008,
+          "weighted_failures": 0.5212468982630273
+        },
+        "T": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "W": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "C": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 831,
+          "failures": 0,
+          "weighted_accepted": 24.89168312189098,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 772,
+          "failures": 0,
+          "weighted_accepted": 22.985444407553675,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 1244,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.1209979753827336,
+          "accepted": 904,
+          "failures": 73,
+          "weighted_accepted": 28.318118075699857,
+          "weighted_failures": 3.426434953808875
+        },
+        "M": {
+          "FFP": 0.02051109013599166,
+          "accepted": 838,
+          "failures": 7,
+          "weighted_accepted": 25.412930020154008,
+          "weighted_failures": 0.5212468982630273
+        },
+        "T": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "W": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "C": {
+          "FFP": 0.014779190394559395,
+          "accepted": 833,
+          "failures": 2,
+          "weighted_accepted": 25.26508055778842,
+          "weighted_failures": 0.3733974358974359
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 831,
+          "failures": 0,
+          "weighted_accepted": 24.89168312189098,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 772,
+          "failures": 0,
+          "weighted_accepted": 22.985444407553675,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 2412,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.13524108192865542,
+          "accepted": 1485,
+          "failures": 137,
+          "weighted_accepted": 23.19090909090909,
+          "weighted_failures": 3.1363636363636362
+        },
+        "M": {
+          "FFP": 0.014738722644037517,
+          "accepted": 1358,
+          "failures": 10,
+          "weighted_accepted": 20.354545454545455,
+          "weighted_failures": 0.3
+        },
+        "T": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "W": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "C": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1348,
+          "failures": 0,
+          "weighted_accepted": 20.054545454545455,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1279,
+          "failures": 0,
+          "weighted_accepted": 18.663636363636364,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 2412,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.1349019607843137,
+          "accepted": 1484,
+          "failures": 136,
+          "weighted_accepted": 23.181818181818183,
+          "weighted_failures": 3.1272727272727274
+        },
+        "M": {
+          "FFP": 0.014738722644037517,
+          "accepted": 1358,
+          "failures": 10,
+          "weighted_accepted": 20.354545454545455,
+          "weighted_failures": 0.3
+        },
+        "T": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "W": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "C": {
+          "FFP": 0.009874326750448833,
+          "accepted": 1350,
+          "failures": 2,
+          "weighted_accepted": 20.254545454545454,
+          "weighted_failures": 0.2
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1348,
+          "failures": 0,
+          "weighted_accepted": 20.054545454545455,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1279,
+          "failures": 0,
+          "weighted_accepted": 18.663636363636364,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "L",
+      "queries": 716,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.09506721555406628,
+          "accepted": 521,
+          "failures": 60,
+          "weighted_accepted": 29.813155296543528,
+          "weighted_failures": 2.8342536609233564
+        },
+        "M": {
+          "FFP": 0.003574211560183199,
+          "accepted": 463,
+          "failures": 2,
+          "weighted_accepted": 27.07567582916856,
+          "weighted_failures": 0.0967741935483871
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 449,
+          "failures": 0,
+          "weighted_accepted": 26.455066316010207,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "D",
+      "queries": 716,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.09506721555406628,
+          "accepted": 521,
+          "failures": 60,
+          "weighted_accepted": 29.813155296543528,
+          "weighted_failures": 2.8342536609233564
+        },
+        "M": {
+          "FFP": 0.003574211560183199,
+          "accepted": 463,
+          "failures": 2,
+          "weighted_accepted": 27.07567582916856,
+          "weighted_failures": 0.0967741935483871
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 461,
+          "failures": 0,
+          "weighted_accepted": 26.978901635620172,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 449,
+          "failures": 0,
+          "weighted_accepted": 26.455066316010207,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "L",
+      "queries": 1386,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12878254750175933,
+          "accepted": 917,
+          "failures": 113,
+          "weighted_accepted": 25.836363636363636,
+          "weighted_failures": 3.327272727272727
+        },
+        "M": {
+          "FFP": 0.0016129032258064516,
+          "accepted": 807,
+          "failures": 3,
+          "weighted_accepted": 22.545454545454547,
+          "weighted_failures": 0.03636363636363636
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 790,
+          "failures": 0,
+          "weighted_accepted": 22.145454545454545,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "D",
+      "queries": 1386,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12878254750175933,
+          "accepted": 917,
+          "failures": 113,
+          "weighted_accepted": 25.836363636363636,
+          "weighted_failures": 3.327272727272727
+        },
+        "M": {
+          "FFP": 0.0016129032258064516,
+          "accepted": 807,
+          "failures": 3,
+          "weighted_accepted": 22.545454545454547,
+          "weighted_failures": 0.03636363636363636
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 804,
+          "failures": 0,
+          "weighted_accepted": 22.509090909090908,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 790,
+          "failures": 0,
+          "weighted_accepted": 22.145454545454545,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 549,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07974620400392961,
+          "accepted": 526,
+          "failures": 43,
+          "weighted_accepted": 34.33002481389578,
+          "weighted_failures": 2.737689162268899
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 466,
+          "failures": 0,
+          "weighted_accepted": 30.62232202145878,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 549,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07974620400392961,
+          "accepted": 526,
+          "failures": 43,
+          "weighted_accepted": 34.33002481389578,
+          "weighted_failures": 2.737689162268899
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 483,
+          "failures": 0,
+          "weighted_accepted": 31.592335651626883,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 466,
+          "failures": 0,
+          "weighted_accepted": 30.62232202145878,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 1080,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.11969696969696969,
+          "accepted": 942,
+          "failures": 82,
+          "weighted_accepted": 30.0,
+          "weighted_failures": 3.590909090909091
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 841,
+          "failures": 0,
+          "weighted_accepted": 25.69090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 1080,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.11969696969696969,
+          "accepted": 942,
+          "failures": 82,
+          "weighted_accepted": 30.0,
+          "weighted_failures": 3.590909090909091
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 860,
+          "failures": 0,
+          "weighted_accepted": 26.40909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 841,
+          "failures": 0,
+          "weighted_accepted": 25.69090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 811,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.08635216297420116,
+          "accepted": 773,
+          "failures": 53,
+          "weighted_accepted": 34.04714640198511,
+          "weighted_failures": 2.940044734910705
+        },
+        "M": {
+          "FFP": 0.0010359257478053919,
+          "accepted": 721,
+          "failures": 1,
+          "weighted_accepted": 31.139359731590535,
+          "weighted_failures": 0.03225806451612903
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 686,
+          "failures": 0,
+          "weighted_accepted": 30.1593506448118,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 811,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.08635216297420116,
+          "accepted": 773,
+          "failures": 53,
+          "weighted_accepted": 34.04714640198511,
+          "weighted_failures": 2.940044734910705
+        },
+        "M": {
+          "FFP": 0.0010359257478053919,
+          "accepted": 721,
+          "failures": 1,
+          "weighted_accepted": 31.139359731590535,
+          "weighted_failures": 0.03225806451612903
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 720,
+          "failures": 0,
+          "weighted_accepted": 31.107101667074406,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 686,
+          "failures": 0,
+          "weighted_accepted": 30.1593506448118,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 1602,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12323727774371551,
+          "accepted": 1350,
+          "failures": 132,
+          "weighted_accepted": 29.654545454545456,
+          "weighted_failures": 3.6545454545454548
+        },
+        "M": {
+          "FFP": 0.0003495281370150297,
+          "accepted": 1219,
+          "failures": 1,
+          "weighted_accepted": 26.009090909090908,
+          "weighted_failures": 0.00909090909090909
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1174,
+          "failures": 0,
+          "weighted_accepted": 25.272727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 1602,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12323727774371551,
+          "accepted": 1350,
+          "failures": 132,
+          "weighted_accepted": 29.654545454545456,
+          "weighted_failures": 3.6545454545454548
+        },
+        "M": {
+          "FFP": 0.0003495281370150297,
+          "accepted": 1219,
+          "failures": 1,
+          "weighted_accepted": 26.009090909090908,
+          "weighted_failures": 0.00909090909090909
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1218,
+          "failures": 0,
+          "weighted_accepted": 26.0,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 1174,
+          "failures": 0,
+          "weighted_accepted": 25.272727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "L",
+      "queries": 275,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07172166804133238,
+          "accepted": 271,
+          "failures": 36,
+          "weighted_accepted": 35.55086848635236,
+          "weighted_failures": 2.549767588159228
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "D",
+      "queries": 275,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.07172166804133238,
+          "accepted": 271,
+          "failures": 36,
+          "weighted_accepted": 35.55086848635236,
+          "weighted_failures": 2.549767588159228
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 235,
+          "failures": 0,
+          "weighted_accepted": 33.00110089819313,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "L",
+      "queries": 504,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12586405529953917,
+          "accepted": 460,
+          "failures": 57,
+          "weighted_accepted": 31.563636363636363,
+          "weighted_failures": 3.9727272727272727
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver01",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "D",
+      "queries": 504,
+      "supported_starts": 36,
+      "metrics": {
+        "P": {
+          "FFP": 0.12586405529953917,
+          "accepted": 460,
+          "failures": 57,
+          "weighted_accepted": 31.563636363636363,
+          "weighted_failures": 3.9727272727272727
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 27.59090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 393,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.013959390862944163,
+          "accepted": 376,
+          "failures": 11,
+          "weighted_accepted": 25.419354838709676,
+          "weighted_failures": 0.3548387096774194
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 345,
+          "failures": 0,
+          "weighted_accepted": 23.994093593820992,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 393,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.013959390862944163,
+          "accepted": 376,
+          "failures": 11,
+          "weighted_accepted": 25.419354838709676,
+          "weighted_failures": 0.3548387096774194
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 365,
+          "failures": 0,
+          "weighted_accepted": 25.06451612903226,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 345,
+          "failures": 0,
+          "weighted_accepted": 23.994093593820992,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 988,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.014327855035819638,
+          "accepted": 822,
+          "failures": 26,
+          "weighted_accepted": 21.572727272727274,
+          "weighted_failures": 0.3090909090909091
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 775,
+          "failures": 0,
+          "weighted_accepted": 20.472727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 988,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.014327855035819638,
+          "accepted": 822,
+          "failures": 26,
+          "weighted_accepted": 21.572727272727274,
+          "weighted_failures": 0.3090909090909091
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 796,
+          "failures": 0,
+          "weighted_accepted": 21.263636363636362,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 775,
+          "failures": 0,
+          "weighted_accepted": 20.472727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 561,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.026759141156462586,
+          "accepted": 539,
+          "failures": 11,
+          "weighted_accepted": 25.29032258064516,
+          "weighted_failures": 0.676747311827957
+        },
+        "M": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "T": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 528,
+          "failures": 0,
+          "weighted_accepted": 24.613575268817204,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 474,
+          "failures": 0,
+          "weighted_accepted": 22.448082311070724,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 561,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.026759141156462586,
+          "accepted": 539,
+          "failures": 11,
+          "weighted_accepted": 25.29032258064516,
+          "weighted_failures": 0.676747311827957
+        },
+        "M": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "T": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.014184969853574505,
+          "accepted": 529,
+          "failures": 1,
+          "weighted_accepted": 24.967741935483872,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 528,
+          "failures": 0,
+          "weighted_accepted": 24.613575268817204,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 474,
+          "failures": 0,
+          "weighted_accepted": 22.448082311070724,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 1339,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.022939677145284623,
+          "accepted": 1081,
+          "failures": 32,
+          "weighted_accepted": 21.4,
+          "weighted_failures": 0.4909090909090909
+        },
+        "M": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "T": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1049,
+          "failures": 0,
+          "weighted_accepted": 20.90909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 991,
+          "failures": 0,
+          "weighted_accepted": 19.37272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 1339,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.022939677145284623,
+          "accepted": 1081,
+          "failures": 32,
+          "weighted_accepted": 21.4,
+          "weighted_failures": 0.4909090909090909
+        },
+        "M": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "T": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.00904782421370099,
+          "accepted": 1050,
+          "failures": 1,
+          "weighted_accepted": 21.1,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 1049,
+          "failures": 0,
+          "weighted_accepted": 20.90909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 991,
+          "failures": 0,
+          "weighted_accepted": 19.37272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/none/matched_context",
+      "schedule": "L",
+      "queries": 242,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.01639344262295082,
+          "accepted": 234,
+          "failures": 11,
+          "weighted_accepted": 25.580645161290324,
+          "weighted_failures": 0.41935483870967744
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/none/matched_context",
+      "schedule": "D",
+      "queries": 242,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.01639344262295082,
+          "accepted": 234,
+          "failures": 11,
+          "weighted_accepted": 25.580645161290324,
+          "weighted_failures": 0.41935483870967744
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 223,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/none/ALL",
+      "schedule": "L",
+      "queries": 637,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.03858784893267652,
+          "accepted": 545,
+          "failures": 27,
+          "weighted_accepted": 22.145454545454545,
+          "weighted_failures": 0.8545454545454545
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "categories/none/ALL",
+      "schedule": "D",
+      "queries": 637,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.03858784893267652,
+          "accepted": 545,
+          "failures": 27,
+          "weighted_accepted": 22.145454545454545,
+          "weighted_failures": 0.8545454545454545
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 518,
+          "failures": 0,
+          "weighted_accepted": 21.29090909090909,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 691,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.009508543878665622,
+          "accepted": 409,
+          "failures": 6,
+          "weighted_accepted": 20.355207860063608,
+          "weighted_failures": 0.1935483870967742
+        },
+        "M": {
+          "FFP": 0.0015974148877380128,
+          "accepted": 404,
+          "failures": 1,
+          "weighted_accepted": 20.193917537482964,
+          "weighted_failures": 0.03225806451612903
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 380,
+          "failures": 0,
+          "weighted_accepted": 19.682786233530212,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 691,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.009508543878665622,
+          "accepted": 409,
+          "failures": 6,
+          "weighted_accepted": 20.355207860063608,
+          "weighted_failures": 0.1935483870967742
+        },
+        "M": {
+          "FFP": 0.0015974148877380128,
+          "accepted": 404,
+          "failures": 1,
+          "weighted_accepted": 20.193917537482964,
+          "weighted_failures": 0.03225806451612903
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 403,
+          "failures": 0,
+          "weighted_accepted": 20.161659472966832,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 380,
+          "failures": 0,
+          "weighted_accepted": 19.682786233530212,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 1495,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.014004149377593362,
+          "accepted": 837,
+          "failures": 23,
+          "weighted_accepted": 17.527272727272727,
+          "weighted_failures": 0.24545454545454545
+        },
+        "M": {
+          "FFP": 0.002099737532808399,
+          "accepted": 818,
+          "failures": 4,
+          "weighted_accepted": 17.318181818181817,
+          "weighted_failures": 0.03636363636363636
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 791,
+          "failures": 0,
+          "weighted_accepted": 16.972727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 1495,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.014004149377593362,
+          "accepted": 837,
+          "failures": 23,
+          "weighted_accepted": 17.527272727272727,
+          "weighted_failures": 0.24545454545454545
+        },
+        "M": {
+          "FFP": 0.002099737532808399,
+          "accepted": 818,
+          "failures": 4,
+          "weighted_accepted": 17.318181818181817,
+          "weighted_failures": 0.03636363636363636
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 814,
+          "failures": 0,
+          "weighted_accepted": 17.28181818181818,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 791,
+          "failures": 0,
+          "weighted_accepted": 16.972727272727273,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 803,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02699341456781381,
+          "accepted": 510,
+          "failures": 7,
+          "weighted_accepted": 20.290691731031348,
+          "weighted_failures": 0.5477150537634409
+        },
+        "M": {
+          "FFP": 0.019197030420416143,
+          "accepted": 505,
+          "failures": 2,
+          "weighted_accepted": 20.129401408450704,
+          "weighted_failures": 0.3864247311827957
+        },
+        "T": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 503,
+          "failures": 0,
+          "weighted_accepted": 19.742976677267908,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 453,
+          "failures": 0,
+          "weighted_accepted": 18.8304179918219,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 803,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02699341456781381,
+          "accepted": 510,
+          "failures": 7,
+          "weighted_accepted": 20.290691731031348,
+          "weighted_failures": 0.5477150537634409
+        },
+        "M": {
+          "FFP": 0.019197030420416143,
+          "accepted": 505,
+          "failures": 2,
+          "weighted_accepted": 20.129401408450704,
+          "weighted_failures": 0.3864247311827957
+        },
+        "T": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "W": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "C": {
+          "FFP": 0.017622736754453017,
+          "accepted": 504,
+          "failures": 1,
+          "weighted_accepted": 20.097143343934576,
+          "weighted_failures": 0.3541666666666667
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 503,
+          "failures": 0,
+          "weighted_accepted": 19.742976677267908,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 453,
+          "failures": 0,
+          "weighted_accepted": 18.8304179918219,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 1742,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02509147935180345,
+          "accepted": 1014,
+          "failures": 26,
+          "weighted_accepted": 17.39090909090909,
+          "weighted_failures": 0.43636363636363634
+        },
+        "M": {
+          "FFP": 0.01270513499205929,
+          "accepted": 992,
+          "failures": 4,
+          "weighted_accepted": 17.172727272727272,
+          "weighted_failures": 0.21818181818181817
+        },
+        "T": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 988,
+          "failures": 0,
+          "weighted_accepted": 16.954545454545453,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 936,
+          "failures": 0,
+          "weighted_accepted": 16.381818181818183,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 1742,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02509147935180345,
+          "accepted": 1014,
+          "failures": 26,
+          "weighted_accepted": 17.39090909090909,
+          "weighted_failures": 0.43636363636363634
+        },
+        "M": {
+          "FFP": 0.01270513499205929,
+          "accepted": 992,
+          "failures": 4,
+          "weighted_accepted": 17.172727272727272,
+          "weighted_failures": 0.21818181818181817
+        },
+        "T": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "W": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "C": {
+          "FFP": 0.011134676564156946,
+          "accepted": 989,
+          "failures": 1,
+          "weighted_accepted": 17.145454545454545,
+          "weighted_failures": 0.19090909090909092
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 988,
+          "failures": 0,
+          "weighted_accepted": 16.954545454545453,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 936,
+          "failures": 0,
+          "weighted_accepted": 16.381818181818183,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "L",
+      "queries": 445,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.00789875135759789,
+          "accepted": 276,
+          "failures": 5,
+          "weighted_accepted": 20.419723989095864,
+          "weighted_failures": 0.16129032258064516
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/none/matched_context",
+      "schedule": "D",
+      "queries": 445,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.00789875135759789,
+          "accepted": 276,
+          "failures": 5,
+          "weighted_accepted": 20.419723989095864,
+          "weighted_failures": 0.16129032258064516
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 271,
+          "failures": 0,
+          "weighted_accepted": 20.25843366651522,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "L",
+      "queries": 1001,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02807554874936192,
+          "accepted": 605,
+          "failures": 30,
+          "weighted_accepted": 17.80909090909091,
+          "weighted_failures": 0.5
+        },
+        "M": {
+          "FFP": 0.0015731515469323545,
+          "accepted": 577,
+          "failures": 2,
+          "weighted_accepted": 17.336363636363636,
+          "weighted_failures": 0.02727272727272727
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "exact_weapons/none/ALL",
+      "schedule": "D",
+      "queries": 1001,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.02807554874936192,
+          "accepted": 605,
+          "failures": 30,
+          "weighted_accepted": 17.80909090909091,
+          "weighted_failures": 0.5
+        },
+        "M": {
+          "FFP": 0.0015731515469323545,
+          "accepted": 577,
+          "failures": 2,
+          "weighted_accepted": 17.336363636363636,
+          "weighted_failures": 0.02727272727272727
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 575,
+          "failures": 0,
+          "weighted_accepted": 17.30909090909091,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "L",
+      "queries": 333,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.01139240506329114,
+          "accepted": 318,
+          "failures": 9,
+          "weighted_accepted": 25.483870967741936,
+          "weighted_failures": 0.2903225806451613
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/armor_kit_counts/matched_context",
+      "schedule": "D",
+      "queries": 333,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.01139240506329114,
+          "accepted": 318,
+          "failures": 9,
+          "weighted_accepted": 25.483870967741936,
+          "weighted_failures": 0.2903225806451613
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 309,
+          "failures": 0,
+          "weighted_accepted": 25.193548387096776,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "L",
+      "queries": 780,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.029314616019818333,
+          "accepted": 657,
+          "failures": 24,
+          "weighted_accepted": 22.01818181818182,
+          "weighted_failures": 0.6454545454545455
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/armor_kit_counts/ALL",
+      "schedule": "D",
+      "queries": 780,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.029314616019818333,
+          "accepted": 657,
+          "failures": 24,
+          "weighted_accepted": 22.01818181818182,
+          "weighted_failures": 0.6454545454545455
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 633,
+          "failures": 0,
+          "weighted_accepted": 21.37272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "L",
+      "queries": 510,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.011406844106463879,
+          "accepted": 493,
+          "failures": 9,
+          "weighted_accepted": 25.451612903225808,
+          "weighted_failures": 0.2903225806451613
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/private_bundles/matched_context",
+      "schedule": "D",
+      "queries": 510,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.011406844106463879,
+          "accepted": 493,
+          "failures": 9,
+          "weighted_accepted": 25.451612903225808,
+          "weighted_failures": 0.2903225806451613
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 484,
+          "failures": 0,
+          "weighted_accepted": 25.161290322580644,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "L",
+      "queries": 1157,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.03152218996267109,
+          "accepted": 959,
+          "failures": 45,
+          "weighted_accepted": 21.918181818181818,
+          "weighted_failures": 0.6909090909090909
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/private_bundles/ALL",
+      "schedule": "D",
+      "queries": 1157,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.03152218996267109,
+          "accepted": 959,
+          "failures": 45,
+          "weighted_accepted": 21.918181818181818,
+          "weighted_failures": 0.6909090909090909
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 914,
+          "failures": 0,
+          "weighted_accepted": 21.227272727272727,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "L",
+      "queries": 176,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.008717310087173101,
+          "accepted": 173,
+          "failures": 7,
+          "weighted_accepted": 25.903225806451612,
+          "weighted_failures": 0.22580645161290322
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/none/matched_context",
+      "schedule": "D",
+      "queries": 176,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.008717310087173101,
+          "accepted": 173,
+          "failures": 7,
+          "weighted_accepted": 25.903225806451612,
+          "weighted_failures": 0.22580645161290322
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 166,
+          "failures": 0,
+          "weighted_accepted": 25.677419354838708,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "L",
+      "queries": 364,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.034482758620689655,
+          "accepted": 323,
+          "failures": 21,
+          "weighted_accepted": 22.40909090909091,
+          "weighted_failures": 0.7727272727272727
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    },
+    {
+      "demo_id": "ver02",
+      "scenario": "merged_assault/none/ALL",
+      "schedule": "D",
+      "queries": 364,
+      "supported_starts": 26,
+      "metrics": {
+        "P": {
+          "FFP": 0.034482758620689655,
+          "accepted": 323,
+          "failures": 21,
+          "weighted_accepted": 22.40909090909091,
+          "weighted_failures": 0.7727272727272727
+        },
+        "M": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "T": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "W": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "C": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "O": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        },
+        "N": {
+          "FFP": 0.0,
+          "accepted": 302,
+          "failures": 0,
+          "weighted_accepted": 21.636363636363637,
+          "weighted_failures": 0.0
+        }
+      },
+      "confidence_interval": null
+    }
+  ],
+  "fixture_validation": {
+    "status": "PASS",
+    "rows": 33566,
+    "schedule_evaluations": 67132,
+    "labels_checked": 469924,
+    "endpoint_control_cases": 1116,
+    "per_fixture_settings": 18,
+    "source_summary_rows": 72,
+    "confidence_intervals_claimed": false,
+    "producer_functions_imported": false,
+    "shared_prices_rules_decoded_states": true,
+    "engine_validation": false,
+    "new_model_fits": 0,
+    "seconds": 3.095511749997968
+  },
+  "source_sha256": {
+    "research/decision_envelope_20261027/results_v1/summaries.json": "c2e6cdcae605da239bfd7f56dd9f9066e5543c656ffb5baecff8b4d736cd7d1f",
+    "research/decision_envelope_20261027/results_v1/bootstrap.json": "3204ef20b30e714563341d659a56e5d92a9f658e3dc3f0aca20b08cb7dbeac4f",
+    "research/decision_envelope_20261027/results_v1/RUN_RECEIPT.json": "a265201c4a50aabc56d441b4c4c85fb14a25116c8b7278d62b3915d6b58fba8e",
+    "research/decision_envelope_20261027/validation_v1/independent/VERIFICATION.json": "49b58c3862ae3c2a82cd51e018023ffa0842331ff5732cec5f19e07654194897",
+    "research/decision_envelope_20261027/validation_v1/FULL_REPLAY_COMPARISON.json": "4b2e2aa95370151dc2a36b7e4cc1fb13d5cb73e2b2138d5603e8241c31aa6a3f",
+    "research/version_fixture_pilot_20261027/results_v1/summaries.json": "0ca53518fed85353bafa0b5fa6152d82ef240f4183b4a79760bf965d05422636",
+    "research/version_fixture_pilot_20261027/validation_v1/independent/VERIFICATION.json": "91fd87895b55646f550420c472fc224b9b241036736b0f722bdf1d5cca040aa8"
+  },
+  "scope": "Reused finite configuration sets; nominal/count scores, not player utility or executed purchases"
+}
